@@ -1,5 +1,7 @@
 # Robot Body · 工程交付索引
 
+[打开最新 Gemini 交接](告诉Gemini/README.md)
+
 main 保存 output 的工程成果，codex/gemini 仅含审查资料。请先核对 GitHub 最新提交，再阅读下列文件。
 
 1. [P0 Rev 1 修订决策](V8_Manufacturing_Release/Drawings/P0/Rev1/P0_Rev1_修订决策.md)
