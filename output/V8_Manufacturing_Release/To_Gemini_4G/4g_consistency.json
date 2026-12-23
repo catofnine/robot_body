@@ -1,0 +1,260 @@
+{
+  "steps": [
+    {
+      "part": "V8_01_Unified_Base",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_01_Unified_Base_QTY1.step",
+      "hash": "DB760E95A1654FC1FB4D9DF2F93B19C88006D9E8FEA77602DFEC143A1AFE196D",
+      "kg": 29.199306896580396
+    },
+    {
+      "part": "V8_02_Column_L",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_02_Column_L_QTY1.step",
+      "hash": "207B54E02EDE5F84F8FF823B43E35FE431BE44994B0239B128EC81128D7B8733",
+      "kg": 83.12537409084665
+    },
+    {
+      "part": "V8_02_Column_R",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_02_Column_R_QTY1.step",
+      "hash": "7C310A5FE647169BF59E56B9BD88761BDE0C07BF0DD2008122040BC21F99974F",
+      "kg": 83.12537409084682
+    },
+    {
+      "part": "V8_06_Carrier",
+      "qty": 2,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_06_Carrier_QTY2.step",
+      "hash": "B32C5B6EA38CBC89606B29B58188817BCA3D8E2332A79F5C37546FC4445E52DF",
+      "kg": 7.195610825290865
+    },
+    {
+      "part": "V8_12_Torso_Interface",
+      "qty": 2,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_12_Torso_Interface_QTY2.step",
+      "hash": "43562A4EC09331CD1850484F079FCB106B78EBA6FB4AA148137C5948985CE0E8",
+      "kg": 3.629664270206995
+    },
+    {
+      "part": "V8_13_Unified_Flange_RevA",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_13_Unified_Flange_RevA_QTY1.step",
+      "hash": "551695476215B55E547234F4F26BE098D419C202EC63CFDA5A54B0CA6A452352",
+      "kg": 10.820192174831044
+    },
+    {
+      "part": "V8_15_Outer_Gusset_FrontL",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_15_Outer_Gusset_FrontL_QTY1.step",
+      "hash": "88850A9CCC0FB3EF8BADE45FEC62E34E782AD1D847715B470E5931BEF617073B",
+      "kg": 0.3297000000000705
+    },
+    {
+      "part": "V8_15_Outer_Gusset_FrontR",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_15_Outer_Gusset_FrontR_QTY1.step",
+      "hash": "A50366C8DACFE0C85B3439FFA9B05AAFC43C2E69D688C20ADAEB97FA7A5C68C5",
+      "kg": 0.3297000000000705
+    },
+    {
+      "part": "V8_15_Outer_Gusset_RearL",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_15_Outer_Gusset_RearL_QTY1.step",
+      "hash": "3E74E25AE406297457AD2DA570E59C5CAC79647572EDB8DE3BDDCC461576249C",
+      "kg": 0.3297000000000033
+    },
+    {
+      "part": "V8_15_Outer_Gusset_RearR",
+      "qty": 1,
+      "step": "STEP_2\\A_Weldment_GantryMill\\V8_15_Outer_Gusset_RearR_QTY1.step",
+      "hash": "28C047DCCDEE1A32781434DCA283E025D423FD9F5914373C0E696D35D68F5D6E",
+      "kg": 0.3297000000000033
+    },
+    {
+      "part": "V8_17_Nut_Bracket",
+      "qty": 2,
+      "step": "STEP_2\\B_CNC_Steel\\V8_17_Nut_Bracket_QTY2.step",
+      "hash": "050E17F642648DC1DA927F15402A250EF21E6865CFB25893E578EBA21BD09F10",
+      "kg": 0.26965199731202855
+    },
+    {
+      "part": "V8_25_Front_Tie_Plate_380",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_25_Front_Tie_Plate_380_QTY1.step",
+      "hash": "3551A6630FC06F85E56CF38C64D97E65FF6413A015BF3A1B34311A6913500947",
+      "kg": 5.462326361387464
+    },
+    {
+      "part": "V8_25_Front_Tie_Plate_820",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_25_Front_Tie_Plate_820_QTY1.step",
+      "hash": "C3A3A5EB2548C7B4C480D4AC91E9B65C5A96BCA5976888747857F3C9C623042D",
+      "kg": 5.462326361387464
+    },
+    {
+      "part": "V8_26_Rear_Tie_Base",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_26_Rear_Tie_Base_QTY1.step",
+      "hash": "733AA817004808972F45654B9F4E2061351AE75A01365617F908E6038F5B4A59",
+      "kg": 22.434961337694
+    },
+    {
+      "part": "V8_27_Top_Bridge_Plate",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_27_Top_Bridge_Plate_QTY1.step",
+      "hash": "806C52B92EE08A55671CACAA0DD4E4BA1C3F5F17641C80C2A240D1AE3CC89705",
+      "kg": 9.45560314312588
+    },
+    {
+      "part": "V8_28_Rear_Slide_Track_L",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_28_Rear_Slide_Track_L_QTY1.step",
+      "hash": "BCDA5ED0A313AA031CCB3C9F90465FE0F9008232BEAF85FA28ECB0A5A5F03CC0",
+      "kg": 0.39581594594752784
+    },
+    {
+      "part": "V8_28_Rear_Slide_Track_R",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_28_Rear_Slide_Track_R_QTY1.step",
+      "hash": "5675E37542124EF94539864DD4D7AE652B762FD06FFE6C07754E6C1B8A55FF86",
+      "kg": 0.3844556959474932
+    },
+    {
+      "part": "V8_29_Panel_Carriage",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_29_Panel_Carriage_QTY1.step",
+      "hash": "D7FF5D476AD5CDF5DFF805225DA9A6C204ACD77EE03EBB6823E44F5398FD6CA5",
+      "kg": 0.8941958377787841
+    },
+    {
+      "part": "V8_31_Root_Bearing_Pedestal_L",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_31_Root_Bearing_Pedestal_L_QTY1.step",
+      "hash": "4200B7A70F7B4F8733D25B611DEC05B36A2687EC17EEBEAB75C33C273A90A98F",
+      "kg": 0.5495118117532228
+    },
+    {
+      "part": "V8_31_Root_Bearing_Pedestal_R",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_31_Root_Bearing_Pedestal_R_QTY1.step",
+      "hash": "0AF8E5D250B5A04A89CBC50AD7CEA653958F31C3B62FF11EFDB3527928AA37C5",
+      "kg": 0.5495118117532245
+    },
+    {
+      "part": "V8_32_Root_Motor_Mount_L",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_32_Root_Motor_Mount_L_QTY1.step",
+      "hash": "8D2E39DF042A337DC0272EE80A8EA65AC38260263044DCF29D9E3D2DC39C0A29",
+      "kg": 1.0310536200061
+    },
+    {
+      "part": "V8_32_Root_Motor_Mount_R",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_32_Root_Motor_Mount_R_QTY1.step",
+      "hash": "70C6764A91FA39BAD2D3384A8F101F37DE317B94B62FC0CC1B31F02EA6B2AE59",
+      "kg": 1.0310536200061802
+    },
+    {
+      "part": "V8_35_Tensioner_Block_L",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_35_Tensioner_Block_L_QTY1.step",
+      "hash": "50A58387648EE6E6A4776AE32A19410FC7F2FB4AAA647D1D05C42D563528FB09",
+      "kg": 0.10174475420562125
+    },
+    {
+      "part": "V8_35_Tensioner_Block_R",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_35_Tensioner_Block_R_QTY1.step",
+      "hash": "A37B01138D725EB33C0FD99AF49B54561ACF66B2778C0154A3CB8D7835761AE8",
+      "kg": 0.10174475420557783
+    },
+    {
+      "part": "V8_35_Timing_Guard_L",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_35_Timing_Guard_L_QTY1.step",
+      "hash": "1A38AD16F11EC4B8D77A33EA894A7AA14F94A918EA710DE4D55BACA906861C74",
+      "kg": 0.06938772000000003
+    },
+    {
+      "part": "V8_35_Timing_Guard_R",
+      "qty": 1,
+      "step": "STEP_2\\B_CNC_Steel\\V8_35_Timing_Guard_R_QTY1.step",
+      "hash": "87F94BB740E76C1C6A5E47532A972C223FE4311E5E6F5803FD4F0C15492C5CAF",
+      "kg": 0.06938772000000001
+    },
+    {
+      "part": "V8_36_POM_Wear_Strip_L1",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_36_POM_Wear_Strip_L1_QTY1.step",
+      "hash": "E88B100356B9C9E000F135FD9E8A8EBD1E5FAC025B00168ED263B26855868350",
+      "kg": 0.03519359999999999
+    },
+    {
+      "part": "V8_36_POM_Wear_Strip_L2",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_36_POM_Wear_Strip_L2_QTY1.step",
+      "hash": "D17BC90C521854DFADD59F890C9E02F133476F91DAF8B257965970FE6A7A0E50",
+      "kg": 0.03519359999999999
+    },
+    {
+      "part": "V8_36_POM_Wear_Strip_R1",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_36_POM_Wear_Strip_R1_QTY1.step",
+      "hash": "B3E8CDCDC12F576EF35D926F1B6B61DA1634C7B12875C67128C6D2243C214FCE",
+      "kg": 0.03519359999999999
+    },
+    {
+      "part": "V8_36_POM_Wear_Strip_R2",
+      "qty": 1,
+      "step": "STEP_2\\C_CNC_Alu_POM\\V8_36_POM_Wear_Strip_R2_QTY1.step",
+      "hash": "3A3CC236128E0BE4B281E693114AB2D28E56A5029A6EAF41E7DC14491E188B5A",
+      "kg": 0.0351936
+    },
+    {
+      "part": "V8_36_Upper_Float_Seat",
+      "qty": 2,
+      "step": "STEP_2\\B_CNC_Steel\\V8_36_Upper_Float_Seat_QTY2.step",
+      "hash": "913B0A439DF9764B25C8208E90B3D8628609EB0AADC82921ADAEA536509342F5",
+      "kg": 1.0574341859588756
+    }
+  ],
+  "poses": [
+    [
+      "V8_Arms_Lowest_Panel_Mid",
+      81,
+      60,
+      [
+        "V8_15_Outer_Gusset_SideL-1",
+        "V8_15_Outer_Gusset_SideR-1"
+      ]
+    ],
+    [
+      "V8_Arms_Middle_Panel_Mid",
+      81,
+      60,
+      [
+        "V8_15_Outer_Gusset_SideL-1",
+        "V8_15_Outer_Gusset_SideR-1"
+      ]
+    ],
+    [
+      "V8_Arms_Highest_Panel_Top",
+      81,
+      60,
+      [
+        "V8_15_Outer_Gusset_SideL-1",
+        "V8_15_Outer_Gusset_SideR-1"
+      ]
+    ],
+    [
+      "V8_Interactive_Travel",
+      80,
+      59,
+      [
+        "V8_31_Panel_Lock_Pin-1",
+        "V8_15_Outer_Gusset_SideR-1",
+        "V8_15_Outer_Gusset_SideL-1"
+      ]
+    ]
+  ]
+}
