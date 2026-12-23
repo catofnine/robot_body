@@ -1,0 +1,2 @@
+2026-12-10 13:32:33 MESH code=0 nodes=508477 elements=287660
+2026-12-10 13:34:23 SOLVER code=0

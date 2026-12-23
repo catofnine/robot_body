@@ -1,0 +1,1139 @@
+2026-12-22 13:22:28 REPLACE 1 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_15_Outer_Gusset_FrontL.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 3 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_15_Outer_Gusset_FrontR.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 5 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_15_Outer_Gusset_RearL.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 7 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_15_Outer_Gusset_RearR.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 9 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_15_Outer_Gusset_SideL.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 11 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_15_Outer_Gusset_SideR.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 13 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_31_Root_Bearing_Pedestal_L.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 15 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_19_Servo_Motor_L.SLDPRT =False
+2026-12-22 13:22:28 REPLACE 17 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_33_Timing_Pulley_Screw_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 19 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_33_Timing_Pulley_Motor_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 21 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_34_Timing_Belt_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 23 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_35_Timing_Guard_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 25 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_31_Root_Bearing_Pedestal_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 27 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_19_Servo_Motor_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 29 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_33_Timing_Pulley_Screw_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 31 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_33_Timing_Pulley_Motor_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 33 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_34_Timing_Belt_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 35 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_35_Timing_Guard_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 37 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_01_Unified_Base.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 39 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_27_Top_Bridge_Plate.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 41 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_25_Front_Tie_Plate_380.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 43 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_25_Front_Tie_Plate_820.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 45 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_26_Rear_Tie_Base.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 47 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_28_Rear_Slide_Track_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 49 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_36_POM_Wear_Strip_L1.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 51 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_36_POM_Wear_Strip_L2.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 53 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_28_Rear_Slide_Track_R.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 55 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_36_POM_Wear_Strip_R1.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 57 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_36_POM_Wear_Strip_R2.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 59 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_32_Root_Motor_Mount_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 61 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_35_Tensioner_Block_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 63 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_38_Adjusting_Screw_L.SLDPRT =False
+2026-12-22 13:22:29 REPLACE 65 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_32_Root_Motor_Mount_R.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 67 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_35_Tensioner_Block_R.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 69 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_38_Adjusting_Screw_R.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 71 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_03_Rail_Left.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 73 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_04_Rail_Right.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 75 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_05_Screw.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 77 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_14_Bearing_BK15.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 79 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_14_Bearing_BF15.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 81 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_36_Upper_Float_Seat.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 83 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_21_Poly_Buffer_Lower_Left.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 85 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_21_Poly_Buffer_Lower_Right.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 87 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_21_Poly_Buffer_Upper_Left.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 89 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_21_Poly_Buffer_Upper_Right.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 91 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_02_Column_L.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 93 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_06_Carrier.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 95 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_07_Block_Lower_Left.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 97 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_08_Block_Upper_Left.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 99 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_09_Block_Lower_Right.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 101 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_10_Block_Upper_Right.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 103 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_20_Fall_Arrestor_Left.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 105 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_20_Fall_Arrestor_Right.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 107 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_XI1305_Single.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 109 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_11_Nut.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 111 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_17_Nut_Bracket.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 113 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_12_Torso_Interface.SLDPRT =False
+2026-12-22 13:22:30 REPLACE 115 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_02_Column_R.SLDPRT =False
+2026-12-22 13:22:31 REPLACE 117 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_29_Panel_Carriage.SLDPRT =False
+2026-12-22 13:22:31 REPLACE 119 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_30_Control_Panel.SLDPRT =False
+2026-12-22 13:22:31 REPLACE 121 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_31_Panel_Lock_Pin.SLDPRT =False
+2026-12-22 13:22:31 REPLACE 123 E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts\V8_13_Unified_Flange_RevA.SLDPRT =False
+2026-12-22 13:22:31 REPLACE 125 E:\research\robot_body\output\solidworks_fixed_column_V8_FEA\Parts\FEA_Annular_Footprint.SLDPRT =True
+2026-12-22 13:22:31 REPLACE 127 E:\research\robot_body\output\solidworks_fixed_column_V8_FEA\Parts\FEA_Rigid_Slide_Link.SLDPRT =True
+2026-12-22 13:22:31 REPLACE 129 E:\research\robot_body\output\solidworks_fixed_column_V8_FEA\Parts\FEA_Panel_Link.SLDPRT =True
+2026-12-22 13:22:31 CLONE refs=65
+2026-12-22 13:22:34 OPEN e=0 w=0
+2026-12-22 13:31:40 START V8_15_Outer_Gusset_SideR_FG-1 state=0 suppressed=True
+2026-12-22 13:31:40 START V8_15_Outer_Gusset_SideL_FG-1 state=2 suppressed=False
+2026-12-22 13:31:40 CHANGE V8_15_Outer_Gusset_SideL_FG-1 return=2 state=0
+2026-12-22 13:32:28 START V8_15_Outer_Gusset_SideR_FG-1 state=0 suppressed=True
+2026-12-22 13:32:28 START V8_15_Outer_Gusset_SideL_FG-1 state=0 suppressed=True
+2026-12-22 13:36:46 START V8_15_Outer_Gusset_SideR_FG-1 state=0 suppressed=True
+2026-12-22 13:36:46 START V8_15_Outer_Gusset_SideL_FG-1 state=0 suppressed=True
+2026-12-22 13:36:46 REBUILD result=1 needs=0
+2026-12-22 13:36:46 GEOMETRY active=45 gussets=4
+2026-12-22 13:36:49 STEP warnings=0
+2026-12-22 13:37:03 STUDY CREATED FG_LC1 config=V8_FEA_Idealized
+2026-12-22 13:37:03 CONTACT type=1 option=0
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:37:03 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:37:03 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:37:03 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:37:03 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:37:03 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:37:03 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:37:03 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:37:03 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:03 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:37:04 FIXED support_faces=12
+2026-12-22 13:37:04 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:37:04 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:37:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:04 REMOTE BEFORE SET
+2026-12-22 13:37:04 REMOTE AFTER SET
+2026-12-22 13:37:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=5
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=5
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=5
+2026-12-22 13:37:04 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:37:04 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:37:04 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:37:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:04 REMOTE BEFORE SET
+2026-12-22 13:37:04 REMOTE AFTER SET
+2026-12-22 13:37:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:37:04 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:37:04 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:37:04 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:37:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:04 REMOTE BEFORE SET
+2026-12-22 13:37:04 REMOTE AFTER SET
+2026-12-22 13:37:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:37:04 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:37:04 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:37:04 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:37:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:04 REMOTE BEFORE SET
+2026-12-22 13:37:04 REMOTE AFTER SET
+2026-12-22 13:37:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:37:04 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:37:04 GEOMETRY active=45 gussets=4
+2026-12-22 13:37:04 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-22 13:37:04 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:37:04 REMOTE BEFORE CREATE kg=15.25
+2026-12-22 13:37:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:04 REMOTE BEFORE SET
+2026-12-22 13:37:04 REMOTE AFTER SET
+2026-12-22 13:37:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:37:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:04 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:37:04 MASS 15.25 at -0.582,0,0.98
+2026-12-22 13:37:04 REMOTE BEFORE CREATE kg=8.13
+2026-12-22 13:37:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:05 REMOTE BEFORE SET
+2026-12-22 13:37:05 REMOTE AFTER SET
+2026-12-22 13:37:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:37:05 MASS 8.13 at -0.982,0,0.98
+2026-12-22 13:37:05 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:37:05 REMOTE BEFORE CREATE kg=15.25
+2026-12-22 13:37:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:05 REMOTE BEFORE SET
+2026-12-22 13:37:05 REMOTE AFTER SET
+2026-12-22 13:37:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:37:05 MASS 15.25 at 0.582,0,0.98
+2026-12-22 13:37:05 REMOTE BEFORE CREATE kg=8.13
+2026-12-22 13:37:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:37:05 REMOTE BEFORE SET
+2026-12-22 13:37:05 REMOTE AFTER SET
+2026-12-22 13:37:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:37:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:37:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:37:05 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:37:05 MASS 8.13 at 0.982,0,0.98
+2026-12-22 13:37:24 MESH FG_LC1 code=0 nodes=580564 elements=330415
+2026-12-22 13:39:26 SOLVER FG_LC1 code=0
+2026-12-22 13:39:28 STUDY CREATED FG_LC2 config=V8_FEA_Idealized
+2026-12-22 13:39:28 CONTACT type=1 option=0
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:39:28 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:39:28 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:39:28 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:39:28 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:39:28 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:39:28 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:39:28 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:39:28 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:39:28 FIXED support_faces=12
+2026-12-22 13:39:28 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:39:28 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:39:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:28 REMOTE BEFORE SET
+2026-12-22 13:39:28 REMOTE AFTER SET
+2026-12-22 13:39:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=5
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=5
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=5
+2026-12-22 13:39:28 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:39:28 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:39:28 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:39:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:28 REMOTE BEFORE SET
+2026-12-22 13:39:28 REMOTE AFTER SET
+2026-12-22 13:39:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:39:28 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:39:28 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:39:28 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:39:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:28 REMOTE BEFORE SET
+2026-12-22 13:39:28 REMOTE AFTER SET
+2026-12-22 13:39:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:39:28 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:39:28 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:39:28 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:39:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:28 REMOTE BEFORE SET
+2026-12-22 13:39:28 REMOTE AFTER SET
+2026-12-22 13:39:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:39:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:28 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:39:28 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:39:28 GEOMETRY active=45 gussets=4
+2026-12-22 13:39:28 GRAVITY 前视基准面 local=0,2.94,9.81 reversed=False,False,False
+2026-12-22 13:39:28 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:39:28 REMOTE BEFORE CREATE kg=12.2
+2026-12-22 13:39:29 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:29 REMOTE BEFORE SET
+2026-12-22 13:39:29 REMOTE AFTER SET
+2026-12-22 13:39:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:39:29 MASS 12.2 at -0.32,-0.32,0.98
+2026-12-22 13:39:29 REMOTE BEFORE CREATE kg=6.5
+2026-12-22 13:39:29 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:29 REMOTE BEFORE SET
+2026-12-22 13:39:29 REMOTE AFTER SET
+2026-12-22 13:39:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:39:29 MASS 6.5 at -0.32,-0.72,0.98
+2026-12-22 13:39:29 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:39:29 REMOTE BEFORE CREATE kg=12.2
+2026-12-22 13:39:29 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:29 REMOTE BEFORE SET
+2026-12-22 13:39:29 REMOTE AFTER SET
+2026-12-22 13:39:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:39:29 MASS 12.2 at 0.32,-0.32,0.98
+2026-12-22 13:39:29 REMOTE BEFORE CREATE kg=6.5
+2026-12-22 13:39:29 REMOTE AFTER CREATE code=0
+2026-12-22 13:39:29 REMOTE BEFORE SET
+2026-12-22 13:39:29 REMOTE AFTER SET
+2026-12-22 13:39:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:39:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:39:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:39:29 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:39:29 MASS 6.5 at 0.32,-0.72,0.98
+2026-12-22 13:39:42 MESH FG_LC2 code=0 nodes=580564 elements=330415
+2026-12-22 13:41:45 SOLVER FG_LC2 code=0
+2026-12-22 13:41:47 STUDY CREATED FG_X config=V8_FEA_Idealized
+2026-12-22 13:41:47 CONTACT type=1 option=0
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:41:47 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:41:47 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:41:47 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:41:47 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:41:47 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:47 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:41:47 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:41:47 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:41:47 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:48 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:48 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:48 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:41:48 FIXED support_faces=12
+2026-12-22 13:41:48 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:41:48 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:41:48 REMOTE AFTER CREATE code=0
+2026-12-22 13:41:48 REMOTE BEFORE SET
+2026-12-22 13:41:48 REMOTE AFTER SET
+2026-12-22 13:41:48 REMOTE AFTER COMMIT code=0
+2026-12-22 13:41:48 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=5
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=5
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=5
+2026-12-22 13:41:48 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:41:48 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:41:48 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:41:48 REMOTE AFTER CREATE code=0
+2026-12-22 13:41:48 REMOTE BEFORE SET
+2026-12-22 13:41:48 REMOTE AFTER SET
+2026-12-22 13:41:48 REMOTE AFTER COMMIT code=0
+2026-12-22 13:41:48 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:41:48 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:41:48 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:41:48 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:41:48 REMOTE AFTER CREATE code=0
+2026-12-22 13:41:48 REMOTE BEFORE SET
+2026-12-22 13:41:48 REMOTE AFTER SET
+2026-12-22 13:41:48 REMOTE AFTER COMMIT code=0
+2026-12-22 13:41:48 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:41:48 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:41:48 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:41:48 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:41:48 REMOTE AFTER CREATE code=0
+2026-12-22 13:41:48 REMOTE BEFORE SET
+2026-12-22 13:41:48 REMOTE AFTER SET
+2026-12-22 13:41:48 REMOTE AFTER COMMIT code=0
+2026-12-22 13:41:48 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:41:48 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:41:48 GEOMETRY active=45 gussets=4
+2026-12-22 13:41:48 GRAVITY 前视基准面 local=9.81,0,0 reversed=False,False,False
+2026-12-22 13:41:48 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:41:48 REMOTE BEFORE CREATE kg=18.7
+2026-12-22 13:41:48 REMOTE AFTER CREATE code=0
+2026-12-22 13:41:48 REMOTE BEFORE SET
+2026-12-22 13:41:48 REMOTE AFTER SET
+2026-12-22 13:41:48 REMOTE AFTER COMMIT code=0
+2026-12-22 13:41:48 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:41:48 MASS 18.7 at -0.48,-0.18,1.02
+2026-12-22 13:41:48 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:41:48 REMOTE BEFORE CREATE kg=18.7
+2026-12-22 13:41:48 REMOTE AFTER CREATE code=0
+2026-12-22 13:41:48 REMOTE BEFORE SET
+2026-12-22 13:41:48 REMOTE AFTER SET
+2026-12-22 13:41:48 REMOTE AFTER COMMIT code=0
+2026-12-22 13:41:48 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:41:48 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:41:48 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:41:48 MASS 18.7 at 0.48,-0.18,1.02
+2026-12-22 13:42:01 MESH FG_X code=0 nodes=580564 elements=330415
+2026-12-22 13:42:01 SOLVER FG_X code=0
+2026-12-22 13:42:04 STUDY CREATED FG_Y config=V8_FEA_Idealized
+2026-12-22 13:42:04 CONTACT type=1 option=0
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:42:04 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:42:04 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:42:04 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:42:04 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:42:04 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:42:04 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:42:04 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:42:04 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:42:04 FIXED support_faces=12
+2026-12-22 13:42:04 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:42:04 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:42:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:42:05 REMOTE BEFORE SET
+2026-12-22 13:42:05 REMOTE AFTER SET
+2026-12-22 13:42:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:42:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=5
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=5
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=5
+2026-12-22 13:42:05 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:42:05 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:42:05 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:42:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:42:05 REMOTE BEFORE SET
+2026-12-22 13:42:05 REMOTE AFTER SET
+2026-12-22 13:42:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:42:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:42:05 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:42:05 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:42:05 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:42:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:42:05 REMOTE BEFORE SET
+2026-12-22 13:42:05 REMOTE AFTER SET
+2026-12-22 13:42:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:42:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:42:05 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:42:05 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:42:05 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:42:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:42:05 REMOTE BEFORE SET
+2026-12-22 13:42:05 REMOTE AFTER SET
+2026-12-22 13:42:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:42:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:42:05 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:42:05 GEOMETRY active=45 gussets=4
+2026-12-22 13:42:05 GRAVITY 前视基准面 local=0,-9.81,0 reversed=False,True,False
+2026-12-22 13:42:05 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:42:05 REMOTE BEFORE CREATE kg=18.7
+2026-12-22 13:42:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:42:05 REMOTE BEFORE SET
+2026-12-22 13:42:05 REMOTE AFTER SET
+2026-12-22 13:42:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:42:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:42:05 MASS 18.7 at -0.48,-0.18,1.02
+2026-12-22 13:42:05 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:42:05 REMOTE BEFORE CREATE kg=18.7
+2026-12-22 13:42:05 REMOTE AFTER CREATE code=0
+2026-12-22 13:42:05 REMOTE BEFORE SET
+2026-12-22 13:42:05 REMOTE AFTER SET
+2026-12-22 13:42:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:42:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:42:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:42:05 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:42:05 MASS 18.7 at 0.48,-0.18,1.02
+2026-12-22 13:42:18 MESH FG_Y code=0 nodes=580564 elements=330415
+2026-12-22 13:44:15 SOLVER FG_Y code=0
+2026-12-22 13:44:15 ALL FOUR SOLVED
+2026-12-22 13:47:34 START V8_15_Outer_Gusset_SideR_FG-1 state=0 suppressed=True
+2026-12-22 13:47:34 START V8_15_Outer_Gusset_SideL_FG-1 state=0 suppressed=True
+2026-12-22 13:47:39 REBUILD result=1 needs=0
+2026-12-22 13:47:39 GEOMETRY active=45 gussets=4
+2026-12-22 13:47:42 STUDY CREATED FG_S1 config=V8_FEA_Idealized
+2026-12-22 13:47:42 CONTACT type=1 option=0
+2026-12-22 13:47:42 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:42 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:42 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:42 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:42 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:47:43 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:47:43 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:47:43 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:47:43 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:47:43 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:47:43 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:47:43 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:47:43 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:47:43 FIXED support_faces=12
+2026-12-22 13:47:43 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=5
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=5
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=5
+2026-12-22 13:47:43 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:47:43 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:47:43 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:47:43 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:47:43 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:47:43 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:47:43 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:47:43 GEOMETRY active=45 gussets=4
+2026-12-22 13:47:43 GRAVITY 前视基准面 local=0,0,-9.81 reversed=False,False,True
+2026-12-22 13:47:43 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=15.25
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:47:43 MASS 15.25 at -0.582,0,0.98
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=8.13
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:47:43 MASS 8.13 at -0.982,0,0.98
+2026-12-22 13:47:43 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=15.25
+2026-12-22 13:47:43 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:43 REMOTE BEFORE SET
+2026-12-22 13:47:43 REMOTE AFTER SET
+2026-12-22 13:47:43 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:43 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:47:43 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:43 REMOTE READBACK MASS kg=15.25
+2026-12-22 13:47:43 MASS 15.25 at 0.582,0,0.98
+2026-12-22 13:47:43 REMOTE BEFORE CREATE kg=8.13
+2026-12-22 13:47:44 REMOTE AFTER CREATE code=0
+2026-12-22 13:47:44 REMOTE BEFORE SET
+2026-12-22 13:47:44 REMOTE AFTER SET
+2026-12-22 13:47:44 REMOTE AFTER COMMIT code=0
+2026-12-22 13:47:44 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:47:44 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:44 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:47:44 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:44 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:47:44 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:47:44 REMOTE READBACK MASS kg=8.13
+2026-12-22 13:47:44 MASS 8.13 at 0.982,0,0.98
+2026-12-22 13:47:56 MESH FG_S1 code=0 nodes=580564 elements=330415
+2026-12-22 13:50:00 SOLVER FG_S1 code=0 attempt=1
+2026-12-22 13:50:03 STUDY CREATED FG_S2 config=V8_FEA_Idealized
+2026-12-22 13:50:03 CONTACT type=1 option=0
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:50:03 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:50:03 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:50:03 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:50:03 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:50:03 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:50:03 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:50:03 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:50:03 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:50:03 FIXED support_faces=12
+2026-12-22 13:50:03 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:50:03 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=5
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=5
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=5
+2026-12-22 13:50:04 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:50:04 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:50:04 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:50:04 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:50:04 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:50:04 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:50:04 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:50:04 GEOMETRY active=45 gussets=4
+2026-12-22 13:50:04 GRAVITY 前视基准面 local=-0,-2.94,-9.81 reversed=False,True,True
+2026-12-22 13:50:04 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=12.2
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:50:04 MASS 12.2 at -0.32,-0.32,0.98
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=6.5
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:50:04 MASS 6.5 at -0.32,-0.72,0.98
+2026-12-22 13:50:04 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=12.2
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:04 REMOTE AFTER SET
+2026-12-22 13:50:04 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:04 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:50:04 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:04 REMOTE READBACK MASS kg=12.2
+2026-12-22 13:50:04 MASS 12.2 at 0.32,-0.32,0.98
+2026-12-22 13:50:04 REMOTE BEFORE CREATE kg=6.5
+2026-12-22 13:50:04 REMOTE AFTER CREATE code=0
+2026-12-22 13:50:04 REMOTE BEFORE SET
+2026-12-22 13:50:05 REMOTE AFTER SET
+2026-12-22 13:50:05 REMOTE AFTER COMMIT code=0
+2026-12-22 13:50:05 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:50:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:05 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:50:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:05 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:50:05 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:50:05 REMOTE READBACK MASS kg=6.5
+2026-12-22 13:50:05 MASS 6.5 at 0.32,-0.72,0.98
+2026-12-22 13:50:18 MESH FG_S2 code=0 nodes=580564 elements=330415
+2026-12-22 13:52:24 SOLVER FG_S2 code=0 attempt=1
+2026-12-22 13:52:28 STUDY CREATED FG_X2 config=V8_FEA_Idealized
+2026-12-22 13:52:28 CONTACT type=1 option=0
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1
+2026-12-22 13:52:28 MATERIAL V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:52:28 MATERIAL V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:52:28 MATERIAL V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:52:28 MATERIAL V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:52:28 MATERIAL V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:52:28 MATERIAL V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1
+2026-12-22 13:52:28 MATERIAL V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1
+2026-12-22 13:52:28 MATERIAL V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 MATERIAL V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1
+2026-12-22 13:52:28 FIXED support_faces=12
+2026-12-22 13:52:28 FACE V8_27_Top_Bridge_Plate_FG-1 area_m2=5.87281494373488E-02
+2026-12-22 13:52:28 REMOTE BEFORE CREATE kg=5
+2026-12-22 13:52:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:52:28 REMOTE BEFORE SET
+2026-12-22 13:52:28 REMOTE AFTER SET
+2026-12-22 13:52:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:52:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=5
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=5
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=5
+2026-12-22 13:52:28 MASS 5 at 0,-0.02,1.46
+2026-12-22 13:52:28 FACE V8_32_Root_Motor_Mount_L_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:52:28 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:52:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:52:28 REMOTE BEFORE SET
+2026-12-22 13:52:28 REMOTE AFTER SET
+2026-12-22 13:52:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:52:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:52:28 MASS 2.8 at -0.188,0.132,0.14
+2026-12-22 13:52:28 FACE V8_32_Root_Motor_Mount_R_FG-1 area_m2=3.9003012233622E-03
+2026-12-22 13:52:28 REMOTE BEFORE CREATE kg=2.8
+2026-12-22 13:52:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:52:28 REMOTE BEFORE SET
+2026-12-22 13:52:28 REMOTE AFTER SET
+2026-12-22 13:52:28 REMOTE AFTER COMMIT code=0
+2026-12-22 13:52:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:52:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:28 REMOTE READBACK MASS kg=2.8
+2026-12-22 13:52:28 MASS 2.8 at 0.188,0.132,0.14
+2026-12-22 13:52:28 FACE V8_29_Panel_Carriage_FG-1 area_m2=1.68049668222277E-02
+2026-12-22 13:52:28 REMOTE BEFORE CREATE kg=2.5
+2026-12-22 13:52:28 REMOTE AFTER CREATE code=0
+2026-12-22 13:52:28 REMOTE BEFORE SET
+2026-12-22 13:52:28 REMOTE AFTER SET
+2026-12-22 13:52:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:52:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=2.5
+2026-12-22 13:52:29 MASS 2.5 at 0,0.145,1.15
+2026-12-22 13:52:29 GEOMETRY active=45 gussets=4
+2026-12-22 13:52:29 GRAVITY 前视基准面 local=9.81,0,0 reversed=False,False,False
+2026-12-22 13:52:29 FACE V8_12_Torso_Interface_FG-1 area_m2=3.07995931394766E-02
+2026-12-22 13:52:29 REMOTE BEFORE CREATE kg=18.7
+2026-12-22 13:52:29 REMOTE AFTER CREATE code=0
+2026-12-22 13:52:29 REMOTE BEFORE SET
+2026-12-22 13:52:29 REMOTE AFTER SET
+2026-12-22 13:52:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:52:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:52:29 MASS 18.7 at -0.48,-0.18,1.02
+2026-12-22 13:52:29 FACE V8_12_Torso_Interface_FG-2 area_m2=3.07995931394766E-02
+2026-12-22 13:52:29 REMOTE BEFORE CREATE kg=18.7
+2026-12-22 13:52:29 REMOTE AFTER CREATE code=0
+2026-12-22 13:52:29 REMOTE BEFORE SET
+2026-12-22 13:52:29 REMOTE AFTER SET
+2026-12-22 13:52:29 REMOTE AFTER COMMIT code=0
+2026-12-22 13:52:29 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:52:29 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-22 13:52:29 REMOTE READBACK MASS kg=18.7
+2026-12-22 13:52:29 MASS 18.7 at 0.48,-0.18,1.02
+2026-12-22 13:52:43 MESH FG_X2 code=0 nodes=580564 elements=330415
+2026-12-22 13:54:46 SOLVER FG_X2 code=0 attempt=1
+2026-12-22 13:54:46 SIGNED SOLVES COMPLETE

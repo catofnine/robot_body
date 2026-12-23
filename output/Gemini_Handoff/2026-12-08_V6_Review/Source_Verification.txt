@@ -1,0 +1,5 @@
+V5 native baseline: 38 matching native files
+V5 full manifest exception before V6: V5NativeRunner.swp; excluded from derivation
+V6 copied part files: 24
+Historical comparison baseline: 332 files; writable in preflight: 216
+Historical files compared: 332; differences: 0

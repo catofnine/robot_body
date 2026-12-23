@@ -1,0 +1,6 @@
+Resume audit 2026-12-09.
+Original V8 manifest: 175 tracked items, untracked files 0 at the start of review, only DFMV8.swp differed.
+DFMV8.swp previous SHA-256: B6001A53ADAFAF9D513C0428A8DA95B0A91EAC9F058DFE918B0B5B4AEFDFA1A7
+DFMV8.swp observed SHA-256: 9E2848A64A6F1A4BC08C525A4E602562CC258C217B86147D014A6AF29826967C
+The macro container was not run during the resumed audit. Files with matching original hashes include the delivered SLDASM and all 62 delivered SLDPRT files.
+V7 original manifest: 147 matching items. V1–V7 historical snapshot: 616 matching items by SHA-256, last-write time, and read-only attribute.

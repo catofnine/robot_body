@@ -1,0 +1,2 @@
+Historical audit PASS. 91 file hashes, last-write timestamps and read-only flags match. CAD_V2_1 manifest 17/17.
+V4 isolation audit PASS. V3 source baseline unchanged for all 41 files, including 24 native CAD files. The xArm source STEP is unchanged.

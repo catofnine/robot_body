@@ -1,0 +1,163 @@
+{
+  "thresholdMm3": 0.01,
+  "continuousSweptBoundingBoxLowerBounds": {
+    "arms_front": {
+      "mm": 35.62653483851609,
+      "pair": [
+        "V6_20_Fall_Arrestor_Left:R",
+        "V6_25_Front_Tie_Plate_380"
+      ]
+    },
+    "arms_track": {
+      "mm": 74.99999972000002,
+      "pair": [
+        "V6_17_Nut_Bracket:L",
+        "V6_28_Rear_Slide_Track_L"
+      ]
+    },
+    "arms_gussets": {
+      "mm": 9.21954421866168,
+      "pair": [
+        "V6_06_Carrier:L",
+        "V6_15_Outer_Gusset_SideL"
+      ]
+    },
+    "arms_bridge": {
+      "mm": 131.66813166987293,
+      "pair": [
+        "V6_XI1305_Single:L",
+        "V6_27_Top_Bridge_Plate"
+      ]
+    },
+    "panel_motor_coupling": {
+      "mm": 97.54220034339097,
+      "pair": [
+        "V6_30_Control_Panel",
+        "V6_18_Motor_Mount:L"
+      ]
+    },
+    "panel_rear_gussets": {
+      "mm": 383.5311415280521,
+      "pair": [
+        "V6_30_Control_Panel",
+        "V6_15_Outer_Gusset_RearL"
+      ]
+    }
+  },
+  "audit": [
+    {
+      "name": "V6_Arms_Lowest_Panel_Mid",
+      "l": 0,
+      "r": 0,
+      "z": 900,
+      "pin": true,
+      "interference": [
+        {
+          "a": "V6_02_Column:L",
+          "b": "V6_15_Outer_Gusset_SideL",
+          "volumeMm3": 16501.333333333416
+        },
+        {
+          "a": "V6_02_Column:R",
+          "b": "V6_15_Outer_Gusset_SideR",
+          "volumeMm3": 16501.333333335842
+        }
+      ]
+    },
+    {
+      "name": "V6_Arms_Middle_Panel_Mid",
+      "l": 300,
+      "r": 300,
+      "z": 900,
+      "pin": true,
+      "interference": [
+        {
+          "a": "V6_02_Column:L",
+          "b": "V6_15_Outer_Gusset_SideL",
+          "volumeMm3": 16501.333333333416
+        },
+        {
+          "a": "V6_02_Column:R",
+          "b": "V6_15_Outer_Gusset_SideR",
+          "volumeMm3": 16501.333333335842
+        }
+      ]
+    },
+    {
+      "name": "V6_Arms_Highest_Panel_Top",
+      "l": 600,
+      "r": 600,
+      "z": 1150,
+      "pin": true,
+      "interference": [
+        {
+          "a": "V6_02_Column:L",
+          "b": "V6_15_Outer_Gusset_SideL",
+          "volumeMm3": 16501.333333333416
+        },
+        {
+          "a": "V6_02_Column:R",
+          "b": "V6_15_Outer_Gusset_SideR",
+          "volumeMm3": 16501.333333335842
+        }
+      ]
+    },
+    {
+      "name": "V6_Interactive_Travel",
+      "l": 300,
+      "r": 300,
+      "z": 900,
+      "pin": false,
+      "interference": [
+        {
+          "a": "V6_02_Column:L",
+          "b": "V6_15_Outer_Gusset_SideL",
+          "volumeMm3": 16501.333333333416
+        },
+        {
+          "a": "V6_02_Column:R",
+          "b": "V6_15_Outer_Gusset_SideR",
+          "volumeMm3": 16501.333333335842
+        }
+      ]
+    },
+    {
+      "name": "asymmetric_low_high_panel_min",
+      "l": 0,
+      "r": 600,
+      "z": 650,
+      "pin": false,
+      "interference": [
+        {
+          "a": "V6_02_Column:L",
+          "b": "V6_15_Outer_Gusset_SideL",
+          "volumeMm3": 16501.333333333416
+        },
+        {
+          "a": "V6_02_Column:R",
+          "b": "V6_15_Outer_Gusset_SideR",
+          "volumeMm3": 16501.333333335842
+        }
+      ]
+    },
+    {
+      "name": "asymmetric_high_low_panel_max",
+      "l": 600,
+      "r": 0,
+      "z": 1150,
+      "pin": false,
+      "interference": [
+        {
+          "a": "V6_02_Column:L",
+          "b": "V6_15_Outer_Gusset_SideL",
+          "volumeMm3": 16501.333333333416
+        },
+        {
+          "a": "V6_02_Column:R",
+          "b": "V6_15_Outer_Gusset_SideR",
+          "volumeMm3": 16501.333333335842
+        }
+      ]
+    }
+  ]
+}

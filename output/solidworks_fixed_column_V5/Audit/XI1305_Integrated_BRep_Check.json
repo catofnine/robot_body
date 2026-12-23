@@ -1,0 +1,36 @@
+{
+  "scope": "Arm-to-modeled-envelope pairs; fixed source pose",
+  "twoDirectArmsXSeparationMm": 476.4014347879409,
+  "audit": [
+    {
+      "mode": "SingleArm_Mode",
+      "liftMm": 0,
+      "hits": []
+    },
+    {
+      "mode": "SingleArm_Mode",
+      "liftMm": 300,
+      "hits": []
+    },
+    {
+      "mode": "SingleArm_Mode",
+      "liftMm": 600,
+      "hits": []
+    },
+    {
+      "mode": "DualArm_Torso_Mode",
+      "liftMm": 0,
+      "hits": []
+    },
+    {
+      "mode": "DualArm_Torso_Mode",
+      "liftMm": 300,
+      "hits": []
+    },
+    {
+      "mode": "DualArm_Torso_Mode",
+      "liftMm": 600,
+      "hits": []
+    }
+  ]
+}

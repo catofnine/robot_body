@@ -1,0 +1,65 @@
+1 V8_15_Outer_Gusset_FrontL [-115. -140.   36. -105.  -80.  176.] 42000
+2 V8_15_Outer_Gusset_FrontR [ 105. -140.   36.  115.  -80.  176.] 42000
+3 V8_15_Outer_Gusset_RearL [-115.   80.   36. -105.  140.  176.] 42000
+4 V8_15_Outer_Gusset_RearR [105.  80.  36. 115. 140. 176.] 42000
+5 V8_15_Outer_Gusset_SideL [-220.  -42.   36. -160.  -32.  176.] 15303
+6 V8_15_Outer_Gusset_SideR [160.    32.    95.2  194.63  42.   176.  ] 6177
+7 V8_31_Root_Bearing_Pedestal_L [-228.  -37.   20. -160.   32.   65.] 70002
+8 V8_31_Root_Bearing_Pedestal_R [160. -37.  20. 228.  32.  65.] 70002
+9 V8_01_Unified_Base [-260. -180.   -0.  260.  180.   20.] 3719657
+10 V8_13_Unified_Flange_RevA [-240. -160.   20.  240.  160.   36.] 1378368
+11 V8_27_Top_Bridge_Plate [-170.  -90. 1320.  170.   90. 1340.] 1204535
+12 V8_25_Front_Tie_Plate_380 [-160.  -96.  380.  160.  -80.  520.] 695838
+13 V8_25_Front_Tie_Plate_820 [-160.  -96.  820.  160.  -80.  960.] 695838
+14 V8_26_Rear_Tie_Base [-160.   80.  520.  160.   92. 1270.] 2857957
+15 V8_28_Rear_Slide_Track_L [-116.   92.  580.  -84.  112. 1230.] 146598
+16 V8_28_Rear_Slide_Track_R [  84.   92.  580.  116.  112. 1230.] 142391
+17 V8_32_Root_Motor_Mount_L [-250.   86.   20. -126.  178.   65.] 131344
+18 V8_32_Root_Motor_Mount_R [126.  86.  20. 250. 178.  65.] 131344
+19 V8_02_Column_L [-195.  -80.   20.    0.   80. 1320.] 10589220
+20 V8_06_Carrier [-242.  -83.  785. -222.   83. 1175.] 1280358
+21 V8_12_Torso_Interface [-262.  -83.  880. -242.   83. 1080.] 645848
+22 V8_02_Column_R [  -0.  -80.   20.  195.   80. 1320.] 10589220
+23 V8_06_Carrier [ 222.  -83.  785.  242.   83. 1175.] 1280358
+24 V8_12_Torso_Interface [ 242.  -83.  880.  262.   83. 1080.] 645848
+25 V8_29_Panel_Carriage [-112.     98.15 1087.21  112.    159.65 1214.08] 331184
+26 FEA_Annular_Footprint [-218.6 -153.6   -2.  -191.4 -126.4    0. ] 854
+27 FEA_Annular_Footprint [-141.6 -153.6   -2.  -114.4 -126.4    0. ] 854
+28 FEA_Annular_Footprint [ -56.6 -153.6   -2.   -29.4 -126.4    0. ] 854
+29 FEA_Annular_Footprint [  29.4 -153.6   -2.    56.6 -126.4    0. ] 854
+30 FEA_Annular_Footprint [ 114.4 -153.6   -2.   141.6 -126.4    0. ] 854
+31 FEA_Annular_Footprint [ 191.4 -153.6   -2.   218.6 -126.4    0. ] 854
+32 FEA_Annular_Footprint [-103.6  128.4   -2.   -76.4  155.6    0. ] 854
+33 FEA_Annular_Footprint [-71.6 128.4  -2.  -44.4 155.6   0. ] 854
+34 FEA_Annular_Footprint [-35.6 128.4  -2.   -8.4 155.6   0. ] 854
+35 FEA_Annular_Footprint [  8.4 128.4  -2.   35.6 155.6   0. ] 854
+36 FEA_Annular_Footprint [ 44.4 128.4  -2.   71.6 155.6   0. ] 854
+37 FEA_Annular_Footprint [ 76.4 128.4  -2.  103.6 155.6   0. ] 854
+38 FEA_Rigid_Slide_Link [-222.  -63.  819. -192.  -47.  851.] 15360
+39 FEA_Rigid_Slide_Link [-222.  -63. 1119. -192.  -47. 1151.] 15360
+40 FEA_Rigid_Slide_Link [-222.   47.  819. -192.   63.  851.] 15360
+41 FEA_Rigid_Slide_Link [-222.   47. 1119. -192.   63. 1151.] 15360
+42 FEA_Rigid_Slide_Link [192. -63. 819. 222. -47. 851.] 15360
+43 FEA_Rigid_Slide_Link [ 192.  -63. 1119.  222.  -47. 1151.] 15360
+44 FEA_Rigid_Slide_Link [192.  47. 819. 222.  63. 851.] 15360
+45 FEA_Rigid_Slide_Link [ 192.   47. 1119.  222.   63. 1151.] 15360
+46 FEA_Panel_Link [-108.     95.   1127.5   -92.     98.15 1172.5 ] 2268
+47 FEA_Panel_Link [  92.     95.   1127.5   108.     98.15 1172.5 ] 2268
+fragments 47 []
+Warning : 4 ill-shaped tets are still in the mesh
+Warning : 2 ill-shaped tets are still in the mesh
+Warning : 2 ill-shaped tets are still in the mesh
+Warning : 1 ill-shaped tets are still in the mesh
+Warning : ------------------------------
+Warning : Mesh generation error summary
+Warning :     4 warnings
+Warning :     0 errors
+Warning : Check the full log for details
+Warning : ------------------------------
+remote 11 [(58728.14943734883, 2400, (3.5398825557448666e-12, 8.749884193948507e-16, 1340.0))]
+remote 17 [(3900.3012233621985, 880, (-188.00000000000384, 131.99999999999974, 65.0))]
+remote 18 [(3900.3012233621957, 979, (188.0000000000004, 131.99999999999974, 65.0))]
+remote 21 [(30799.593139476638, 3254, (-262.0, -7.360128192716969e-13, 980.0369703019165))]
+remote 24 [(30799.593139476638, 3697, (262.0, 7.360128192716969e-13, 980.0369703019165))]
+remote 25 [(16804.966822227747, 3773, (2.9193742734051936e-14, 142.8296291314062, 1151.2940952255105))]
+nodes 146634

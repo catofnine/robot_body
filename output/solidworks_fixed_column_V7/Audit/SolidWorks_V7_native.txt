@@ -1,0 +1,326 @@
+REVISION 32.0.1
+PART REBUILD V7_02_Column result=True needs=0 solids=1
+PART ACTIVATE V7_02_Column code=0
+PART SAVE RESULT V7_02_Column result=True err=0 warning=0
+PART SAVED V7_02_Column warning=0
+ERROR import STEP into V7 (4101) Expected part V7_13_Unified_Flange
+REVISION 32.0.1
+Existing native part V7_02_Column
+PART REBUILD V7_13_Unified_Flange result=True needs=0 solids=1
+PART ACTIVATE V7_13_Unified_Flange code=0
+PART SAVE RESULT V7_13_Unified_Flange result=True err=0 warning=0
+PART SAVED V7_13_Unified_Flange warning=0
+PART REBUILD V7_15_Outer_Gusset_SideL result=True needs=0 solids=1
+PART ACTIVATE V7_15_Outer_Gusset_SideL code=0
+PART SAVE RESULT V7_15_Outer_Gusset_SideL result=True err=0 warning=0
+PART SAVED V7_15_Outer_Gusset_SideL warning=0
+PART REBUILD V7_15_Outer_Gusset_SideR result=True needs=0 solids=1
+PART ACTIVATE V7_15_Outer_Gusset_SideR code=0
+PART SAVE RESULT V7_15_Outer_Gusset_SideR result=True err=0 warning=0
+PART SAVED V7_15_Outer_Gusset_SideR warning=0
+PART REBUILD V7_27_Top_Bridge_Plate result=True needs=0 solids=1
+PART ACTIVATE V7_27_Top_Bridge_Plate code=0
+PART SAVE RESULT V7_27_Top_Bridge_Plate result=True err=0 warning=0
+PART SAVED V7_27_Top_Bridge_Plate warning=0
+PART REBUILD V7_05_Screw result=True needs=0 solids=1
+PART ACTIVATE V7_05_Screw code=0
+PART SAVE RESULT V7_05_Screw result=True err=0 warning=0
+PART SAVED V7_05_Screw warning=0
+PART REBUILD V7_11_Nut result=True needs=0 solids=1
+PART ACTIVATE V7_11_Nut code=0
+PART SAVE RESULT V7_11_Nut result=True err=0 warning=0
+PART SAVED V7_11_Nut warning=0
+PART REBUILD V7_17_Nut_Bracket result=True needs=0 solids=1
+PART ACTIVATE V7_17_Nut_Bracket code=0
+PART SAVE RESULT V7_17_Nut_Bracket result=True err=0 warning=0
+PART SAVED V7_17_Nut_Bracket warning=0
+PART REBUILD V7_14_Bearing_BK15 result=True needs=0 solids=1
+PART ACTIVATE V7_14_Bearing_BK15 code=0
+PART SAVE RESULT V7_14_Bearing_BK15 result=True err=0 warning=0
+PART SAVED V7_14_Bearing_BK15 warning=0
+PART REBUILD V7_14_Bearing_BF15 result=True needs=0 solids=1
+PART ACTIVATE V7_14_Bearing_BF15 code=0
+PART SAVE RESULT V7_14_Bearing_BF15 result=True err=0 warning=0
+PART SAVED V7_14_Bearing_BF15 warning=0
+PART REBUILD V7_36_Upper_Float_Seat result=True needs=0 solids=1
+PART ACTIVATE V7_36_Upper_Float_Seat code=0
+PART SAVE RESULT V7_36_Upper_Float_Seat result=True err=0 warning=0
+PART SAVED V7_36_Upper_Float_Seat warning=0
+PART REBUILD V7_21_Poly_Buffer_Lower_Left result=True needs=0 solids=1
+PART ACTIVATE V7_21_Poly_Buffer_Lower_Left code=0
+PART SAVE RESULT V7_21_Poly_Buffer_Lower_Left result=True err=0 warning=0
+PART SAVED V7_21_Poly_Buffer_Lower_Left warning=0
+PART REBUILD V7_21_Poly_Buffer_Lower_Right result=True needs=0 solids=1
+PART ACTIVATE V7_21_Poly_Buffer_Lower_Right code=0
+PART SAVE RESULT V7_21_Poly_Buffer_Lower_Right result=True err=0 warning=0
+PART SAVED V7_21_Poly_Buffer_Lower_Right warning=0
+PART REBUILD V7_21_Poly_Buffer_Upper_Left result=True needs=0 solids=1
+PART ACTIVATE V7_21_Poly_Buffer_Upper_Left code=0
+PART SAVE RESULT V7_21_Poly_Buffer_Upper_Left result=True err=0 warning=0
+PART SAVED V7_21_Poly_Buffer_Upper_Left warning=0
+PART REBUILD V7_21_Poly_Buffer_Upper_Right result=True needs=0 solids=1
+PART ACTIVATE V7_21_Poly_Buffer_Upper_Right code=0
+PART SAVE RESULT V7_21_Poly_Buffer_Upper_Right result=True err=0 warning=0
+PART SAVED V7_21_Poly_Buffer_Upper_Right warning=0
+PART REBUILD V7_31_Root_Bearing_Pedestal_L result=True needs=0 solids=1
+PART ACTIVATE V7_31_Root_Bearing_Pedestal_L code=0
+PART SAVE RESULT V7_31_Root_Bearing_Pedestal_L result=True err=0 warning=0
+PART SAVED V7_31_Root_Bearing_Pedestal_L warning=0
+PART REBUILD V7_32_Root_Motor_Mount_L result=True needs=0 solids=1
+PART ACTIVATE V7_32_Root_Motor_Mount_L code=0
+PART SAVE RESULT V7_32_Root_Motor_Mount_L result=True err=0 warning=0
+PART SAVED V7_32_Root_Motor_Mount_L warning=0
+PART REBUILD V7_19_Servo_Motor_L result=True needs=0 solids=1
+PART ACTIVATE V7_19_Servo_Motor_L code=0
+PART SAVE RESULT V7_19_Servo_Motor_L result=True err=0 warning=0
+PART SAVED V7_19_Servo_Motor_L warning=0
+PART REBUILD V7_33_Timing_Pulley_Screw_L result=True needs=0 solids=1
+PART ACTIVATE V7_33_Timing_Pulley_Screw_L code=0
+PART SAVE RESULT V7_33_Timing_Pulley_Screw_L result=True err=0 warning=0
+PART SAVED V7_33_Timing_Pulley_Screw_L warning=0
+PART REBUILD V7_33_Timing_Pulley_Motor_L result=True needs=0 solids=1
+PART ACTIVATE V7_33_Timing_Pulley_Motor_L code=0
+PART SAVE RESULT V7_33_Timing_Pulley_Motor_L result=True err=0 warning=0
+PART SAVED V7_33_Timing_Pulley_Motor_L warning=0
+PART REBUILD V7_34_Timing_Belt_L result=True needs=0 solids=1
+PART ACTIVATE V7_34_Timing_Belt_L code=0
+PART SAVE RESULT V7_34_Timing_Belt_L result=True err=0 warning=0
+PART SAVED V7_34_Timing_Belt_L warning=0
+PART REBUILD V7_35_Timing_Guard_L result=True needs=0 solids=1
+PART ACTIVATE V7_35_Timing_Guard_L code=0
+PART SAVE RESULT V7_35_Timing_Guard_L result=True err=0 warning=0
+PART SAVED V7_35_Timing_Guard_L warning=0
+PART REBUILD V7_31_Root_Bearing_Pedestal_R result=True needs=0 solids=1
+PART ACTIVATE V7_31_Root_Bearing_Pedestal_R code=0
+PART SAVE RESULT V7_31_Root_Bearing_Pedestal_R result=True err=0 warning=0
+PART SAVED V7_31_Root_Bearing_Pedestal_R warning=0
+PART REBUILD V7_32_Root_Motor_Mount_R result=True needs=0 solids=1
+PART ACTIVATE V7_32_Root_Motor_Mount_R code=0
+PART SAVE RESULT V7_32_Root_Motor_Mount_R result=True err=0 warning=0
+PART SAVED V7_32_Root_Motor_Mount_R warning=0
+PART REBUILD V7_19_Servo_Motor_R result=True needs=0 solids=1
+PART ACTIVATE V7_19_Servo_Motor_R code=0
+PART SAVE RESULT V7_19_Servo_Motor_R result=True err=0 warning=0
+PART SAVED V7_19_Servo_Motor_R warning=0
+PART REBUILD V7_33_Timing_Pulley_Screw_R result=True needs=0 solids=1
+PART ACTIVATE V7_33_Timing_Pulley_Screw_R code=0
+PART SAVE RESULT V7_33_Timing_Pulley_Screw_R result=True err=0 warning=0
+PART SAVED V7_33_Timing_Pulley_Screw_R warning=0
+PART REBUILD V7_33_Timing_Pulley_Motor_R result=True needs=0 solids=1
+PART ACTIVATE V7_33_Timing_Pulley_Motor_R code=0
+PART SAVE RESULT V7_33_Timing_Pulley_Motor_R result=True err=0 warning=0
+PART SAVED V7_33_Timing_Pulley_Motor_R warning=0
+PART REBUILD V7_34_Timing_Belt_R result=True needs=0 solids=1
+PART ACTIVATE V7_34_Timing_Belt_R code=0
+PART SAVE RESULT V7_34_Timing_Belt_R result=True err=0 warning=0
+PART SAVED V7_34_Timing_Belt_R warning=0
+PART REBUILD V7_35_Timing_Guard_R result=True needs=0 solids=1
+PART ACTIVATE V7_35_Timing_Guard_R code=0
+PART SAVE RESULT V7_35_Timing_Guard_R result=True err=0 warning=0
+PART SAVED V7_35_Timing_Guard_R warning=0
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_01_Unified_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_15_Outer_Gusset_FrontL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_15_Outer_Gusset_FrontR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_15_Outer_Gusset_RearL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_15_Outer_Gusset_RearR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_25_Front_Tie_Plate_380.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_25_Front_Tie_Plate_820.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_26_Rear_Tie_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_28_Rear_Slide_Track_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_28_Rear_Slide_Track_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_13_Unified_Flange.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_15_Outer_Gusset_SideL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_15_Outer_Gusset_SideR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_27_Top_Bridge_Plate.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_31_Root_Bearing_Pedestal_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_32_Root_Motor_Mount_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_19_Servo_Motor_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_33_Timing_Pulley_Screw_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_33_Timing_Pulley_Motor_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_34_Timing_Belt_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_35_Timing_Guard_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_31_Root_Bearing_Pedestal_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_32_Root_Motor_Mount_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_19_Servo_Motor_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_33_Timing_Pulley_Screw_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_33_Timing_Pulley_Motor_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_34_Timing_Belt_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_35_Timing_Guard_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_02_Column.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_36_Upper_Float_Seat.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_07_Block_Lower_Left.SLDPRT
+MATE V7_Rigid_L_V7_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_08_Block_Upper_Left.SLDPRT
+MATE V7_Rigid_L_V7_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_09_Block_Lower_Right.SLDPRT
+MATE V7_Rigid_L_V7_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_10_Block_Upper_Right.SLDPRT
+MATE V7_Rigid_L_V7_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_20_Fall_Arrestor_Left.SLDPRT
+MATE V7_Rigid_L_V7_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_20_Fall_Arrestor_Right.SLDPRT
+MATE V7_Rigid_L_V7_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_12_Torso_Interface.SLDPRT
+MATE V7_Rigid_L_V7_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_XI1305_Single.SLDPRT
+MATE V7_Rigid_L_V7_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_11_Nut.SLDPRT
+MATE V7_Rigid_L_V7_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_17_Nut_Bracket.SLDPRT
+MATE V7_Rigid_L_V7_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_02_Column.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_36_Upper_Float_Seat.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_07_Block_Lower_Left.SLDPRT
+MATE V7_Rigid_R_V7_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_08_Block_Upper_Left.SLDPRT
+MATE V7_Rigid_R_V7_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_09_Block_Lower_Right.SLDPRT
+MATE V7_Rigid_R_V7_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_10_Block_Upper_Right.SLDPRT
+MATE V7_Rigid_R_V7_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_20_Fall_Arrestor_Left.SLDPRT
+MATE V7_Rigid_R_V7_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_20_Fall_Arrestor_Right.SLDPRT
+MATE V7_Rigid_R_V7_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_12_Torso_Interface.SLDPRT
+MATE V7_Rigid_R_V7_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_XI1305_Single.SLDPRT
+MATE V7_Rigid_R_V7_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_11_Nut.SLDPRT
+MATE V7_Rigid_R_V7_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_17_Nut_Bracket.SLDPRT
+MATE V7_Rigid_R_V7_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_29_Panel_Carriage.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_30_Control_Panel.SLDPRT
+MATE V7_Rigid_Screen
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V7\Parts\V7_31_Panel_Lock_Pin.SLDPRT
+MATE V7_Rigid_Pin
+MATE V7_Guide0_0
+MATE V7_Guide1_0
+MATE V7_Travel_Limit_0
+MATE V7_Guide0_1
+MATE V7_Guide1_1
+MATE V7_Travel_Limit_1
+MATE V7_Guide0_2
+MATE V7_Guide1_2
+MATE V7_Travel_Limit_2
+MATE V7_Height_0_0
+MATE V7_Height_1_0
+MATE V7_Height_2_0
+MATE V7_Height_0_1
+MATE V7_Height_1_1
+MATE V7_Height_2_1
+MATE V7_Height_0_2
+MATE V7_Height_1_2
+MATE V7_Height_2_2
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+ASSEMBLY SAVED E:\research\robot_body\output\solidworks_fixed_column_V7\Dual_Column_BackToBack_V7.SLDASM
+POSITION V7_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V7_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V7_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V7_Arms_Lowest_Panel_Mid
+INTERFERENCE V7_Arms_Lowest_Panel_Mid 0
+SCREEN Rear_Root_Full_V7
+SCREEN Rear_Root_Drive_V7
+POSITION V7_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V7_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V7_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V7_Arms_Middle_Panel_Mid
+INTERFERENCE V7_Arms_Middle_Panel_Mid 0
+SCREEN Front_V7
+SCREEN Side_V7
+SCREEN Top_Optics_V7
+SCREEN Isometric_V7
+POSITION V7_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V7_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V7_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V7_Arms_Highest_Panel_Top
+INTERFERENCE V7_Arms_Highest_Panel_Top 0
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V7_Interactive_Travel group=0 z_mm=300
+POSITION V7_Interactive_Travel group=1 z_mm=300
+POSITION V7_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V7_Interactive_Travel
+INTERFERENCE V7_Interactive_Travel 0
+FINAL SAVE e=0 w=0
+COMPLETE
+PART CHECK V7_01_Unified_Base.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_02_Column.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_03_Rail_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_04_Rail_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_05_Screw.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_06_Carrier.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_07_Block_Lower_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_08_Block_Upper_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_09_Block_Lower_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_10_Block_Upper_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_11_Nut.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_12_Torso_Interface.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_13_Unified_Flange.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_14_Bearing_BF15.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_14_Bearing_BK15.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_FrontL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_FrontR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_RearL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_RearR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_SideL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_SideR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_17_Nut_Bracket.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_19_Servo_Motor_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_19_Servo_Motor_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_20_Fall_Arrestor_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_20_Fall_Arrestor_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Lower_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Lower_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Upper_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Upper_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_25_Front_Tie_Plate_380.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_25_Front_Tie_Plate_820.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_26_Rear_Tie_Base.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_27_Top_Bridge_Plate.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_28_Rear_Slide_Track_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_28_Rear_Slide_Track_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_29_Panel_Carriage.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_30_Control_Panel.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_31_Panel_Lock_Pin.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_31_Root_Bearing_Pedestal_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_31_Root_Bearing_Pedestal_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_32_Root_Motor_Mount_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_32_Root_Motor_Mount_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Motor_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Motor_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Screw_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Screw_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_34_Timing_Belt_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_34_Timing_Belt_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_35_Timing_Guard_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_35_Timing_Guard_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_36_Upper_Float_Seat.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_XI1305_Single.SLDPRT rebuilt=True solids=14 needs=0
+PART CHECK COMPLETE files=53
+SCREEN Top_Optics_V7 local
+SCREEN Rear_Root_Oblique_V7

@@ -1,0 +1,621 @@
+V3 source audit: 24 native CAD / 40 manifest entries checked. User approved using current disk baseline. Previous native mismatches: 23. See V3_Preexisting_Drift.csv. Read-only set on 41 files; all 41 historical V3 files now read-only. Content and last-write timestamps preserved.
+Historical V1, V2, V2.1 checks PASS.
+V4 native files staged pending reference rewrite.
+Vendor STEP files found: 0.
+xArm 7 XS1305 verified input copy SHA-256 0DB7D5FAF55E9C58D26C4407D5ED18A3E6A65BCFB0767BF3427A03A46B845821. Confirmed end load 3.5 kg each.
+V3 derivation revision=32.0.1
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_01_Base.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_02_Column.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_03_Rail_Left.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_04_Rail_Right.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_05_Screw.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_06_Carrier.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_07_Block_Lower_Left.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_08_Block_Upper_Left.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_09_Block_Lower_Right.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_10_Block_Upper_Right.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_11_Nut.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_12_Torso_Interface.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_13_Column_Flange.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_14_Bearing_Envelope.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_15_Rear_Gusset.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_16_Front_Gusset.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_17_Nut_Bracket.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_22_Upper_Thrust_Support.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_18_Motor_Mount.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_19_Servo_Motor.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_23_Coupling_Envelope.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_20_Fall_Arrestor.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_21_Poly_Buffer.SLDPRT
+Stored dependency check: 23 unique V4 parts
+All assembly references point to V4 Parts
+All assembly references point to V4 Parts
+V4_Lowest resolved_components=29
+rebuild force=True edit=True needs=False
+DERIVED_V3_GEOMETRY V4_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+DERIVED_V3_GEOMETRY V4_Lowest interference_count=5
+interference_mm3=32307.7921867465
+interference_mm3=6189.11999999986
+interference_mm3=6189.11999999986
+interference_mm3=2474.23316891004
+interference_mm3=2474.23316891004
+V3 ERROR stage=check inherited geometry and mates number=4101 description=assembly has interferences
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+SOURCE_BASELINE V4_Lowest interference_count=5
+SOURCE_BASELINE V4_Lowest CLASH 32307.792 mm3  [V4_14_Bearing_Envelope-1 xyz=0,-161,20] [V4_17_Nut_Bracket-1 xyz=0,-161,50]
+SOURCE_BASELINE V4_Lowest CLASH 6189.120 mm3  [V4_13_Column_Flange-1 xyz=0,0,20] [V4_20_Fall_Arrestor-1 xyz=-120,-158,80.0000000000001]
+SOURCE_BASELINE V4_Lowest CLASH 6189.120 mm3  [V4_13_Column_Flange-1 xyz=0,0,20] [V4_20_Fall_Arrestor-2 xyz=120,-158,80.0000000000001]
+SOURCE_BASELINE V4_Lowest CLASH 2474.233 mm3  [V4_17_Nut_Bracket-1 xyz=0,-161,50] [V4_21_Poly_Buffer-2 xyz=32,-198,46]
+SOURCE_BASELINE V4_Lowest CLASH 2474.233 mm3  [V4_17_Nut_Bracket-1 xyz=0,-161,50] [V4_21_Poly_Buffer-1 xyz=-32,-198,46]
+rebuild force=True edit=True needs=False
+SOURCE_BASELINE V4_Middle interference_count=0
+rebuild force=True edit=True needs=False
+SOURCE_BASELINE V4_Highest interference_count=0
+rebuild force=True edit=True needs=False
+SOURCE_BASELINE V4_Travel interference_count=0
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+V4 assembly baseline and configurations saved after recording inherited clashes
+ARM_STEP_IMPORTED docType=2 code=0 name=xArm7_XS1305
+rebuild force=True edit=True needs=False
+ARM_BODY_COUNT=16
+ARM_BODY 1305Xarm7_P01-95-1-solid1 box_mm= -76.883 130.658 -43.977 19.114 168.008 52.021
+ARM_BODY 1305Xarm7_P07-1-solid2 box_mm= -89.715 214.274 -147.492 -80.708 255.774 -106.641
+ARM_BODY 1305Xarm7-P03-1-solid1 box_mm= -147.392 235.758 -44.478 15.615 434.838 52.522
+ARM_BODY 1305Xarm7_P08-1-solid1 box_mm= -82.885 138.524 -241.047 10.115 171.524 -163.047
+ARM_BODY 1305Xarm7-P04-1-solid2 box_mm= -97.577 467.338 -92.901 15.598 621.823 48.510
+ARM_BODY 1305Xarm7_P07-1-solid3 box_mm= -87.477 196.477 -241.053 10.128 273.570 -87.529
+ARM_BODY 1305Xarm7-P02-1-solid1 box_mm= -77.889 168.258 -44.478 28.288 332.978 52.522
+ARM_BODY 1305Xarm7-P04-1-solid1 box_mm= -14.835 532.819 -92.901 17.165 621.819 -3.901
+ARM_BODY 1305Xarm7-P02-1-solid2 box_mm= -87.885 235.758 -44.478 -58.385 332.758 52.522
+ARM_BODY 1305Xarm7-P05-1-solid2 box_mm= -73.885 414.974 -171.147 16.115 448.074 -81.147
+ARM_BODY 1305Xarm7-P03-1-solid2 box_mm= -73.385 435.088 -40.478 15.615 467.088 48.522
+ARM_BODY 1305Xarm7-P05-1-solid1 box_mm= -73.394 448.324 -170.647 80.051 621.821 -3.903
+ARM_BODY 1305Xarm7_P06-1-solid1 box_mm= -16.785 196.524 -164.647 -4.885 273.524 -87.647
+ARM_BODY 1305Xarm7_P07-1-solid1 box_mm= -67.885 167.774 -241.047 10.115 198.774 -163.047
+ARM_BODY 1305Xarm7_P06-1-solid2 box_mm= -73.885 196.517 -171.147 57.294 416.724 -81.147
+ARM_BODY 1305Xarm7_P01-95-1-solid2 box_mm= -91.885 17.658 -58.978 34.115 130.658 67.022
+ARM_BASE_CYLINDER  -28.885 17.658 4.022 0.000 1000.000 0.000 63.000
+All assembly references point to V4 Parts
+Mate V4_Rigid_V3_Nut_Bracket
+rebuild force=True edit=True needs=False
+Mate V4_V3_Rigid_Brake_Left
+rebuild force=True edit=True needs=False
+Mate V4_V3_Rigid_Brake_Right
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V4_REPAIRED Lowest interference_count=0
+V4_MOTION Lowest carrier_offset_mm=0
+V4_MOTION Lowest V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Lowest V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Lowest V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Lowest V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Lowest V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Lowest V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Lowest V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Lowest V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Lowest V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+rebuild force=True edit=True needs=False
+V4_REPAIRED Middle interference_count=0
+V4_MOTION Middle carrier_offset_mm=300
+V4_MOTION Middle V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Middle V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Middle V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Middle V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Middle V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Middle V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Middle V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Middle V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Middle V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+rebuild force=True edit=True needs=False
+V4_REPAIRED Highest interference_count=0
+V4_MOTION Highest carrier_offset_mm=600
+V4_MOTION Highest V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Highest V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Highest V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Highest V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Highest V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Highest V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Highest V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Highest V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Highest V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+rebuild force=True edit=True needs=False
+V4_REPAIRED Travel interference_count=0
+V4_MOTION Travel carrier_offset_mm=294.500070806652
+V4_MOTION Travel V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Travel V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Travel V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Travel V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Travel V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Travel V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Travel V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Travel V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Travel V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V4_25_End_Load_3p5kg.SLDPRT kg 3.5 override True
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_25_End_Load_3p5kg.SLDPRT status=True error=0 warning=0
+added V4_22_Shoulder_Bracket
+Mate V4_Rigid_Shoulder
+added V4_24_xArm7_XS1305
+Mate V4_Rigid_xArm_-1
+added V4_24_xArm7_XS1305
+Mate V4_Rigid_xArm_1
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Lowest interference_count=0
+V4_MOTION Lowest carrier_offset_mm=0
+V4_MOTION Lowest V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Lowest V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Lowest V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Lowest V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Lowest V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Lowest V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Lowest V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Lowest V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Lowest V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Middle interference_count=0
+V4_MOTION Middle carrier_offset_mm=300
+V4_MOTION Middle V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Middle V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Middle V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Middle V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Middle V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Middle V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Middle V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Middle V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Middle V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Highest interference_count=0
+V4_MOTION Highest carrier_offset_mm=600
+V4_MOTION Highest V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Highest V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Highest V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Highest V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Highest V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Highest V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Highest V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Highest V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Highest V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Travel interference_count=0
+V4_MOTION Travel carrier_offset_mm=294.500070806652
+V4_MOTION Travel V4_07_Block_Lower_Left-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Travel V4_08_Block_Upper_Left-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Travel V4_09_Block_Lower_Right-1 relative_Z_mm=-130.000 expected_mm=170
+V4_MOTION Travel V4_10_Block_Upper_Right-1 relative_Z_mm=210.000 expected_mm=510
+V4_MOTION Travel V4_11_Nut-1 relative_Z_mm=50.000 expected_mm=350
+V4_MOTION Travel V4_12_Torso_Interface-1 relative_Z_mm=-20.000 expected_mm=280
+V4_MOTION Travel V4_17_Nut_Bracket-1 relative_Z_mm=355.500 expected_mm=350
+V4_MOTION Travel V4_20_Fall_Arrestor-1 relative_Z_mm=385.500 expected_mm=380
+V4_MOTION Travel V4_20_Fall_Arrestor-2 relative_Z_mm=385.500 expected_mm=380
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+V4 xArm7 source-pose installation saved. Optional articulated pose and detailed gas routing require distinct verification.
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V4 MANUFACTURING ERROR part=02_Column 4101 hole is outside sketch plane
+All assembly references point to V4 Parts
+Mate V4_MovingFix_07_Block_Lower_Left_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_08_Block_Upper_Left_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_09_Block_Lower_Right_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_10_Block_Upper_Right_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_11_Nut_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_12_Torso_Interface_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_17_Nut_Bracket_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_20_Fall_Arrestor_1
+rebuild force=True edit=True needs=False
+Mate V4_MovingFix_20_Fall_Arrestor_2
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V4_REPAIRED Lowest interference_count=0
+V4_MOTION Lowest carrier_offset_mm=0
+V4_MOTION Lowest V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Lowest V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Lowest V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Lowest V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Lowest V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Lowest V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Lowest V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Lowest V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Lowest V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+rebuild force=True edit=True needs=False
+V4_REPAIRED Middle interference_count=0
+V4_MOTION Middle carrier_offset_mm=300
+V4_MOTION Middle V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Middle V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Middle V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Middle V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Middle V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Middle V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Middle V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Middle V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Middle V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+rebuild force=True edit=True needs=False
+V4_REPAIRED Highest interference_count=0
+V4_MOTION Highest carrier_offset_mm=600
+V4_MOTION Highest V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Highest V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Highest V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Highest V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Highest V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Highest V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Highest V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Highest V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Highest V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+rebuild force=True edit=True needs=False
+V4_REPAIRED Travel interference_count=0
+V4_MOTION Travel carrier_offset_mm=294.500070806652
+V4_MOTION Travel V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Travel V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Travel V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Travel V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Travel V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Travel V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Travel V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Travel V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Travel V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+V4_25_End_Load_3p5kg.SLDPRT kg 3.5 override True
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_25_End_Load_3p5kg.SLDPRT status=True error=0 warning=0
+Mate V4_MovingFix_22_Shoulder_Bracket_1
+rebuild force=True edit=True needs=False
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Lowest interference_count=0
+V4_MOTION Lowest carrier_offset_mm=0
+V4_MOTION Lowest V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Lowest V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Lowest V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Lowest V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Lowest V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Lowest V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Lowest V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Lowest V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Lowest V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Middle interference_count=0
+V4_MOTION Middle carrier_offset_mm=300
+V4_MOTION Middle V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Middle V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Middle V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Middle V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Middle V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Middle V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Middle V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Middle V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Middle V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Highest interference_count=0
+V4_MOTION Highest carrier_offset_mm=600
+V4_MOTION Highest V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Highest V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Highest V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Highest V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Highest V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Highest V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Highest V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Highest V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Highest V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_XARM7_SOURCE_POSE Travel interference_count=0
+V4_MOTION Travel carrier_offset_mm=294.500070806652
+V4_MOTION Travel V4_07_Block_Lower_Left-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Travel V4_08_Block_Upper_Left-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Travel V4_09_Block_Lower_Right-1 relative_Z_mm=170.000 expected_mm=170
+V4_MOTION Travel V4_10_Block_Upper_Right-1 relative_Z_mm=510.000 expected_mm=510
+V4_MOTION Travel V4_11_Nut-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Travel V4_12_Torso_Interface-1 relative_Z_mm=280.000 expected_mm=280
+V4_MOTION Travel V4_17_Nut_Bracket-1 relative_Z_mm=350.000 expected_mm=350
+V4_MOTION Travel V4_20_Fall_Arrestor-1 relative_Z_mm=380.000 expected_mm=380
+V4_MOTION Travel V4_20_Fall_Arrestor-2 relative_Z_mm=380.000 expected_mm=380
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+V4 xArm7 source-pose installation saved. Optional articulated pose and detailed gas routing require distinct verification.
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_02_Column.SLDPRT status=True error=0 warning=0
+Hole projection -120,-158,80: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,140: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,200: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,260: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,320: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,380: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,440: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,500: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,560: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,620: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,680: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,740: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,800: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,860: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,920: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,980: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,1040: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,1100: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,1160: local 2.47032822920623E-320,0,-38
+Hole projection -120,-158,1220: local 2.47032822920623E-320,0,-38
+Hole projection 120,-158,80: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,140: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,200: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,260: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,320: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,380: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,440: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,500: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,560: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,620: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,680: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,740: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,800: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,860: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,920: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,980: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,1040: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,1100: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,1160: local 2.47032822920623E-320,0,-278
+Hole projection 120,-158,1220: local 2.47032822920623E-320,0,-278
+V4 PART ERROR 02_Column 4101 solid hole feature V4_M6x1_40_TAP_DRILLS
+Hole projection 0,-45,30: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,90: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,150: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,210: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,270: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,330: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,390: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,450: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,510: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,570: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,630: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,690: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,750: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,810: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,870: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,930: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,990: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,1050: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,1110: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,1170: local 2.47032822920623E-320,0,-45
+V4 PART ERROR 03_Rail_Left 4101 solid hole feature V4_Rail_20_Through
+Hole projection 0,-45,30: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,90: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,150: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,210: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,270: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,330: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,390: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,450: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,510: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,570: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,630: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,690: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,750: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,810: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,870: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,930: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,990: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,1050: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,1110: local 2.47032822920623E-320,0,-45
+Hole projection 0,-45,1170: local 2.47032822920623E-320,0,-45
+V4 PART ERROR 04_Rail_Right 4101 solid hole feature V4_Rail_20_Through
+Hole projection -137.5,-22,192.5: local 2.47032822920623E-320,0,115.5
+Hole projection -137.5,-22,227.5: local 2.47032822920623E-320,0,115.5
+Hole projection -102.5,-22,192.5: local 2.47032822920623E-320,0,80.5
+Hole projection -102.5,-22,227.5: local 2.47032822920623E-320,0,80.5
+Hole projection -137.5,-22,532.5: local 2.47032822920623E-320,0,115.5
+Hole projection -137.5,-22,567.5: local 2.47032822920623E-320,0,115.5
+Hole projection -102.5,-22,532.5: local 2.47032822920623E-320,0,80.5
+Hole projection -102.5,-22,567.5: local 2.47032822920623E-320,0,80.5
+Hole projection 102.5,-22,192.5: local 2.47032822920623E-320,0,-124.5
+Hole projection 102.5,-22,227.5: local 2.47032822920623E-320,0,-124.5
+Hole projection 137.5,-22,192.5: local 2.47032822920623E-320,0,-159.5
+Hole projection 137.5,-22,227.5: local 2.47032822920623E-320,0,-159.5
+Hole projection 102.5,-22,532.5: local 2.47032822920623E-320,0,-124.5
+Hole projection 102.5,-22,567.5: local 2.47032822920623E-320,0,-124.5
+Hole projection 137.5,-22,532.5: local 2.47032822920623E-320,0,-159.5
+Hole projection 137.5,-22,567.5: local 2.47032822920623E-320,0,-159.5
+V4 PART ERROR 06_Carrier 4101 solid hole feature V4_Block_Clearance_16
+Hole projection -17.5,-31.5,22.5: local 2.47032822920623E-320,0,-14
+Hole projection -17.5,-31.5,57.5: local 2.47032822920623E-320,0,-14
+Hole projection 17.5,-31.5,22.5: local 2.47032822920623E-320,0,-49
+Hole projection 17.5,-31.5,57.5: local 2.47032822920623E-320,0,-49
+V4 PART ERROR 07_Block_Lower_Left 4101 solid hole feature V4_Block_M6_Pilot
+Hole projection -17.5,-31.5,22.5: local 2.47032822920623E-320,0,-14
+Hole projection -17.5,-31.5,57.5: local 2.47032822920623E-320,0,-14
+Hole projection 17.5,-31.5,22.5: local 2.47032822920623E-320,0,-49
+Hole projection 17.5,-31.5,57.5: local 2.47032822920623E-320,0,-49
+V4 PART ERROR 08_Block_Upper_Left 4101 solid hole feature V4_Block_M6_Pilot
+Hole projection -17.5,-31.5,22.5: local 2.47032822920623E-320,0,-14
+Hole projection -17.5,-31.5,57.5: local 2.47032822920623E-320,0,-14
+Hole projection 17.5,-31.5,22.5: local 2.47032822920623E-320,0,-49
+Hole projection 17.5,-31.5,57.5: local 2.47032822920623E-320,0,-49
+V4 PART ERROR 09_Block_Lower_Right 4101 solid hole feature V4_Block_M6_Pilot
+Hole projection -17.5,-31.5,22.5: local 2.47032822920623E-320,0,-14
+Hole projection -17.5,-31.5,57.5: local 2.47032822920623E-320,0,-14
+Hole projection 17.5,-31.5,22.5: local 2.47032822920623E-320,0,-49
+Hole projection 17.5,-31.5,57.5: local 2.47032822920623E-320,0,-49
+V4 PART ERROR 10_Block_Upper_Right 4101 solid hole feature V4_Block_M6_Pilot
+V4_11_Nut.SLDPRT declared_catalog_kg=1.11 mass_override=True measured_kg=1.11
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_11_Nut.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 11_Nut
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_17_Nut_Bracket.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 17_Nut_Bracket
+rebuild force=True edit=True needs=False
+Hole projection 0,0,73: local 2.47032822920623E-320,0,-73
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_18_Motor_Mount.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 18_Motor_Mount
+V4_20_Fall_Arrestor.SLDPRT declared_catalog_kg=0.64 mass_override=True measured_kg=0.64
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_20_Fall_Arrestor.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 20_Fall_Arrestor
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_02_Column.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_02_Column.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 02_Column
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V4_03_Rail_Left.SLDPRT declared_catalog_kg=3.85 mass_override=True measured_kg=3.85
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_03_Rail_Left.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 03_Rail_Left
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V4_04_Rail_Right.SLDPRT declared_catalog_kg=3.85 mass_override=True measured_kg=3.85
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_04_Rail_Right.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 04_Rail_Right
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_06_Carrier.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 06_Carrier
+rebuild force=True edit=True needs=False
+V4_07_Block_Lower_Left.SLDPRT declared_catalog_kg=0.51 mass_override=True measured_kg=0.51
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_07_Block_Lower_Left.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 07_Block_Lower_Left
+rebuild force=True edit=True needs=False
+V4_08_Block_Upper_Left.SLDPRT declared_catalog_kg=0.51 mass_override=True measured_kg=0.51
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_08_Block_Upper_Left.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 08_Block_Upper_Left
+rebuild force=True edit=True needs=False
+V4_09_Block_Lower_Right.SLDPRT declared_catalog_kg=0.51 mass_override=True measured_kg=0.51
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_09_Block_Lower_Right.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 09_Block_Lower_Right
+rebuild force=True edit=True needs=False
+V4_10_Block_Upper_Right.SLDPRT declared_catalog_kg=0.51 mass_override=True measured_kg=0.51
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_10_Block_Upper_Right.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 10_Block_Upper_Right
+V4_11_Nut.SLDPRT declared_catalog_kg=1.11 mass_override=True measured_kg=1.11
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_11_Nut.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 11_Nut
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_17_Nut_Bracket.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 17_Nut_Bracket
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_18_Motor_Mount.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 18_Motor_Mount
+V4_20_Fall_Arrestor.SLDPRT declared_catalog_kg=0.64 mass_override=True measured_kg=0.64
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_20_Fall_Arrestor.SLDPRT status=True error=0 warning=0
+MANUFACTURING PART SAVED 20_Fall_Arrestor
+V4_TOOL_END_PLANE mm xyz=-28.8845771941973,138.523895119033,-202.047049666506 area_mm2=1786.18378312605
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_24_xArm7_XS1305.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_01_Base.SLDPRT API_mass_kg=29.674204 volume_mm3=3756228.321 box_mm=440.000x430.000x20.000 cylinders R7.000=8 R5.000=2 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_02_Column.SLDPRT API_mass_kg=172.855174 volume_mm3=22019767.448 box_mm=350.000x287.000x1300.000 cylinders R2.500=40 R20.000=4 R7.500=4 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_03_Rail_Left.SLDPRT API_mass_kg=3.850000 volume_mm3=580088.055 box_mm=23.000x22.000x1200.000 cylinders R3.500=20 R5.500=20 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_04_Rail_Right.SLDPRT API_mass_kg=3.850000 volume_mm3=580088.055 box_mm=23.000x22.000x1200.000 cylinders R3.500=20 R5.500=20 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_05_Screw.SLDPRT API_mass_kg=4.917020 volume_mm3=622407.624 box_mm=25.000x25.000x1332.000 cylinders R10.000=2 R12.500=1 R9.500=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_06_Carrier.SLDPRT API_mass_kg=10.213373 volume_mm3=3634652.226 box_mm=338.000x24.000x450.000 cylinders R3.300=16 cones=16
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_07_Block_Lower_Left.SLDPRT API_mass_kg=0.510000 volume_mm3=105084.001 box_mm=48.000x34.000x84.000 cylinders R2.500=4 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_08_Block_Upper_Left.SLDPRT API_mass_kg=0.510000 volume_mm3=105084.001 box_mm=48.000x34.000x84.000 cylinders R2.500=4 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_09_Block_Lower_Right.SLDPRT API_mass_kg=0.510000 volume_mm3=105084.001 box_mm=48.000x34.000x84.000 cylinders R2.500=4 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_10_Block_Upper_Right.SLDPRT API_mass_kg=0.510000 volume_mm3=105084.001 box_mm=48.000x34.000x84.000 cylinders R2.500=4 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_11_Nut.SLDPRT API_mass_kg=1.110000 volume_mm3=63792.082 box_mm=62.000x62.000x64.000 cylinders R31.000=1 R12.650=1 R3.441=1 R3.300=5 R20.000=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_12_Torso_Interface.SLDPRT API_mass_kg=4.046400 volume_mm3=1440000.000 box_mm=300.000x24.000x200.000 cylinders cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_13_Column_Flange.SLDPRT API_mass_kg=9.642915 volume_mm3=1220622.144 box_mm=418.000x400.000x16.000 cylinders R7.000=8 R5.000=2 R12.000=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_14_Bearing_Envelope.SLDPRT API_mass_kg=0.738139 volume_mm3=93435.261 box_mm=92.000x86.000x26.000 cylinders R10.100=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_15_Rear_Gusset.SLDPRT API_mass_kg=0.453460 volume_mm3=57400.000 box_mm=70.000x164.000x10.000 cylinders cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_16_Front_Gusset.SLDPRT API_mass_kg=0.421070 volume_mm3=53300.000 box_mm=65.000x164.000x10.000 cylinders cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_17_Nut_Bracket.SLDPRT API_mass_kg=0.505152 volume_mm3=63943.232 box_mm=80.000x70.000x47.000 cylinders R20.500=1 R2.500=6 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_18_Motor_Mount.SLDPRT API_mass_kg=1.240299 volume_mm3=156999.887 box_mm=100.000x100.000x73.000 cylinders R12.000=1 R3.300=4 R35.000=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_19_Servo_Motor.SLDPRT API_mass_kg=6.595659 volume_mm3=834893.490 box_mm=80.000x110.000x158.300 cylinders R3.300=4 R35.000=1 R9.500=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_20_Fall_Arrestor.SLDPRT API_mass_kg=0.640000 volume_mm3=193925.760 box_mm=75.000x32.000x94.000 cylinders cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_21_Poly_Buffer.SLDPRT API_mass_kg=0.012028 volume_mm3=9817.477 box_mm=25.000x25.000x20.000 cylinders R12.500=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_22_Shoulder_Bracket.SLDPRT API_mass_kg=5.774416 volume_mm3=2054952.151 box_mm=564.000x166.000x22.000 cylinders R2.100=10 R2.500=4 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_22_Upper_Thrust_Support.SLDPRT API_mass_kg=11.248350 volume_mm3=1423841.822 box_mm=350.000x336.000x67.000 cylinders R10.100=1 R11.000=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_23_Coupling_Envelope.SLDPRT API_mass_kg=0.382008 volume_mm3=48355.394 box_mm=40.000x40.000x50.000 cylinders R20.000=1 R9.600=1 cones=0
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_24_xArm7_XS1305.SLDPRT API_mass_kg=14.300000 volume_mm3=8531626.870 box_mm=227.444x604.166x308.074 cylinders R2.950=4 R0.800=1 R20.750=1 R15.750=1 R7.840=2 R1.000=12 R3.250=6 R3.000=15 R44.749=1 R18.500=1 R31.500=2 R4.000=6 R4.500=9 R39.000=2 R1.500=4 R8.100=2 R6.625=1 R37.000=1 R39.006=1 R36.000=1 R44.500=3 R48.500=1 R44.000=1 R44.491=1 R38.500=1 R14.107=1 R24.318=1 R24.343=1 R2.500=7 R50.750=1 R2.750=5 R11.000=1 R6.500=1 R63.000=1 R7.500=1 R47.700=1 cones=38
+rebuild force=True edit=True needs=False
+V4_NATIVE_PART V4_25_End_Load_3p5kg.SLDPRT API_mass_kg=3.500000 volume_mm3=108000.000 box_mm=60.000x60.000x30.000 cylinders cones=0
+added V4_25_End_Load_3p5kg
+Mate V4_ArmTool_3p5kg_1
+added V4_25_End_Load_3p5kg
+Mate V4_ArmTool_3p5kg_2
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_DELIVERY Lowest interference_count=0
+V4_BRAKE_GUSSET_3D Lowest pair=1 mm=277.867
+V4_BRAKE_GUSSET_3D Lowest pair=2 mm=277.867
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_DELIVERY Middle interference_count=0
+V4_BRAKE_GUSSET_3D Middle pair=1 mm=497.001
+V4_BRAKE_GUSSET_3D Middle pair=2 mm=497.001
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_DELIVERY Highest interference_count=0
+V4_BRAKE_GUSSET_3D Highest pair=1 mm=772.535
+V4_BRAKE_GUSSET_3D Highest pair=2 mm=772.535
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4_DELIVERY Travel interference_count=0
+V4_BRAKE_GUSSET_3D Travel pair=1 mm=492.217
+V4_BRAKE_GUSSET_3D Travel pair=2 mm=492.217
+V4 BREMS swept Z separation lower bound mm=133.000 for the modeled bodies, excluding hose/fittings
+V4 DELIVERY LIMIT min_mm=-1.56252788485745E-09 max_mm=599.999999998437 suppressed=False
+V4_MOVING_MASS 06_Carrier each_kg=10.213373 count=1
+V4_MOVING_MASS 12_Torso_Interface each_kg=4.046400 count=1
+V4_MOVING_MASS 17_Nut_Bracket each_kg=0.505152 count=1
+V4_MOVING_MASS 22_Shoulder_Bracket each_kg=5.774416 count=1
+V4_MOVING_MASS 11_Nut each_kg=1.110000 count=1
+V4_MOVING_MASS 07_Block_Lower_Left each_kg=0.510000 count=1
+V4_MOVING_MASS 08_Block_Upper_Left each_kg=0.510000 count=1
+V4_MOVING_MASS 09_Block_Lower_Right each_kg=0.510000 count=1
+V4_MOVING_MASS 10_Block_Upper_Right each_kg=0.510000 count=1
+V4_MOVING_MASS 20_Fall_Arrestor each_kg=0.640000 count=2
+V4_MOVING_MASS 24_xArm7_XS1305 each_kg=14.300000 count=2
+V4_MOVING_MASS 25_End_Load_3p5kg each_kg=3.500000 count=2
+V4_MOVING_TOTAL kg=60.569340 based on measured custom parts, specified catalog items and end-load equivalent.
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+V4 END LOAD STARTING POSE SAVED

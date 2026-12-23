@@ -1,0 +1,109 @@
+{
+  "thresholdMm3": 0.01,
+  "continuousSweptBoundingBoxLowerBounds": {
+    "motor_carrier": {
+      "mm": 8.999999800000026,
+      "pair": [
+        "V8_06_Carrier:L",
+        "V8_19_Servo_Motor_L"
+      ]
+    },
+    "motor_rear_gusset": {
+      "mm": 32.99999980000001,
+      "pair": [
+        "V8_19_Servo_Motor_L",
+        "V8_15_Outer_Gusset_RearL"
+      ]
+    },
+    "arms_gussets": {
+      "mm": 9.21954421866168,
+      "pair": [
+        "V8_06_Carrier:L",
+        "V8_15_Outer_Gusset_SideL"
+      ]
+    },
+    "arms_bridge": {
+      "mm": 131.66813166987293,
+      "pair": [
+        "V8_XI1305_Single:L",
+        "V8_27_Top_Bridge_Plate"
+      ]
+    },
+    "panel_motor_coupling": {
+      "mm": 346.3235529972276,
+      "pair": [
+        "V8_30_Control_Panel",
+        "V8_19_Servo_Motor_L"
+      ]
+    },
+    "panel_rear_gussets": {
+      "mm": 383.5311415280521,
+      "pair": [
+        "V8_30_Control_Panel",
+        "V8_15_Outer_Gusset_RearL"
+      ]
+    }
+  },
+  "adjustment": [
+    {
+      "shiftMm": -3,
+      "scope": "Seat, motor body and drive pulley vs fixed solids; belt and screw follow-up excluded",
+      "hits": []
+    },
+    {
+      "shiftMm": 3,
+      "scope": "Seat, motor body and drive pulley vs fixed solids; belt and screw follow-up excluded",
+      "hits": []
+    }
+  ],
+  "audit": [
+    {
+      "name": "V8_Arms_Lowest_Panel_Mid",
+      "l": 0,
+      "r": 0,
+      "z": 900,
+      "pin": true,
+      "interference": []
+    },
+    {
+      "name": "V8_Arms_Middle_Panel_Mid",
+      "l": 300,
+      "r": 300,
+      "z": 900,
+      "pin": true,
+      "interference": []
+    },
+    {
+      "name": "V8_Arms_Highest_Panel_Top",
+      "l": 600,
+      "r": 600,
+      "z": 1150,
+      "pin": true,
+      "interference": []
+    },
+    {
+      "name": "V8_Interactive_Travel",
+      "l": 300,
+      "r": 300,
+      "z": 900,
+      "pin": false,
+      "interference": []
+    },
+    {
+      "name": "asymmetric_low_high_panel_min",
+      "l": 0,
+      "r": 600,
+      "z": 650,
+      "pin": false,
+      "interference": []
+    },
+    {
+      "name": "asymmetric_high_low_panel_max",
+      "l": 600,
+      "r": 0,
+      "z": 1150,
+      "pin": false,
+      "interference": []
+    }
+  ]
+}

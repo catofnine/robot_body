@@ -1,0 +1,18 @@
+{
+  "request": {
+    "id": "c7d3d70c-9e89-4474-a211-edc5c718a4dc",
+    "operation": "assembly_status",
+    "state": "queued",
+    "trigger_log": "parent: starting Win32 trigger\nchild: entered trigger\n0.034s SolidWorks inbox listener active, skipping keyboard input",
+    "task_file": "E:\\research\\robot_body\\mcp_server\\mcp_bridge\\inbox\\task.json",
+    "sendkeys": "^m"
+  },
+  "result": {
+    "id": "c7d3d70c-9e89-4474-a211-edc5c718a4dc",
+    "operation": "assembly_status",
+    "state": "ok",
+    "listener": "P0ReadOnly",
+    "document_path": "",
+    "phase": "receive"
+  }
+}

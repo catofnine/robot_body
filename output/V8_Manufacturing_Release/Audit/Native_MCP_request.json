@@ -1,0 +1,6 @@
+{
+  "operation": "run_macro",
+  "macro": "McpBridgeDispatcher.swp",
+  "module": "McpBridgeDispatcher1",
+  "procedure": "AuditStagingV8"
+}

@@ -1,0 +1,2 @@
+SAVE
+E:\research\robot_body\output\model_\parts\probe_save_test.SLDPRT

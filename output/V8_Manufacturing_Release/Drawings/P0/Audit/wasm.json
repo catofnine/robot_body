@@ -1,0 +1,182 @@
+{
+  "V8_01_Unified_Base": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_01_Unified_Base.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -260.0000001,
+      -180.0000001,
+      -1e-07
+    ],
+    "max_mm": [
+      260.0000001,
+      180.0000001,
+      20.0000001
+    ],
+    "size_mm": [
+      520.0000002,
+      360.0000002,
+      20.000000200000002
+    ],
+    "volume_mm3": 3719656.9295006907
+  },
+  "V8_02_Column_L": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_02_Column_L.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -80.0000001,
+      -115.0000001,
+      19.9999999
+    ],
+    "max_mm": [
+      80.0000001,
+      80.0000001,
+      1320.0000001
+    ],
+    "size_mm": [
+      160.0000002,
+      195.0000002,
+      1300.0000002000002
+    ],
+    "volume_mm3": 10589219.629407074
+  },
+  "V8_02_Column_R": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_02_Column_R.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -80.0000001,
+      -115.0000001,
+      19.9999999
+    ],
+    "max_mm": [
+      80.0000001,
+      80.0000001,
+      1320.0000001
+    ],
+    "size_mm": [
+      160.0000002,
+      195.0000002,
+      1300.0000002000002
+    ],
+    "volume_mm3": 10589219.629407033
+  },
+  "V8_13_Unified_Flange_RevA": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_13_Unified_Flange_RevA.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -240.0000001,
+      -160.0000001,
+      19.9999999
+    ],
+    "max_mm": [
+      240.0000001,
+      160.0000001,
+      36.00000010000139
+    ],
+    "size_mm": [
+      480.0000002,
+      320.0000002,
+      16.000000200001388
+    ],
+    "volume_mm3": 1378368.4299150412
+  },
+  "V8_15_Outer_Gusset_FrontL": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_15_Outer_Gusset_FrontL.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -115.0000001,
+      -140.0000001,
+      35.9999999
+    ],
+    "max_mm": [
+      -104.9999999,
+      -79.99999989999999,
+      176.0000001000079
+    ],
+    "size_mm": [
+      10.000000199999988,
+      60.0000002,
+      140.0000002000079
+    ],
+    "volume_mm3": 42000.00000000217
+  },
+  "V8_15_Outer_Gusset_FrontR": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_15_Outer_Gusset_FrontR.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      104.9999999,
+      -140.0000001,
+      35.9999999
+    ],
+    "max_mm": [
+      115.0000001,
+      -79.99999989999999,
+      176.0000001000079
+    ],
+    "size_mm": [
+      10.000000199999988,
+      60.0000002,
+      140.0000002000079
+    ],
+    "volume_mm3": 42000.00000000217
+  },
+  "V8_15_Outer_Gusset_RearL": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_15_Outer_Gusset_RearL.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -115.0000001,
+      79.99999989999999,
+      35.9999999
+    ],
+    "max_mm": [
+      -104.9999999,
+      140.0000001,
+      176.0000001000079
+    ],
+    "size_mm": [
+      10.000000199999988,
+      60.0000002,
+      140.0000002000079
+    ],
+    "volume_mm3": 42000.00000000645
+  },
+  "V8_15_Outer_Gusset_RearR": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_15_Outer_Gusset_RearR.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      104.9999999,
+      79.99999989999999,
+      35.9999999
+    ],
+    "max_mm": [
+      115.0000001,
+      140.0000001,
+      176.0000001000079
+    ],
+    "size_mm": [
+      10.000000199999988,
+      60.0000002,
+      140.0000002000079
+    ],
+    "volume_mm3": 42000.00000000645
+  },
+  "V8_27_Top_Bridge_Plate": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\Drawings\\P0\\Audit\\V8_27_Top_Bridge_Plate.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -170.0000001,
+      -90.0000001,
+      1319.9999999
+    ],
+    "max_mm": [
+      170.0000001,
+      90.0000001,
+      1340.0000001000888
+    ],
+    "size_mm": [
+      340.0000002,
+      180.0000002,
+      20.000000200088834
+    ],
+    "volume_mm3": 1204535.432245459
+  }
+}

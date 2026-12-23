@@ -1,0 +1,3 @@
+V6 formal CAD manifest: 42 matches
+Historical comparison baseline: 468 files; writable in preflight: 352
+Historical files compared: 468; differences: 0

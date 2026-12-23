@@ -1,0 +1,18 @@
+{
+  "request": {
+    "id": "8b5a6565-4e69-4fad-a98e-17ba13d7a3a6",
+    "operation": "assembly_status",
+    "state": "queued",
+    "trigger_log": "parent: starting Win32 trigger\nchild: entered trigger\n0.024s SolidWorks inbox listener active, skipping keyboard input",
+    "task_file": "E:\\research\\robot_body\\mcp_server\\mcp_bridge\\inbox\\task.json",
+    "sendkeys": "^m"
+  },
+  "result": {
+    "id": "8b5a6565-4e69-4fad-a98e-17ba13d7a3a6",
+    "operation": "assembly_status",
+    "state": "ok",
+    "listener": "P0Bridge",
+    "document_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\Dual_Column_BackToBack_V8_4Gusset.SLDASM",
+    "phase": "receive"
+  }
+}

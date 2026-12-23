@@ -1,0 +1,18 @@
+V8 制造修订 2｜SolidWorks 2024 原生检查通过，限框架询价，严禁下料
+2026-12-22，MCP 任务 8ceb0968-905a-4ce0-991b-e3eacc73774a
+62 个引用均重定向至制造副本 _staging\Parts。原装配 83 实例，打开错误 0，警告 0。对照 8 组共 664 条实例路径、数量与压缩记录，未发现缺失、越界或非预期压缩。62 个零件哈希与原制造版一致。历史 795 项 SHA-256、修改时间、只读属性差异 0。
+revision=0 为原版，revision=1 为方案 A 临时压缩 SideL / SideR。Travel 另外压缩面板锁销。强制重建后逐态执行实体干涉检查，包含隐藏实体，不将面接触计为干涉。无正体积干涉对。仅覆盖所列离散配置和已建模几何，未验证连续运动、未建模附件、实际抱闸电机或四筋承载。
+结束时恢复原版中位，needs_rebuild=0，dirty=true。未保存临时压缩状态。详细状态记录见 _staging/Audit/Native_8ceb0968-905a-4ce0-991b-e3eacc73774a.txt。
+
+NATIVE RUN 8ceb0968-905a-4ce0-991b-e3eacc73774a 2026/12/22 12:52:21 details E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Audit\Native_8ceb0968-905a-4ce0-991b-e3eacc73774a.txt
+V8_Arms_Lowest_Panel_Mid revision=0 active=83 hits=0
+V8_Arms_Lowest_Panel_Mid revision=1 active=81 hits=0
+V8_Arms_Middle_Panel_Mid revision=0 active=83 hits=0
+V8_Arms_Middle_Panel_Mid revision=1 active=81 hits=0
+V8_Arms_Highest_Panel_Top revision=0 active=83 hits=0
+V8_Arms_Highest_Panel_Top revision=1 active=81 hits=0
+V8_Interactive_Travel revision=0 active=82 hits=0
+V8_Interactive_Travel revision=1 active=80 hits=0
+TOTAL hits=0 openWarnings=0
+
+上轮独立检查归档见 Audit/Interference_V8_before_R2.txt。

@@ -1,0 +1,1280 @@
+2026-12-09 23:05:15 STUDY CREATED FEA_LC1_Side_Reach config=V8_FEA_Idealized
+2026-12-09 23:05:15 CONTACT type=0 option=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:05:15 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:05:15 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:05:15 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:05:15 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:05:15 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:05:15 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:05:15 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:05:15 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:05:15 ERROR case=1 stage=support zones number=4201 fixed geometry error=11
+2026-12-09 23:14:08 STUDY CREATED FEA_LC1_Side_Reach config=V8_FEA_Idealized
+2026-12-09 23:14:08 CONTACT type=1 option=0
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:14:08 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:14:08 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:14:08 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:14:08 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:14:08 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:14:08 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:14:08 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:14:08 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:14:08 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:19:36 STUDY CREATED FEA_LC1_Side_Reach config=V8_FEA_Idealized
+2026-12-09 23:19:36 CONTACT type=1 option=0
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:19:36 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:19:36 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:19:36 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:19:36 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:19:36 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:19:36 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:19:36 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:19:36 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:19:36 FIXED support_faces=12
+2026-12-09 23:19:37 ERROR case=1 stage=support zones number=4201 save checkpoint error=0
+2026-12-09 23:20:51 STUDY CREATED FEA_LC2_Front_Reach config=V8_FEA_Idealized
+2026-12-09 23:20:51 CONTACT type=1 option=0
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:51 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:51 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:51 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:51 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:51 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:20:51 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:20:51 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:51 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:51 FIXED support_faces=12
+2026-12-09 23:20:52 CHECKPOINT FEA_LC2_Front_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:20:54 STUDY CREATED FEA_LC3_Asym_Twist config=V8_FEA_Idealized
+2026-12-09 23:20:54 CONTACT type=1 option=0
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:54 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:54 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:54 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:54 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:54 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:20:54 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:20:54 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:54 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:54 FIXED support_faces=12
+2026-12-09 23:20:55 CHECKPOINT FEA_LC3_Asym_Twist materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:20:59 STUDY CREATED FEA_LC4_Brake_Shock config=V8_FEA_BrakeOnly
+2026-12-09 23:20:59 CONTACT type=1 option=0
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:20:59 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:20:59 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:20:59 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:20:59 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:20:59 FIXED support_faces=12
+2026-12-09 23:21:01 CHECKPOINT FEA_LC4_Brake_Shock materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:21:06 STUDY CREATED FEA_Modal_Highest config=V8_FEA_Idealized
+2026-12-09 23:21:06 CONTACT type=0 option=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:06 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:06 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:06 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:06 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:06 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:21:06 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:21:06 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:06 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:06 FIXED support_faces=12
+2026-12-09 23:21:07 CHECKPOINT FEA_Modal_Highest materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:21:20 STUDY CREATED FEA_LC1_Side_Reach config=V8_FEA_Idealized
+2026-12-09 23:21:20 CONTACT type=1 option=0
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:21:20 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:20 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:20 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:20 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:20 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:20 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:21 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:21:21 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:21:21 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:21:21 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:21 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:21 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:21 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:21:21 FIXED support_faces=12
+2026-12-09 23:21:22 CHECKPOINT FEA_LC1_Side_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:21:22 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:21:22 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:21:22 REMOTE AFTER CREATE code=0
+2026-12-09 23:21:22 REMOTE BEFORE SET
+2026-12-09 23:21:22 REMOTE AFTER SET
+2026-12-09 23:21:22 REMOTE AFTER COMMIT code=0
+2026-12-09 23:21:22 ERROR case=1 stage=permanent remote masses number=4201 remote mass readback
+2026-12-09 23:22:26 STUDY CREATED FEA_LC1_Side_Reach config=V8_FEA_Idealized
+2026-12-09 23:22:26 CONTACT type=1 option=0
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:26 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:26 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:26 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:26 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:26 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:22:26 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:22:26 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:26 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:26 FIXED support_faces=12
+2026-12-09 23:22:27 CHECKPOINT FEA_LC1_Side_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:22:27 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:22:27 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:22:27 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:27 REMOTE BEFORE SET
+2026-12-09 23:22:27 REMOTE AFTER SET
+2026-12-09 23:22:27 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:27 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=5
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=5
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=5
+2026-12-09 23:22:27 MASS 5 at 0,-0.02,1.46
+2026-12-09 23:22:27 FACE V8_32_Root_Motor_Mount_L-1 area_m2=3.9003012233622E-03
+2026-12-09 23:22:27 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:22:27 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:27 REMOTE BEFORE SET
+2026-12-09 23:22:27 REMOTE AFTER SET
+2026-12-09 23:22:27 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:27 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:27 MASS 2.8 at -0.188,0.132,0.14
+2026-12-09 23:22:27 FACE V8_32_Root_Motor_Mount_R-1 area_m2=3.9003012233622E-03
+2026-12-09 23:22:27 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:22:27 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:27 REMOTE BEFORE SET
+2026-12-09 23:22:27 REMOTE AFTER SET
+2026-12-09 23:22:27 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:27 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:27 MASS 2.8 at 0.188,0.132,0.14
+2026-12-09 23:22:27 FACE V8_29_Panel_Carriage-1 area_m2=1.68049668222277E-02
+2026-12-09 23:22:27 REMOTE BEFORE CREATE kg=2.5
+2026-12-09 23:22:27 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:27 REMOTE BEFORE SET
+2026-12-09 23:22:27 REMOTE AFTER SET
+2026-12-09 23:22:27 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:27 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:22:27 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:27 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:22:27 MASS 2.5 at 0,0.145,1.15
+2026-12-09 23:22:28 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-09 23:22:28 FACE V8_12_Torso_Interface-1 area_m2=3.07995931394766E-02
+2026-12-09 23:22:28 REMOTE BEFORE CREATE kg=15.25
+2026-12-09 23:22:28 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:28 REMOTE BEFORE SET
+2026-12-09 23:22:28 REMOTE AFTER SET
+2026-12-09 23:22:28 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=15.25
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=15.25
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=15.25
+2026-12-09 23:22:28 MASS 15.25 at -0.582,0,0.98
+2026-12-09 23:22:28 REMOTE BEFORE CREATE kg=8.13
+2026-12-09 23:22:28 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:28 REMOTE BEFORE SET
+2026-12-09 23:22:28 REMOTE AFTER SET
+2026-12-09 23:22:28 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=8.13
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=8.13
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=8.13
+2026-12-09 23:22:28 MASS 8.13 at -0.982,0,0.98
+2026-12-09 23:22:28 FACE V8_12_Torso_Interface-2 area_m2=3.07995931394766E-02
+2026-12-09 23:22:28 REMOTE BEFORE CREATE kg=15.25
+2026-12-09 23:22:28 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:28 REMOTE BEFORE SET
+2026-12-09 23:22:28 REMOTE AFTER SET
+2026-12-09 23:22:28 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=15.25
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=15.25
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=15.25
+2026-12-09 23:22:28 MASS 15.25 at 0.582,0,0.98
+2026-12-09 23:22:28 REMOTE BEFORE CREATE kg=8.13
+2026-12-09 23:22:28 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:28 REMOTE BEFORE SET
+2026-12-09 23:22:28 REMOTE AFTER SET
+2026-12-09 23:22:28 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:28 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=8.13
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=8.13
+2026-12-09 23:22:28 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:28 REMOTE READBACK MASS kg=8.13
+2026-12-09 23:22:28 MASS 8.13 at 0.982,0,0.98
+2026-12-09 23:22:29 SETUP SAVE return=True warnings=0
+2026-12-09 23:22:29 STUDY READY FEA_LC1_Side_Reach
+2026-12-09 23:22:43 STUDY CREATED FEA_LC2_Front_Reach config=V8_FEA_Idealized
+2026-12-09 23:22:43 CONTACT type=1 option=0
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:22:43 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:43 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:43 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:43 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:43 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:22:43 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:22:43 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:22:43 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:22:43 FIXED support_faces=12
+2026-12-09 23:22:44 CHECKPOINT FEA_LC2_Front_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:22:44 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:22:44 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:22:44 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:44 REMOTE BEFORE SET
+2026-12-09 23:22:44 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=5
+2026-12-09 23:22:45 MASS 5 at 0,-0.02,1.46
+2026-12-09 23:22:45 FACE V8_32_Root_Motor_Mount_L-1 area_m2=3.9003012233622E-03
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:45 MASS 2.8 at -0.188,0.132,0.14
+2026-12-09 23:22:45 FACE V8_32_Root_Motor_Mount_R-1 area_m2=3.9003012233622E-03
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:22:45 MASS 2.8 at 0.188,0.132,0.14
+2026-12-09 23:22:45 FACE V8_29_Panel_Carriage-1 area_m2=1.68049668222277E-02
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=2.5
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:22:45 MASS 2.5 at 0,0.145,1.15
+2026-12-09 23:22:45 GRAVITY 前视基准面 local=0,2.94,9.81 reversed=False,False,False
+2026-12-09 23:22:45 FACE V8_12_Torso_Interface-1 area_m2=3.07995931394766E-02
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=12.2
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:22:45 MASS 12.2 at -0.32,-0.32,0.98
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=6.5
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:22:45 MASS 6.5 at -0.32,-0.72,0.98
+2026-12-09 23:22:45 FACE V8_12_Torso_Interface-2 area_m2=3.07995931394766E-02
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=12.2
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:22:45 MASS 12.2 at 0.32,-0.32,0.98
+2026-12-09 23:22:45 REMOTE BEFORE CREATE kg=6.5
+2026-12-09 23:22:45 REMOTE AFTER CREATE code=0
+2026-12-09 23:22:45 REMOTE BEFORE SET
+2026-12-09 23:22:45 REMOTE AFTER SET
+2026-12-09 23:22:45 REMOTE AFTER COMMIT code=0
+2026-12-09 23:22:45 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:22:45 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:22:45 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:22:45 MASS 6.5 at 0.32,-0.72,0.98
+2026-12-09 23:22:46 SETUP SAVE return=True warnings=0
+2026-12-09 23:22:46 STUDY READY FEA_LC2_Front_Reach
+2026-12-09 23:23:00 STUDY CREATED FEA_LC3_Asym_Twist config=V8_FEA_Idealized
+2026-12-09 23:23:00 CONTACT type=1 option=0
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:00 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:23:00 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:23:00 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:23:00 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:23:00 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:23:00 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:23:00 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:23:00 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:00 FIXED support_faces=12
+2026-12-09 23:23:01 CHECKPOINT FEA_LC3_Asym_Twist materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:23:01 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:23:01 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:23:01 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:01 REMOTE BEFORE SET
+2026-12-09 23:23:01 REMOTE AFTER SET
+2026-12-09 23:23:01 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:01 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=5
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=5
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=5
+2026-12-09 23:23:01 MASS 5 at 0,-0.02,1.46
+2026-12-09 23:23:01 FACE V8_32_Root_Motor_Mount_L-1 area_m2=3.9003012233622E-03
+2026-12-09 23:23:01 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:23:01 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:01 REMOTE BEFORE SET
+2026-12-09 23:23:01 REMOTE AFTER SET
+2026-12-09 23:23:01 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:01 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:01 MASS 2.8 at -0.188,0.132,0.14
+2026-12-09 23:23:01 FACE V8_32_Root_Motor_Mount_R-1 area_m2=3.9003012233622E-03
+2026-12-09 23:23:01 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:23:01 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:01 REMOTE BEFORE SET
+2026-12-09 23:23:01 REMOTE AFTER SET
+2026-12-09 23:23:01 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:01 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:01 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:01 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:01 MASS 2.8 at 0.188,0.132,0.14
+2026-12-09 23:23:01 FACE V8_29_Panel_Carriage-1 area_m2=1.68049668222277E-02
+2026-12-09 23:23:01 REMOTE BEFORE CREATE kg=2.5
+2026-12-09 23:23:02 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:02 REMOTE BEFORE SET
+2026-12-09 23:23:02 REMOTE AFTER SET
+2026-12-09 23:23:02 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:02 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:23:02 MASS 2.5 at 0,0.145,1.15
+2026-12-09 23:23:02 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-09 23:23:02 FACE V8_12_Torso_Interface-1 area_m2=3.07995931394766E-02
+2026-12-09 23:23:02 REMOTE BEFORE CREATE kg=12.2
+2026-12-09 23:23:02 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:02 REMOTE BEFORE SET
+2026-12-09 23:23:02 REMOTE AFTER SET
+2026-12-09 23:23:02 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:02 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:23:02 MASS 12.2 at -0.32,-0.32,0.98
+2026-12-09 23:23:02 REMOTE BEFORE CREATE kg=6.5
+2026-12-09 23:23:02 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:02 REMOTE BEFORE SET
+2026-12-09 23:23:02 REMOTE AFTER SET
+2026-12-09 23:23:02 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:02 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:23:02 MASS 6.5 at -0.32,-0.72,0.98
+2026-12-09 23:23:02 WRENCH F=0,-50,0 M=0,0,0 at -0.32,-0.72,0.98
+2026-12-09 23:23:02 FACE V8_12_Torso_Interface-2 area_m2=3.07995931394766E-02
+2026-12-09 23:23:02 REMOTE BEFORE CREATE kg=12.2
+2026-12-09 23:23:02 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:02 REMOTE BEFORE SET
+2026-12-09 23:23:02 REMOTE AFTER SET
+2026-12-09 23:23:02 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:02 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=12.2
+2026-12-09 23:23:02 MASS 12.2 at 0.32,0.32,0.98
+2026-12-09 23:23:02 REMOTE BEFORE CREATE kg=6.5
+2026-12-09 23:23:02 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:02 REMOTE BEFORE SET
+2026-12-09 23:23:02 REMOTE AFTER SET
+2026-12-09 23:23:02 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:02 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:23:02 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:02 REMOTE READBACK MASS kg=6.5
+2026-12-09 23:23:02 MASS 6.5 at 0.32,0.45,0.98
+2026-12-09 23:23:02 WRENCH F=0,50,0 M=0,0,0 at 0.32,0.45,0.98
+2026-12-09 23:23:03 SETUP SAVE return=True warnings=0
+2026-12-09 23:23:03 STUDY READY FEA_LC3_Asym_Twist
+2026-12-09 23:23:16 STUDY CREATED FEA_LC4_Brake_Shock config=V8_FEA_BrakeOnly
+2026-12-09 23:23:16 CONTACT type=1 option=0
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:23:16 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:23:16 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:23:16 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:23:16 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:23:16 FIXED support_faces=12
+2026-12-09 23:23:17 CHECKPOINT FEA_LC4_Brake_Shock materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:23:17 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:23:17 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:23:18 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:18 REMOTE BEFORE SET
+2026-12-09 23:23:18 REMOTE AFTER SET
+2026-12-09 23:23:18 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:18 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=5
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=5
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=5
+2026-12-09 23:23:18 MASS 5 at 0,-0.02,1.46
+2026-12-09 23:23:18 FACE V8_32_Root_Motor_Mount_L-1 area_m2=3.9003012233622E-03
+2026-12-09 23:23:18 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:23:18 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:18 REMOTE BEFORE SET
+2026-12-09 23:23:18 REMOTE AFTER SET
+2026-12-09 23:23:18 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:18 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:18 MASS 2.8 at -0.188,0.132,0.14
+2026-12-09 23:23:18 FACE V8_32_Root_Motor_Mount_R-1 area_m2=3.9003012233622E-03
+2026-12-09 23:23:18 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:23:18 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:18 REMOTE BEFORE SET
+2026-12-09 23:23:18 REMOTE AFTER SET
+2026-12-09 23:23:18 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:18 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:23:18 MASS 2.8 at 0.188,0.132,0.14
+2026-12-09 23:23:18 FACE V8_29_Panel_Carriage-1 area_m2=1.68049668222277E-02
+2026-12-09 23:23:18 REMOTE BEFORE CREATE kg=2.5
+2026-12-09 23:23:18 REMOTE AFTER CREATE code=0
+2026-12-09 23:23:18 REMOTE BEFORE SET
+2026-12-09 23:23:18 REMOTE AFTER SET
+2026-12-09 23:23:18 REMOTE AFTER COMMIT code=0
+2026-12-09 23:23:18 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:23:18 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:23:18 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:23:18 MASS 2.5 at 0,0.145,1.15
+2026-12-09 23:23:18 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-09 23:23:18 ERROR case=4 stage=case loads number=4201 face selection V8_02_Column_L-1 axis=0 at=-0.192 lane=-1
+2026-12-09 23:24:07 STUDY CREATED FEA_Modal_Highest config=V8_FEA_Idealized
+2026-12-09 23:24:07 CONTACT type=0 option=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL FEA_Rigid_Slide_Link-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:24:07 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_06_Carrier-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:24:07 MATERIAL V8_06_Carrier-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:24:07 MATERIAL V8_12_Torso_Interface-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:24:07 MATERIAL V8_12_Torso_Interface-2 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:24:07 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:24:07 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:24:07 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:24:07 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:24:07 FIXED support_faces=12
+2026-12-09 23:24:08 CHECKPOINT FEA_Modal_Highest materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:24:08 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:24:08 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:24:08 REMOTE AFTER CREATE code=0
+2026-12-09 23:24:08 REMOTE BEFORE SET
+2026-12-09 23:24:08 REMOTE AFTER SET
+2026-12-09 23:24:08 REMOTE AFTER COMMIT code=0
+2026-12-09 23:24:08 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=5
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=5
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=5
+2026-12-09 23:24:08 MASS 5 at 0,-0.02,1.46
+2026-12-09 23:24:08 FACE V8_32_Root_Motor_Mount_L-1 area_m2=3.9003012233622E-03
+2026-12-09 23:24:08 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:24:08 REMOTE AFTER CREATE code=0
+2026-12-09 23:24:08 REMOTE BEFORE SET
+2026-12-09 23:24:08 REMOTE AFTER SET
+2026-12-09 23:24:08 REMOTE AFTER COMMIT code=0
+2026-12-09 23:24:08 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:24:08 MASS 2.8 at -0.188,0.132,0.14
+2026-12-09 23:24:08 FACE V8_32_Root_Motor_Mount_R-1 area_m2=3.9003012233622E-03
+2026-12-09 23:24:08 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:24:08 REMOTE AFTER CREATE code=0
+2026-12-09 23:24:08 REMOTE BEFORE SET
+2026-12-09 23:24:08 REMOTE AFTER SET
+2026-12-09 23:24:08 REMOTE AFTER COMMIT code=0
+2026-12-09 23:24:08 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:24:08 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:08 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:24:08 MASS 2.8 at 0.188,0.132,0.14
+2026-12-09 23:24:08 FACE V8_29_Panel_Carriage-1 area_m2=1.68049668222277E-02
+2026-12-09 23:24:08 REMOTE BEFORE CREATE kg=2.5
+2026-12-09 23:24:09 REMOTE AFTER CREATE code=0
+2026-12-09 23:24:09 REMOTE BEFORE SET
+2026-12-09 23:24:09 REMOTE AFTER SET
+2026-12-09 23:24:09 REMOTE AFTER COMMIT code=0
+2026-12-09 23:24:09 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:24:09 MASS 2.5 at 0,0.145,1.15
+2026-12-09 23:24:09 FACE V8_12_Torso_Interface-1 area_m2=3.07995931394766E-02
+2026-12-09 23:24:09 REMOTE BEFORE CREATE kg=18.7
+2026-12-09 23:24:09 REMOTE AFTER CREATE code=0
+2026-12-09 23:24:09 REMOTE BEFORE SET
+2026-12-09 23:24:09 REMOTE AFTER SET
+2026-12-09 23:24:09 REMOTE AFTER COMMIT code=0
+2026-12-09 23:24:09 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=18.7
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=18.7
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=18.7
+2026-12-09 23:24:09 MASS 18.7 at -0.48,-0.18,1.02
+2026-12-09 23:24:09 FACE V8_12_Torso_Interface-2 area_m2=3.07995931394766E-02
+2026-12-09 23:24:09 REMOTE BEFORE CREATE kg=18.7
+2026-12-09 23:24:09 REMOTE AFTER CREATE code=0
+2026-12-09 23:24:09 REMOTE BEFORE SET
+2026-12-09 23:24:09 REMOTE AFTER SET
+2026-12-09 23:24:09 REMOTE AFTER COMMIT code=0
+2026-12-09 23:24:09 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=18.7
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=18.7
+2026-12-09 23:24:09 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:24:09 REMOTE READBACK MASS kg=18.7
+2026-12-09 23:24:09 MASS 18.7 at 0.48,-0.18,1.02
+2026-12-09 23:24:10 SETUP SAVE return=True warnings=0
+2026-12-09 23:24:10 STUDY READY FEA_Modal_Highest
+2026-12-09 23:24:30 MESH FEA_LC1_Side_Reach code=0 nodes=581507 elements=330805
+2026-12-09 23:26:28 SOLVER FEA_LC1_Side_Reach code=0
+2026-12-09 23:32:15 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:32:15 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-09 23:32:16 GRAVITY CORRECTED FEA_LC1_Side_Reach save=True
+2026-12-09 23:32:17 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:32:17 GRAVITY 前视基准面 local=0,2.94,9.81 reversed=False,False,False
+2026-12-09 23:32:18 GRAVITY CORRECTED FEA_LC2_Front_Reach save=True
+2026-12-09 23:32:19 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:32:20 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-09 23:32:21 GRAVITY CORRECTED FEA_LC3_Asym_Twist save=True
+2026-12-09 23:34:44 MESH FEA_LC1_Side_Reach code=0 nodes=581507 elements=330805
+UI GRAVITY LC1 and LC3: normal reversed from +Z to -Z at 9.81 m/s^2. LC2: normal reversed and plane direction 2 reversed, 9.81 and 2.94 m/s^2.
+2026-12-09 23:36:42 SOLVER FEA_LC1_Side_Reach code=0
+2026-12-09 23:36:44 RESULTS ARCHIVED FEA_LC1_Side_Reach
+2026-12-09 23:36:45 MESH FEA_LC2_Front_Reach code=0 nodes=581507 elements=330805
+2026-12-09 23:36:45 SOLVER FEA_LC2_Front_Reach code=23
+2026-12-09 23:36:45 ERROR case=2 stage=solver number=4201 solver error 23
+2026-12-09 23:36:47 MESH FEA_LC3_Asym_Twist code=0 nodes=581507 elements=330805
+2026-12-09 23:36:47 SOLVER FEA_LC3_Asym_Twist code=23
+2026-12-09 23:36:47 ERROR case=3 stage=solver number=4201 solver error 23
+2026-12-09 23:36:51 ERROR case=4 stage=study FEA_LC4_Brake_Shock number=4201 setup incomplete; solve skipped
+2026-12-09 23:36:59 MESH FEA_Modal_Highest code=0 nodes=581507 elements=330805
+2026-12-09 23:36:59 SOLVER FEA_Modal_Highest code=22
+2026-12-09 23:36:59 ERROR case=5 stage=solver number=4201 solver error 22
+2026-12-09 23:37:48 STUDY CREATED FEA_LC4_Brake_Shock config=V8_FEA_BrakeOnly
+2026-12-09 23:37:48 CONTACT type=1 option=0
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-10 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-11 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-12 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-3 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-4 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-5 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-6 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-7 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-8 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Annular_Footprint-9 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Panel_Link-1 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL FEA_Panel_Link-2 FEA idealized stiff connection bodies=1
+2026-12-09 23:37:48 MATERIAL V8_01_Unified_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_02_Column_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_02_Column_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_13_Unified_Flange_RevA-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_15_Outer_Gusset_FrontL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_15_Outer_Gusset_FrontR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_15_Outer_Gusset_RearL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_15_Outer_Gusset_RearR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_15_Outer_Gusset_SideL-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_15_Outer_Gusset_SideR-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_25_Front_Tie_Plate_380-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_25_Front_Tie_Plate_820-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_26_Rear_Tie_Base-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_27_Top_Bridge_Plate-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_28_Rear_Slide_Track_L-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:37:48 MATERIAL V8_28_Rear_Slide_Track_R-1 FEA 6061-T6 provisional bodies=1
+2026-12-09 23:37:48 MATERIAL V8_29_Panel_Carriage-1 FEA 7075-T6 nominal bodies=1
+2026-12-09 23:37:48 MATERIAL V8_31_Root_Bearing_Pedestal_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_31_Root_Bearing_Pedestal_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_32_Root_Motor_Mount_L-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 MATERIAL V8_32_Root_Motor_Mount_R-1 FEA structural steel 355 MPa bodies=1
+2026-12-09 23:37:48 FIXED support_faces=12
+2026-12-09 23:37:50 CHECKPOINT FEA_LC4_Brake_Shock materials, global interaction and fixtures; save return=True errors=0 warnings=0
+2026-12-09 23:37:50 FACE V8_27_Top_Bridge_Plate-1 area_m2=5.87281494373488E-02
+2026-12-09 23:37:50 REMOTE BEFORE CREATE kg=5
+2026-12-09 23:37:50 REMOTE AFTER CREATE code=0
+2026-12-09 23:37:50 REMOTE BEFORE SET
+2026-12-09 23:37:50 REMOTE AFTER SET
+2026-12-09 23:37:50 REMOTE AFTER COMMIT code=0
+2026-12-09 23:37:50 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=5
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=5
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=5
+2026-12-09 23:37:50 MASS 5 at 0,-0.02,1.46
+2026-12-09 23:37:50 FACE V8_32_Root_Motor_Mount_L-1 area_m2=3.9003012233622E-03
+2026-12-09 23:37:50 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:37:50 REMOTE AFTER CREATE code=0
+2026-12-09 23:37:50 REMOTE BEFORE SET
+2026-12-09 23:37:50 REMOTE AFTER SET
+2026-12-09 23:37:50 REMOTE AFTER COMMIT code=0
+2026-12-09 23:37:50 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:37:50 MASS 2.8 at -0.188,0.132,0.14
+2026-12-09 23:37:50 FACE V8_32_Root_Motor_Mount_R-1 area_m2=3.9003012233622E-03
+2026-12-09 23:37:50 REMOTE BEFORE CREATE kg=2.8
+2026-12-09 23:37:50 REMOTE AFTER CREATE code=0
+2026-12-09 23:37:50 REMOTE BEFORE SET
+2026-12-09 23:37:50 REMOTE AFTER SET
+2026-12-09 23:37:50 REMOTE AFTER COMMIT code=0
+2026-12-09 23:37:50 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.8
+2026-12-09 23:37:50 MASS 2.8 at 0.188,0.132,0.14
+2026-12-09 23:37:50 FACE V8_29_Panel_Carriage-1 area_m2=1.68049668222277E-02
+2026-12-09 23:37:50 REMOTE BEFORE CREATE kg=2.5
+2026-12-09 23:37:50 REMOTE AFTER CREATE code=0
+2026-12-09 23:37:50 REMOTE BEFORE SET
+2026-12-09 23:37:50 REMOTE AFTER SET
+2026-12-09 23:37:50 REMOTE AFTER COMMIT code=0
+2026-12-09 23:37:50 REMOTE READBACK v2 enabled=False value_type=Variant() type=1
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:37:50 REMOTE READBACK ARRAY lower=0 upper=6
+2026-12-09 23:37:50 REMOTE READBACK MASS kg=2.5
+2026-12-09 23:37:50 MASS 2.5 at 0,0.145,1.15
+2026-12-09 23:37:50 GRAVITY 前视基准面 local=0,0,9.81 reversed=False,False,False
+2026-12-09 23:37:50 FACE V8_02_Column_L-1 area_m2=3.36029115279534E-02
+2026-12-09 23:37:50 WRENCH F=0,0,-372.78 M=0,-75,0 at -0.192,-0.055,0.98
+2026-12-09 23:37:50 FACE V8_02_Column_L-1 area_m2=3.36029115279534E-02
+2026-12-09 23:37:51 WRENCH F=0,0,-372.78 M=0,-75,0 at -0.192,0.055,0.98
+2026-12-09 23:37:51 FACE V8_02_Column_R-1 area_m2=3.36029115279534E-02
+2026-12-09 23:37:51 WRENCH F=0,0,-372.78 M=0,75,0 at 0.192,-0.055,0.98
+2026-12-09 23:37:51 FACE V8_02_Column_R-1 area_m2=3.36029115279534E-02
+2026-12-09 23:37:51 WRENCH F=0,0,-372.78 M=0,75,0 at 0.192,0.055,0.98
+2026-12-09 23:37:52 SETUP SAVE return=True warnings=0
+2026-12-09 23:37:52 STUDY READY FEA_LC4_Brake_Shock
+POST OPTICS FEA_LC1_Side_Reach error=4301 Bridge nodes code=0
+POST PLOT FEA_LC1_Stress error=4301 CreatePlot code=2
+2026-12-09 23:39:43 MESH FEA_LC2_Front_Reach code=0 nodes=581507 elements=330805
+2026-12-10 12:58:51 MESH FEA_LC3_Asym_Twist code=0 nodes=581507 elements=330805
+2026-12-10 13:01:04 SOLVER FEA_LC3_Asym_Twist code=0
+2026-12-10 13:01:06 RESULTS ARCHIVED FEA_LC3_Asym_Twist
+2026-12-10 13:02:03 MESH FEA_LC4_Brake_Shock code=0 nodes=508477 elements=287660
+2026-12-10 13:03:54 SOLVER FEA_LC4_Brake_Shock code=0
+2026-12-10 13:03:55 RESULTS ARCHIVED FEA_LC4_Brake_Shock
+UI GRAVITY LC4: native -Z direction confirmed at 9.81 m/s^2 before final solve.
+CONNECT FEA_LC1_Side_Reach CWR code=2
+CONNECT FEA_LC3_Asym_Twist CWR code=2
+CONNECT FEA_LC4_Brake_Shock CWR code=2
+CONNECT FEA_LC1_Side_Reach folder code=0
+POST OPTICS FEA_LC1_Side_Reach error=4301 Bridge nodes code=0
+POST PLOT FEA_LC1_Stress error=4301 CreatePlot code=2
+CONNECT FEA_LC3_Asym_Twist folder code=0
+POST OPTICS FEA_LC3_Asym_Twist error=4301 Bridge nodes code=0
+POST PLOT FEA_LC3_Twist_Displacement error=4301 CreatePlot code=2
+CONNECT FEA_LC4_Brake_Shock folder code=0

@@ -1,0 +1,308 @@
+[
+  {
+    "id": "V6_01_Unified_Base",
+    "partNumber": "V6-01",
+    "brand": "Q355B",
+    "spec": "520x360x20; D14x12 D10x4",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -260.0000001,
+      -180.0000001,
+      -1e-7,
+      260.0000001,
+      180.0000001,
+      20.0000001
+    ],
+    "volume": 3700771.685086604
+  },
+  {
+    "id": "V6_13_Unified_Flange",
+    "partNumber": "V6-13",
+    "brand": "Q355B",
+    "spec": "480x320x16; double SHS socket R15",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -240.00000015,
+      -160.00000015,
+      19.99999985,
+      240.00000015,
+      160.00000015,
+      36.00000015
+    ],
+    "volume": 1606907.6145163612
+  },
+  {
+    "id": "V6_15_Outer_Gusset_FrontL",
+    "partNumber": "V6-15A",
+    "brand": "Q355B",
+    "spec": "60x140x10",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -115.0000001,
+      -140.0000001,
+      35.9999999,
+      -104.9999999,
+      -79.9999999,
+      176.0000001
+    ],
+    "volume": 42000
+  },
+  {
+    "id": "V6_15_Outer_Gusset_FrontR",
+    "partNumber": "V6-15A",
+    "brand": "Q355B",
+    "spec": "60x140x10",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      104.9999999,
+      -140.0000001,
+      35.9999999,
+      115.0000001,
+      -79.9999999,
+      176.0000001
+    ],
+    "volume": 42000
+  },
+  {
+    "id": "V6_15_Outer_Gusset_RearL",
+    "partNumber": "V6-15A",
+    "brand": "Q355B",
+    "spec": "60x140x10",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -115.0000001,
+      79.9999999,
+      35.9999999,
+      -104.9999999,
+      140.0000001,
+      176.0000001
+    ],
+    "volume": 42000
+  },
+  {
+    "id": "V6_15_Outer_Gusset_RearR",
+    "partNumber": "V6-15A",
+    "brand": "Q355B",
+    "spec": "60x140x10",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      104.9999999,
+      79.9999999,
+      35.9999999,
+      115.0000001,
+      140.0000001,
+      176.0000001
+    ],
+    "volume": 42000
+  },
+  {
+    "id": "V6_15_Outer_Gusset_SideL_Final",
+    "partNumber": "V6-15B",
+    "brand": "Q355B",
+    "spec": "60x140x10; y=+/-37; BF15, buffer and rail-strip relief",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -220.00000015,
+      -42.00000015,
+      35.99999985,
+      -159.99999985,
+      -31.99999985,
+      176.00000015
+    ],
+    "volume": 24812.7760952381
+  },
+  {
+    "id": "V6_15_Outer_Gusset_SideR_Final",
+    "partNumber": "V6-15B",
+    "brand": "Q355B",
+    "spec": "60x140x10; y=+/-37; BF15, buffer and rail-strip relief",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      159.99999985,
+      31.99999985,
+      35.99999985,
+      220.00000015000003,
+      42.00000015,
+      176.00000015
+    ],
+    "volume": 24812.77609523809
+  },
+  {
+    "id": "V6_25_Front_Tie_Plate_380",
+    "partNumber": "V6-25",
+    "brand": "Q355B",
+    "spec": "320x16x140; 12 D11; 4 M8 pilots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -160.0000001,
+      -96.0000001,
+      379.9999999,
+      160.0000001,
+      -79.9999999,
+      520.0000001
+    ],
+    "volume": 696229.3539591177
+  },
+  {
+    "id": "V6_25_Front_Tie_Plate_820",
+    "partNumber": "V6-25",
+    "brand": "Q355B",
+    "spec": "320x16x140; 12 D11; 4 M8 pilots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -160.0000001,
+      -96.0000001,
+      819.9999999,
+      160.0000001,
+      -79.9999999,
+      960.0000001
+    ],
+    "volume": 696229.3539591177
+  },
+  {
+    "id": "V6_26_Rear_Tie_Base",
+    "partNumber": "V6-26",
+    "brand": "Q355B",
+    "spec": "320x12x750; 16 D11; 12 M5 pilots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -160.0000001,
+      79.9999999,
+      519.9999999,
+      160.0000001,
+      92.0000001,
+      1270.0000001
+    ],
+    "volume": 2860406.9798938027
+  },
+  {
+    "id": "V6_27_Top_Bridge_Plate",
+    "partNumber": "V6-27",
+    "brand": "Q355B",
+    "spec": "340x180x20; 4 M8 pilots; motor-mount relief",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -170.00000015,
+      -90.00000015,
+      1319.99999985,
+      170.00000015,
+      90.00000015,
+      1340.00000015
+    ],
+    "volume": 1094614.6551139604
+  },
+  {
+    "id": "V6_28_Rear_Slide_Track_L",
+    "partNumber": "V6-28L",
+    "brand": "6061-T6",
+    "spec": "C32x20 L650 mouth16 wall3; right 11 slots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -116.00000015,
+      91.99999985,
+      579.99999985,
+      -83.99999985,
+      112.00000015,
+      1230.00000015
+    ],
+    "volume": 147772.35070002987
+  },
+  {
+    "id": "V6_28_Rear_Slide_Track_R",
+    "partNumber": "V6-28R",
+    "brand": "6061-T6",
+    "spec": "C32x20 L650 mouth16 wall3; right 11 slots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      83.99999985,
+      91.99999985,
+      579.99999985,
+      116.00000015,
+      112.00000015,
+      1230.00000015
+    ],
+    "volume": 143564.85070002996
+  },
+  {
+    "id": "V6_29_Panel_Carriage",
+    "partNumber": "V6-29",
+    "brand": "7075-T6 / POM",
+    "spec": "VESA100; 15deg; POM shoe envelopes",
+    "qty": 1,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      -112.00000015,
+      95.99999985,
+      -62.785178858789436,
+      112.00000015,
+      159.65286721310918,
+      64.07927408430206
+    ],
+    "volume": 339439.6436217975
+  },
+  {
+    "id": "V6_30_Control_Panel",
+    "partNumber": "V6-30",
+    "brand": "Supplier TBD",
+    "spec": "280x28x190 VESA100; 15deg",
+    "qty": 1,
+    "moving": true,
+    "status": "Concept envelope",
+    "bounds": [
+      -140.0000001,
+      118.24181974670587,
+      -90.46885837194888,
+      140.0000001,
+      194.4633616522787,
+      100.30398208584468
+    ],
+    "volume": 1489600.0000000002
+  },
+  {
+    "id": "V6_31_Panel_Lock_Pin",
+    "partNumber": "V6-31",
+    "brand": "Stainless candidate",
+    "spec": "D8 effective engagement; slot width8.5; retract for travel",
+    "qty": 1,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      105.9999999,
+      102.9999999,
+      -4.0000001,
+      116.0000001,
+      111.0000001,
+      4.0000001
+    ],
+    "volume": 502.6548245743668
+  }
+]

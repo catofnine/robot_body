@@ -1,0 +1,470 @@
+[
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      -205,
+      -140,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3419488570652902e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      -128,
+      -140,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.319211489520967e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      -43,
+      -140,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3305801732931286e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      43,
+      -140,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.376054908381775e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      128,
+      -140,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.376054908381775e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      205,
+      -140,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3646862246096134e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      -90,
+      142,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.319211489520967e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      -58,
+      142,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3305801732931286e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      -22,
+      142,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3305801732931286e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      22,
+      142,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3533175408374518e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      58,
+      142,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3646862246096134e-11
+  },
+  {
+    "plate": "V8_13_Unified_Flange_RevA",
+    "center": [
+      90,
+      142,
+      36
+    ],
+    "depth": 13,
+    "radius": 10,
+    "remaining": 3,
+    "full": 513.061350239383,
+    "missing": 2.3646862246096134e-11
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      -135,
+      -96,
+      403
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      -135,
+      -96,
+      497
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      -90,
+      -96,
+      403
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      -90,
+      -96,
+      497
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      -45,
+      -96,
+      403
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      -45,
+      -96,
+      497
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      45,
+      -96,
+      403
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      45,
+      -96,
+      497
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      90,
+      -96,
+      403
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      90,
+      -96,
+      497
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      135,
+      -96,
+      403
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_380",
+    "center": [
+      135,
+      -96,
+      497
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 6.139089236967266e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      -135,
+      -96,
+      843
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.6843418860808015e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      -135,
+      -96,
+      937
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.6843418860808015e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      -90,
+      -96,
+      843
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.4569682106375694e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      -90,
+      -96,
+      937
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.4569682106375694e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      -45,
+      -96,
+      843
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.6843418860808015e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      -45,
+      -96,
+      937
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      45,
+      -96,
+      843
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.6843418860808015e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      45,
+      -96,
+      937
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      90,
+      -96,
+      843
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.4569682106375694e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      90,
+      -96,
+      937
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.4569682106375694e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      135,
+      -96,
+      843
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.7980287238024175e-12
+  },
+  {
+    "plate": "V8_25_Front_Tie_Plate_820",
+    "center": [
+      135,
+      -96,
+      937
+    ],
+    "depth": 9,
+    "radius": 7.5,
+    "remaining": 7,
+    "full": 791.6813487046279,
+    "missing": 5.9117155615240335e-12
+  }
+]

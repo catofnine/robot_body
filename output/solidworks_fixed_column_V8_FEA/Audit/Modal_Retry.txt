@@ -1,0 +1,58 @@
+2026-12-10 13:29:17 Add-in load 0
+2026-12-10 13:29:21 Configuration=V8_FEA_Idealized active components=47
+2026-12-10 13:29:21 Global contact=0, option=1 (frequency bonded=0)
+2026-12-10 13:29:21 Modes=6 soft springs=False solver=0
+2026-12-10 13:29:21 Load/fixture 0 type=2 entities=12 state=0
+2026-12-10 13:29:21 Load/fixture 1 type=11 entities=1 state=0
+2026-12-10 13:29:21 Load/fixture 2 type=11 entities=1 state=0
+2026-12-10 13:29:21 Load/fixture 3 type=11 entities=1 state=0
+2026-12-10 13:29:21 Load/fixture 4 type=11 entities=1 state=0
+2026-12-10 13:29:21 Load/fixture 5 type=11 entities=1 state=0
+2026-12-10 13:29:21 Load/fixture 6 type=11 entities=1 state=0
+2026-12-10 13:29:21 Fixture faces=12 remote items=6
+2026-12-10 13:30:01 Independent mesh code=0 nodes=433001 elements=239876
+2026-12-10 13:30:01 Calling RunAnalysis
+2026-12-10 13:30:01 SOLVER FEA_Modal_Highest code=22
+2026-12-16 15:44:24 Add-in load 0
+2026-12-16 15:44:24 Configuration=V8_FEA_Idealized active components=47
+2026-12-16 15:44:24 Global contact=0, option=1 (frequency bonded=0)
+2026-12-16 15:44:24 Modes=6 soft springs=False solver=0
+2026-12-16 15:44:24 Load/fixture 0 type=2 entities=12 state=0
+2026-12-16 15:44:24 Load/fixture 1 type=11 entities=1 state=0
+2026-12-16 15:44:24 Load/fixture 2 type=11 entities=1 state=0
+2026-12-16 15:44:24 Load/fixture 3 type=11 entities=1 state=0
+2026-12-16 15:44:24 Load/fixture 4 type=11 entities=1 state=0
+2026-12-16 15:44:24 Load/fixture 5 type=11 entities=1 state=0
+2026-12-16 15:44:24 Load/fixture 6 type=11 entities=1 state=0
+2026-12-16 15:44:24 Fixture faces=12 remote items=6
+2026-12-16 15:44:24 independent curvature mesh: Mesh control failed
+2026-12-16 15:51:33 Configuration=V8_FEA_Idealized active components=47
+2026-12-16 15:51:33 Global contact=0, option=1 (frequency bonded=0)
+2026-12-16 15:51:33 Modes=6 soft springs=False solver=0
+2026-12-16 15:51:33 Load/fixture 0 type=2 entities=12 state=0
+2026-12-16 15:51:33 Load/fixture 1 type=11 entities=1 state=0
+2026-12-16 15:51:33 Load/fixture 2 type=11 entities=1 state=0
+2026-12-16 15:51:33 Load/fixture 3 type=11 entities=1 state=0
+2026-12-16 15:51:33 Load/fixture 4 type=11 entities=1 state=0
+2026-12-16 15:51:33 Load/fixture 5 type=11 entities=1 state=0
+2026-12-16 15:51:33 Load/fixture 6 type=11 entities=1 state=0
+2026-12-16 15:51:33 Fixture faces=12 remote items=6
+2026-12-16 15:51:33 ApplyMeshControl faces=94 code=1
+2026-12-16 15:51:33 local mesh control: ApplyMeshControl code=1
+2026-12-16 15:55:26 Configuration=V8_FEA_Idealized active components=47
+2026-12-16 15:55:26 Global contact=0, option=1 (frequency bonded=0)
+2026-12-16 15:55:26 Modes=6 soft springs=False solver=0
+2026-12-16 15:55:26 Load/fixture 0 type=2 entities=12 state=0
+2026-12-16 15:55:26 Load/fixture 1 type=11 entities=1 state=0
+2026-12-16 15:55:26 Load/fixture 2 type=11 entities=1 state=0
+2026-12-16 15:55:26 Load/fixture 3 type=11 entities=1 state=0
+2026-12-16 15:55:26 Load/fixture 4 type=11 entities=1 state=0
+2026-12-16 15:55:26 Load/fixture 5 type=11 entities=1 state=0
+2026-12-16 15:55:26 Load/fixture 6 type=11 entities=1 state=0
+2026-12-16 15:55:26 Fixture faces=12 remote items=6
+2026-12-16 15:55:27 ApplyMeshControl faces=94 code=0
+2026-12-16 15:55:27 MeshControlEndEdit code=0 entities=94 size=4
+2026-12-16 15:55:41 Independent mesh code=0 nodes=620991 elements=354107
+2026-12-16 15:55:41 Calling RunAnalysis
+2026-12-16 15:55:41 SOLVER FEA_Modal_Highest code=22
+2026-12-16 15:55:41 frequency solve: RunAnalysis code=22

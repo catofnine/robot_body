@@ -1,0 +1,351 @@
+REVISION 32.0.1
+PART REBUILD V6_01_Unified_Base result=True needs=0 solids=1
+PART ACTIVATE V6_01_Unified_Base code=0
+PART SAVE RESULT V6_01_Unified_Base result=True err=0 warning=0
+PART SAVED V6_01_Unified_Base warning=0
+PART REBUILD V6_13_Unified_Flange result=True needs=0 solids=1
+PART ACTIVATE V6_13_Unified_Flange code=0
+PART SAVE RESULT V6_13_Unified_Flange result=True err=0 warning=0
+PART SAVED V6_13_Unified_Flange warning=0
+PART REBUILD V6_15_Outer_Gusset_FrontL result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_FrontL code=0
+PART SAVE RESULT V6_15_Outer_Gusset_FrontL result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_FrontL warning=0
+PART REBUILD V6_15_Outer_Gusset_FrontR result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_FrontR code=0
+PART SAVE RESULT V6_15_Outer_Gusset_FrontR result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_FrontR warning=0
+PART REBUILD V6_15_Outer_Gusset_RearL result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_RearL code=0
+PART SAVE RESULT V6_15_Outer_Gusset_RearL result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_RearL warning=0
+PART REBUILD V6_15_Outer_Gusset_RearR result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_RearR code=0
+PART SAVE RESULT V6_15_Outer_Gusset_RearR result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_RearR warning=0
+PART REBUILD V6_15_Outer_Gusset_SideL result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_SideL code=0
+PART SAVE RESULT V6_15_Outer_Gusset_SideL result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_SideL warning=0
+PART REBUILD V6_15_Outer_Gusset_SideR result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_SideR code=0
+PART SAVE RESULT V6_15_Outer_Gusset_SideR result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_SideR warning=0
+PART REBUILD V6_25_Front_Tie_Plate_380 result=True needs=0 solids=1
+PART ACTIVATE V6_25_Front_Tie_Plate_380 code=0
+PART SAVE RESULT V6_25_Front_Tie_Plate_380 result=True err=0 warning=0
+PART SAVED V6_25_Front_Tie_Plate_380 warning=0
+PART REBUILD V6_25_Front_Tie_Plate_820 result=True needs=0 solids=1
+PART ACTIVATE V6_25_Front_Tie_Plate_820 code=0
+PART SAVE RESULT V6_25_Front_Tie_Plate_820 result=True err=0 warning=0
+PART SAVED V6_25_Front_Tie_Plate_820 warning=0
+PART REBUILD V6_26_Rear_Tie_Base result=True needs=0 solids=1
+PART ACTIVATE V6_26_Rear_Tie_Base code=0
+PART SAVE RESULT V6_26_Rear_Tie_Base result=True err=0 warning=0
+PART SAVED V6_26_Rear_Tie_Base warning=0
+PART REBUILD V6_27_Top_Bridge_Plate result=True needs=0 solids=1
+PART ACTIVATE V6_27_Top_Bridge_Plate code=0
+PART SAVE RESULT V6_27_Top_Bridge_Plate result=True err=0 warning=0
+PART SAVED V6_27_Top_Bridge_Plate warning=0
+PART REBUILD V6_28_Rear_Slide_Track_L result=True needs=0 solids=1
+PART ACTIVATE V6_28_Rear_Slide_Track_L code=0
+PART SAVE RESULT V6_28_Rear_Slide_Track_L result=True err=0 warning=0
+PART SAVED V6_28_Rear_Slide_Track_L warning=0
+PART REBUILD V6_28_Rear_Slide_Track_R result=True needs=0 solids=1
+PART ACTIVATE V6_28_Rear_Slide_Track_R code=0
+PART SAVE RESULT V6_28_Rear_Slide_Track_R result=True err=0 warning=0
+PART SAVED V6_28_Rear_Slide_Track_R warning=0
+PART REBUILD V6_29_Panel_Carriage result=True needs=0 solids=1
+PART ACTIVATE V6_29_Panel_Carriage code=0
+PART SAVE RESULT V6_29_Panel_Carriage result=True err=0 warning=0
+PART SAVED V6_29_Panel_Carriage warning=0
+PART REBUILD V6_30_Control_Panel result=True needs=0 solids=1
+PART ACTIVATE V6_30_Control_Panel code=0
+PART SAVE RESULT V6_30_Control_Panel result=True err=0 warning=0
+PART SAVED V6_30_Control_Panel warning=0
+PART REBUILD V6_31_Panel_Lock_Pin result=True needs=0 solids=1
+PART ACTIVATE V6_31_Panel_Lock_Pin code=0
+PART SAVE RESULT V6_31_Panel_Lock_Pin result=True err=0 warning=0
+PART SAVED V6_31_Panel_Lock_Pin warning=0
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_01_Unified_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_13_Unified_Flange.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_15_Outer_Gusset_FrontL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_15_Outer_Gusset_FrontR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_15_Outer_Gusset_RearL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_15_Outer_Gusset_RearR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_15_Outer_Gusset_SideL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_15_Outer_Gusset_SideR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_25_Front_Tie_Plate_380.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_25_Front_Tie_Plate_820.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_26_Rear_Tie_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_27_Top_Bridge_Plate.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_28_Rear_Slide_Track_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_28_Rear_Slide_Track_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_02_Column.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_19_Servo_Motor.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_24_Coupling.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_18_Motor_Mount.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_07_Block_Lower_Left.SLDPRT
+MATE V6_Rigid_L_V6_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_08_Block_Upper_Left.SLDPRT
+MATE V6_Rigid_L_V6_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_09_Block_Lower_Right.SLDPRT
+MATE V6_Rigid_L_V6_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_10_Block_Upper_Right.SLDPRT
+MATE V6_Rigid_L_V6_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_11_Nut.SLDPRT
+MATE V6_Rigid_L_V6_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_17_Nut_Bracket.SLDPRT
+MATE V6_Rigid_L_V6_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_20_Fall_Arrestor_Left.SLDPRT
+MATE V6_Rigid_L_V6_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_20_Fall_Arrestor_Right.SLDPRT
+MATE V6_Rigid_L_V6_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_12_Torso_Interface.SLDPRT
+MATE V6_Rigid_L_V6_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_XI1305_Single.SLDPRT
+MATE V6_Rigid_L_V6_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_02_Column.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_19_Servo_Motor.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_24_Coupling.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_18_Motor_Mount.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_07_Block_Lower_Left.SLDPRT
+MATE V6_Rigid_R_V6_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_08_Block_Upper_Left.SLDPRT
+MATE V6_Rigid_R_V6_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_09_Block_Lower_Right.SLDPRT
+MATE V6_Rigid_R_V6_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_10_Block_Upper_Right.SLDPRT
+MATE V6_Rigid_R_V6_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_11_Nut.SLDPRT
+MATE V6_Rigid_R_V6_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_17_Nut_Bracket.SLDPRT
+MATE V6_Rigid_R_V6_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_20_Fall_Arrestor_Left.SLDPRT
+MATE V6_Rigid_R_V6_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_20_Fall_Arrestor_Right.SLDPRT
+MATE V6_Rigid_R_V6_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_12_Torso_Interface.SLDPRT
+MATE V6_Rigid_R_V6_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_XI1305_Single.SLDPRT
+MATE V6_Rigid_R_V6_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_29_Panel_Carriage.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_30_Control_Panel.SLDPRT
+MATE V6_Rigid_Screen
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V6\Parts\V6_31_Panel_Lock_Pin.SLDPRT
+MATE V6_Rigid_Pin
+MATE V6_Guide0_0
+MATE V6_Guide1_0
+MATE V6_Travel_Limit_0
+MATE V6_Guide0_1
+MATE V6_Guide1_1
+MATE V6_Travel_Limit_1
+MATE V6_Guide0_2
+MATE V6_Guide1_2
+MATE V6_Travel_Limit_2
+MATE V6_Height_0_0
+MATE V6_Height_1_0
+MATE V6_Height_2_0
+MATE V6_Height_0_1
+MATE V6_Height_1_1
+MATE V6_Height_2_1
+MATE V6_Height_0_2
+MATE V6_Height_1_2
+MATE V6_Height_2_2
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+ASSEMBLY SAVED E:\research\robot_body\output\solidworks_fixed_column_V6\Dual_Column_BackToBack_V6.SLDASM
+POSITION V6_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Lowest_Panel_Mid
+INTERFERENCE V6_Arms_Lowest_Panel_Mid 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+POSITION V6_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Middle_Panel_Mid
+INTERFERENCE V6_Arms_Middle_Panel_Mid 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+SCREEN Front_V6
+SCREEN Side_V6
+SCREEN Top_V6
+SCREEN Isometric_V6
+POSITION V6_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V6_Arms_Highest_Panel_Top
+INTERFERENCE V6_Arms_Highest_Panel_Top 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+SCREEN Rear_Panel_V6
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V6_Interactive_Travel group=0 z_mm=300
+POSITION V6_Interactive_Travel group=1 z_mm=300
+POSITION V6_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V6_Interactive_Travel
+INTERFERENCE V6_Interactive_Travel 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+FINAL SAVE e=0 w=0
+COMPLETE
+PART REBUILD V6_15_Outer_Gusset_SideL_Coped result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_SideL_Coped code=0
+PART SAVE RESULT V6_15_Outer_Gusset_SideL_Coped result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_SideL_Coped warning=0
+PART REBUILD V6_15_Outer_Gusset_SideR_Coped result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_SideR_Coped code=0
+PART SAVE RESULT V6_15_Outer_Gusset_SideR_Coped result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_SideR_Coped warning=0
+REPLACED V6_15_Outer_Gusset_SideL
+REPLACED V6_15_Outer_Gusset_SideR
+FINAL REBUILD V6_Arms_Lowest_Panel_Mid result=True needs=0
+POSITION V6_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Lowest_Panel_Mid
+INTERFERENCE V6_Arms_Lowest_Panel_Mid 2
+CLASH 153.948737863774 V6_15_Outer_Gusset_SideR_Coped-1 V6_21_Poly_Buffer_Lower_Right-2
+CLASH 153.948737863771 V6_15_Outer_Gusset_SideL_Coped-1 V6_21_Poly_Buffer_Lower_Right-1
+FINAL REBUILD V6_Arms_Middle_Panel_Mid result=True needs=0
+POSITION V6_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Middle_Panel_Mid
+INTERFERENCE V6_Arms_Middle_Panel_Mid 2
+CLASH 153.948737863774 V6_15_Outer_Gusset_SideR_Coped-1 V6_21_Poly_Buffer_Lower_Right-2
+CLASH 153.948737863771 V6_15_Outer_Gusset_SideL_Coped-1 V6_21_Poly_Buffer_Lower_Right-1
+SCREEN Front_V6
+SCREEN Side_V6
+SCREEN Top_V6
+SCREEN Isometric_V6
+FINAL REBUILD V6_Arms_Highest_Panel_Top result=True needs=0
+POSITION V6_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V6_Arms_Highest_Panel_Top
+INTERFERENCE V6_Arms_Highest_Panel_Top 2
+CLASH 153.948737863774 V6_15_Outer_Gusset_SideR_Coped-1 V6_21_Poly_Buffer_Lower_Right-2
+CLASH 153.948737863771 V6_15_Outer_Gusset_SideL_Coped-1 V6_21_Poly_Buffer_Lower_Right-1
+SCREEN Rear_Panel_V6
+SCREEN Rear_Slot_Detail_V6
+PART REBUILD V6_15_Outer_Gusset_SideL_Final result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_SideL_Final code=0
+PART SAVE RESULT V6_15_Outer_Gusset_SideL_Final result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_SideL_Final warning=0
+PART REBUILD V6_15_Outer_Gusset_SideR_Final result=True needs=0 solids=1
+PART ACTIVATE V6_15_Outer_Gusset_SideR_Final code=0
+PART SAVE RESULT V6_15_Outer_Gusset_SideR_Final result=True err=0 warning=0
+PART SAVED V6_15_Outer_Gusset_SideR_Final warning=0
+REPLACED V6_15_Outer_Gusset_SideL
+REPLACED V6_15_Outer_Gusset_SideR
+CHECKPOINT after replacements e=0
+FINAL REBUILD V6_Arms_Lowest_Panel_Mid result=True needs=0
+POSITION V6_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Lowest_Panel_Mid
+INTERFERENCE V6_Arms_Lowest_Panel_Mid 0
+FINAL REBUILD V6_Arms_Middle_Panel_Mid result=True needs=0
+POSITION V6_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Middle_Panel_Mid
+INTERFERENCE V6_Arms_Middle_Panel_Mid 0
+SCREEN Front_V6
+SCREEN Side_V6
+SCREEN Top_V6
+SCREEN Isometric_V6
+FINAL REBUILD V6_Arms_Highest_Panel_Top result=True needs=0
+POSITION V6_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V6_Arms_Highest_Panel_Top
+INTERFERENCE V6_Arms_Highest_Panel_Top 0
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+FINAL REBUILD V6_Interactive_Travel result=True needs=0
+POSITION V6_Interactive_Travel group=0 z_mm=300
+POSITION V6_Interactive_Travel group=1 z_mm=300
+POSITION V6_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V6_Interactive_Travel
+INTERFERENCE V6_Interactive_Travel 0
+CORRECTED FINAL SAVE e=0 w=0
+SCREEN Rear_Panel_V6
+SCREEN Rear_Slot_Detail_V6
+MATERIAL V6_01_Unified_Base AISI 1020
+MATERIAL V6_13_Unified_Flange AISI 1020
+MATERIAL V6_15_Outer_Gusset_FrontL AISI 1020
+MATERIAL V6_15_Outer_Gusset_FrontR AISI 1020
+MATERIAL V6_15_Outer_Gusset_RearL AISI 1020
+MATERIAL V6_15_Outer_Gusset_RearR AISI 1020
+MATERIAL V6_15_Outer_Gusset_SideL_Final AISI 1020
+MATERIAL V6_15_Outer_Gusset_SideR_Final AISI 1020
+MATERIAL V6_25_Front_Tie_Plate_380 AISI 1020
+MATERIAL V6_25_Front_Tie_Plate_820 AISI 1020
+MATERIAL V6_26_Rear_Tie_Base AISI 1020
+MATERIAL V6_27_Top_Bridge_Plate AISI 1020
+MATERIAL V6_28_Rear_Slide_Track_L 6061-T6 (SS)
+MATERIAL V6_28_Rear_Slide_Track_R 6061-T6 (SS)
+MATERIAL V6_29_Panel_Carriage 7075-T6 (SN)
+PROBE ERROR 70 ¾Ü¾øµÄÈ¨ÏÞ
+PROBE SOLVE group=0 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=0 target_mm=200 actual_mm=200 result=True
+PROBE SOLVE group=0 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE SOLVE group=0 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=0 target_mm=610 actual_mm=610 result=True
+PROBE SOLVE group=1 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=1 target_mm=200 actual_mm=200 result=True
+PROBE SOLVE group=1 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE SOLVE group=1 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=1 target_mm=610 actual_mm=610 result=True
+PROBE SOLVE group=2 target_mm=800 before_mm=900 actual_mm=900 result=True
+PROBE DRAG group=2 target_mm=800 actual_mm=800 result=True
+PROBE SOLVE group=2 target_mm=640 before_mm=800 actual_mm=900 result=True
+PROBE SOLVE group=2 target_mm=1160 before_mm=900 actual_mm=900 result=True
+PROBE DRAG group=2 target_mm=1160 actual_mm=1160 result=True
+PROBE CLOSED WITHOUT SAVE
+PROBE DEFAULT SOLVE group=0 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=0 target_mm=200 actual_mm=200 result=True
+PROBE DEFAULT SOLVE group=0 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE DEFAULT SOLVE group=0 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=0 target_mm=610 actual_mm=610 result=True
+PROBE DEFAULT SOLVE group=1 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=1 target_mm=200 actual_mm=200 result=True
+PROBE DEFAULT SOLVE group=1 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE DEFAULT SOLVE group=1 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=1 target_mm=610 actual_mm=610 result=True
+PROBE DEFAULT SOLVE group=2 target_mm=800 before_mm=900 actual_mm=900 result=True
+PROBE DEFAULT DRAG group=2 target_mm=800 actual_mm=800 result=True
+PROBE DEFAULT SOLVE group=2 target_mm=640 before_mm=800 actual_mm=900 result=True
+PROBE DEFAULT SOLVE group=2 target_mm=1160 before_mm=900 actual_mm=900 result=True
+PROBE DEFAULT DRAG group=2 target_mm=1160 actual_mm=1160 result=True
+SCREEN Rear_Panel_V6
+SCREEN Rear_Slot_Detail_V6 selection zoom
+PROBE CLOSED WITHOUT SAVE

@@ -1,0 +1,21 @@
+{
+  "request": {
+    "id": "3f823b6e-27af-4478-9996-8bba23e0681c",
+    "operation": "run_macro",
+    "macro": "McpBridgeDispatcher.swp",
+    "module": "P0ReadOnly",
+    "procedure": "DrawParts",
+    "state": "queued",
+    "trigger_log": "parent: starting Win32 trigger\nchild: entered trigger\n0.023s SolidWorks inbox listener active, skipping keyboard input",
+    "task_file": "E:\\research\\robot_body\\mcp_server\\mcp_bridge\\inbox\\task.json",
+    "sendkeys": "^m"
+  },
+  "result": {
+    "id": "3f823b6e-27af-4478-9996-8bba23e0681c",
+    "operation": "run_macro",
+    "state": "ok",
+    "listener": "P0ReadOnly",
+    "document_path": "",
+    "phase": "Render completed"
+  }
+}

@@ -1,0 +1,443 @@
+CAD_V2_1 SHA-256 source 17/17 match.
+Historical file contents and LastWriteTimeUtc preserved while setting Read-only on 91 files. SOLIDWORKS lock files excluded.
+V1 previous baseline 30/30 match. V2 previous baseline 5/21 match; documented pre-existing drift on 16 native files.
+Staged 1 assembly and 16 parts. Assembly references remain pending API redirection; do not open this assembly before isolation.
+V3 derivation revision=32.0.1
+Initial macro run reached all 16 reference replacements. Fixed a missing VBA helper and a log filename carried over from V2.1.
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_01_Base.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_02_Column.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_03_Rail_Left.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_04_Rail_Right.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_05_Screw.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_06_Carrier.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_07_Block_Lower_Left.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_08_Block_Upper_Left.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_09_Block_Lower_Right.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_10_Block_Upper_Right.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_11_Nut.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_12_Torso_Interface.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_13_Column_Flange.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_14_Bearing_Envelope.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_15_Rear_Gusset.SLDPRT
+Replaced reference E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_16_Front_Gusset.SLDPRT
+Stored dependency check: 16 unique V3 parts
+All assembly references point to V3 Parts
+All assembly references point to V3 Parts
+V3_Lowest resolved_components=19
+V3 derivation revision=32.0.1
+Stored dependency check: 16 unique V3 parts
+Stored dependency check: 16 unique V3 parts
+All assembly references point to V3 Parts
+All assembly references point to V3 Parts
+V3_Lowest resolved_components=19
+rebuild force=True edit=True needs=False
+DERIVED_V2_1_GEOMETRY V3_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+DERIVED_V2_1_GEOMETRY V3_Lowest interference_count=0
+All assembly references point to V3 Parts
+V3_Middle resolved_components=19
+rebuild force=True edit=True needs=False
+DERIVED_V2_1_GEOMETRY V3_Middle carrier_xyz_mm=0.000,-200.000,300.000
+DERIVED_V2_1_GEOMETRY V3_Middle interference_count=0
+All assembly references point to V3 Parts
+V3_Highest resolved_components=19
+rebuild force=True edit=True needs=False
+DERIVED_V2_1_GEOMETRY V3_Highest carrier_xyz_mm=0.000,-200.000,600.000
+DERIVED_V2_1_GEOMETRY V3_Highest interference_count=0
+All assembly references point to V3 Parts
+V3_Travel resolved_components=19
+rebuild force=True edit=True needs=False
+DERIVED_V2_1_GEOMETRY V3_Travel carrier_xyz_mm=0.000,-200.000,300.000
+DERIVED_V2_1_GEOMETRY V3_Travel interference_count=0
+Inherited mate limits verified: 0 and 600 mm
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Fixed_Column_V3.SLDASM status=True error=0 warning=0
+Stored dependency check: 16 unique V3 parts
+ISOLATED DERIVATION COMPLETE. GEOMETRY IS V2.1.
+Stored dependency check: all dependencies are local V3 parts
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3 INTERFACES ERROR stage=box core and rail datum strips number=4101 description=column material could not be applied: AISI 1020
+Stored dependency check: all dependencies are local V3 parts
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V3 INTERFACES ERROR stage=rail profile and counterbores number=4101 description=circle sketch normal to Y
+Stored dependency check: all dependencies are local V3 parts
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3 INTERFACES ERROR stage=rail profile and counterbores number=4101 description=cut V3_Rail_Through_Holes
+Stored dependency check: all dependencies are local V3 parts
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+Guide and block geometry uses dimensional envelope with swept relief; OEM runner raceways and mounting holes not modeled.
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+Mate V3_Fixed_Front_Gusset_Right
+rebuild force=True edit=True needs=False
+Mate V3_Fixed_Front_Gusset_Left
+rebuild force=True edit=True needs=False
+added V3_17_Nut_Bracket
+Mate Rigid_V3_Nut_Bracket
+All assembly references point to V3 Parts
+V3_Lowest resolved_components=20
+rebuild force=True edit=True needs=False
+V3_INTERFACES V3_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V3_INTERFACES V3_Lowest interference_count=0
+All assembly references point to V3 Parts
+V3_Middle resolved_components=20
+rebuild force=True edit=True needs=False
+V3_INTERFACES V3_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V3_INTERFACES V3_Middle interference_count=0
+All assembly references point to V3 Parts
+V3_Highest resolved_components=20
+rebuild force=True edit=True needs=False
+V3_INTERFACES V3_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V3_INTERFACES V3_Highest interference_count=0
+All assembly references point to V3 Parts
+V3_Travel resolved_components=20
+rebuild force=True edit=True needs=False
+V3_INTERFACES V3_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V3_INTERFACES V3_Travel interference_count=0
+V3 nominal measured boxes: nut flange Y gap 6 mm; front-gusset to sliding block X gap 14 mm.
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_02_Column.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_03_Rail_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_04_Rail_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_07_Block_Lower_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_08_Block_Upper_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_09_Block_Lower_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_10_Block_Upper_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_06_Carrier.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_12_Torso_Interface.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_11_Nut.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_17_Nut_Bracket.SLDPRT status=True error=0 warning=0
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Fixed_Column_V3.SLDASM status=True error=0 warning=0
+V3 PHASE 2 COMPLETE
+Stored dependency check: all dependencies are local V3 parts
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+V3 DRIVE ERROR stage=build 22_Upper_Thrust_Support number=4101 description=polygon sketch
+Stored dependency check: all dependencies are local V3 parts
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+added V3_22_Upper_Thrust_Support
+Mate V3_Fixed_TopSupport
+rebuild force=True edit=True needs=False
+added V3_18_Motor_Mount
+Mate V3_Fixed_MotorMount
+rebuild force=True edit=True needs=False
+added V3_19_Servo_Motor
+Mate V3_Fixed_Servo
+rebuild force=True edit=True needs=False
+added V3_23_Coupling_Envelope
+Mate V3_Fixed_Coupler
+rebuild force=True edit=True needs=False
+added V3_20_Fall_Arrestor
+Mate V3_Rigid_Brake_Left
+rebuild force=True edit=True needs=False
+added V3_20_Fall_Arrestor
+Mate V3_Rigid_Brake_Right
+rebuild force=True edit=True needs=False
+added V3_21_Poly_Buffer
+Mate V3_Fixed_Buffer_BL
+rebuild force=True edit=True needs=False
+added V3_21_Poly_Buffer
+Mate V3_Fixed_Buffer_BR
+rebuild force=True edit=True needs=False
+added V3_21_Poly_Buffer
+Mate V3_Fixed_Buffer_TL
+rebuild force=True edit=True needs=False
+added V3_21_Poly_Buffer
+Mate V3_Fixed_Buffer_TR
+rebuild force=True edit=True needs=False
+All assembly references point to V3 Parts
+V3_Lowest resolved_components=29
+rebuild force=True edit=True needs=False
+V3_FINAL V3_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V3_FINAL V3_Lowest interference_count=0
+V3_Lowest clearance_mm buffer_lower=84 buffer_upper=645 support_lower=104 support_upper=665
+V3_Lowest brake_X_projection_mm=0.5 brake_to_front_gusset_Z_projection_mm=133 lower_block_to_brake_Z_mm=81.0000000000001
+All assembly references point to V3 Parts
+V3_Middle resolved_components=29
+rebuild force=True edit=True needs=False
+V3_FINAL V3_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V3_FINAL V3_Middle interference_count=0
+V3_Middle clearance_mm buffer_lower=384 buffer_upper=345 support_lower=404 support_upper=365
+V3_Middle brake_X_projection_mm=0.5 brake_to_front_gusset_Z_projection_mm=433 lower_block_to_brake_Z_mm=81
+All assembly references point to V3 Parts
+V3_Highest resolved_components=29
+rebuild force=True edit=True needs=False
+V3_FINAL V3_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V3_FINAL V3_Highest interference_count=0
+V3_Highest clearance_mm buffer_lower=684 buffer_upper=45.0000000000001 support_lower=704 support_upper=64.9999999999999
+V3_Highest brake_X_projection_mm=0.5 brake_to_front_gusset_Z_projection_mm=733 lower_block_to_brake_Z_mm=80.9999999999998
+All assembly references point to V3 Parts
+V3_Travel resolved_components=29
+rebuild force=True edit=True needs=False
+V3_FINAL V3_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V3_FINAL V3_Travel interference_count=0
+V3_Travel clearance_mm buffer_lower=384 buffer_upper=345 support_lower=404 support_upper=365
+V3_Travel brake_X_projection_mm=0.5 brake_to_front_gusset_Z_projection_mm=433 lower_block_to_brake_Z_mm=81
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_05_Screw.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_14_Bearing_Envelope.SLDPRT status=True error=0 warning=0
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Fixed_Column_V3.SLDASM status=True error=0 warning=0
+Stored dependency check: all dependencies are local V3 parts
+rebuild force=True edit=True needs=False
+PART V3_01_Base.SLDPRT material=AISI 1020 mass_kg=29.674204 bbox_mm=440.000x430.000x20.000
+rebuild force=True edit=True needs=False
+PART V3_02_Column.SLDPRT material=S355NH mass_kg=170.644551 bbox_mm=350.000x287.000x1300.000
+rebuild force=True edit=True needs=False
+PART V3_03_Rail_Left.SLDPRT material=AISI 1020 mass_kg=4.796880 bbox_mm=23.000x22.000x1200.000
+rebuild force=True edit=True needs=False
+PART V3_04_Rail_Right.SLDPRT material=AISI 1020 mass_kg=4.796880 bbox_mm=23.000x22.000x1200.000
+rebuild force=True edit=True needs=False
+PART V3_05_Screw.SLDPRT material=AISI 1020 mass_kg=4.917020 bbox_mm=25.000x25.000x1332.000
+rebuild force=True edit=True needs=False
+PART V3_06_Carrier.SLDPRT material=7075-T6 (SN) mass_kg=10.257624 bbox_mm=338.000x24.000x450.000
+rebuild force=True edit=True needs=False
+PART V3_07_Block_Lower_Left.SLDPRT material=AISI 1020 mass_kg=0.835127 bbox_mm=48.000x34.000x84.000
+rebuild force=True edit=True needs=False
+PART V3_08_Block_Upper_Left.SLDPRT material=AISI 1020 mass_kg=0.835127 bbox_mm=48.000x34.000x84.000
+rebuild force=True edit=True needs=False
+PART V3_09_Block_Lower_Right.SLDPRT material=AISI 1020 mass_kg=0.835127 bbox_mm=48.000x34.000x84.000
+rebuild force=True edit=True needs=False
+PART V3_10_Block_Upper_Right.SLDPRT material=AISI 1020 mass_kg=0.835127 bbox_mm=48.000x34.000x84.000
+rebuild force=True edit=True needs=False
+PART V3_11_Nut.SLDPRT material=AISI 1020 mass_kg=0.503957 bbox_mm=62.000x62.000x64.000
+rebuild force=True edit=True needs=False
+PART V3_12_Torso_Interface.SLDPRT material=7075-T6 (SN) mass_kg=4.046400 bbox_mm=300.000x24.000x200.000
+rebuild force=True edit=True needs=False
+PART V3_13_Column_Flange.SLDPRT material=AISI 1020 mass_kg=9.642915 bbox_mm=418.000x400.000x16.000
+rebuild force=True edit=True needs=False
+PART V3_14_Bearing_Envelope.SLDPRT material=AISI 1020 mass_kg=0.738139 bbox_mm=92.000x86.000x26.000
+rebuild force=True edit=True needs=False
+PART V3_15_Rear_Gusset.SLDPRT material=AISI 1020 mass_kg=0.453460 bbox_mm=70.000x164.000x10.000
+rebuild force=True edit=True needs=False
+PART V3_16_Front_Gusset.SLDPRT material=AISI 1020 mass_kg=0.421070 bbox_mm=65.000x164.000x10.000
+rebuild force=True edit=True needs=False
+PART V3_17_Nut_Bracket.SLDPRT material=AISI 1020 mass_kg=0.496860 bbox_mm=80.000x70.000x47.000
+rebuild force=True edit=True needs=False
+PART V3_18_Motor_Mount.SLDPRT material=AISI 1020 mass_kg=1.119569 bbox_mm=100.000x100.000x73.000
+rebuild force=True edit=True needs=False
+PART V3_19_Servo_Motor.SLDPRT material=AISI 1020 mass_kg=6.595659 bbox_mm=80.000x110.000x158.300
+rebuild force=True edit=True needs=False
+PART V3_20_Fall_Arrestor.SLDPRT material=AISI 1020 mass_kg=1.532014 bbox_mm=75.000x32.000x94.000
+rebuild force=True edit=True needs=False
+PART V3_21_Poly_Buffer.SLDPRT material=AISI 1020 mass_kg=0.077558 bbox_mm=25.000x25.000x20.000
+rebuild force=True edit=True needs=False
+PART V3_22_Upper_Thrust_Support.SLDPRT material=AISI 1020 mass_kg=11.248350 bbox_mm=350.000x336.000x67.000
+rebuild force=True edit=True needs=False
+PART V3_23_Coupling_Envelope.SLDPRT material=AISI 1020 mass_kg=0.382008 bbox_mm=40.000x40.000x50.000
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_DISK V3_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V3_DISK V3_Lowest interference_count=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_DISK V3_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V3_DISK V3_Middle interference_count=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_DISK V3_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V3_DISK V3_Highest interference_count=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_DISK V3_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V3_DISK V3_Travel interference_count=0
+Saved V3 travel mate interval 0..600 mm
+V3 DRIVE AND SAFETY LAYOUT COMPLETE (engineering envelopes)
+All assembly references point to V3 Parts
+V3 FINISH ERROR number=4101 description=generic buffer material unavailable
+All assembly references point to V3 Parts
+V3_TRAVEL_DYNAMIC requested_mm=600 reached_mm=600 moved=True
+rebuild force=True edit=True needs=False
+V3_TRAVEL_CHECK carrier_xyz_mm=0.000,-200.000,300.000
+V3 TRAVEL ERROR number=4101 description=unexpected carrier location
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+PART UPDATED V3_21_Poly_Buffer.SLDPRT generic_material=Polyurethane Layout mass_kg=0.012028 bbox_mm=25.000x25.000x20.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_21_Poly_Buffer.SLDPRT status=True error=0 warning=0
+All assembly references point to V3 Parts
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Fixed_Column_V3.SLDASM status=True error=0 warning=0
+V3 FINAL VIEW EXPORTS COMPLETE
+All assembly references point to V3 Parts
+V3_TRAVEL_DYNAMIC requested_mm=600 reached_mm=600 moved=True
+V3_TRAVEL_CHECK carrier_xyz_mm=0.000,-200.000,600.000
+V3_TRAVEL_CHECK interference_count=0
+V3_TRAVEL_DYNAMIC requested_mm=620 reached_mm=300 moved=True
+V3 TRAVEL ERROR number=4101 description=unexpected position after driver test
+V3_COLUMN measured_density_kgm3=1 volume_mm3=21738159.3939394
+V3_COLUMN body=V3_Core_325x225 volume_mm3=18008939.3939394 box_m= -0.1750 -0.1250 0.0000 0.1750 0.1250 1.3000
+V3_COLUMN plane X_mm=175
+V3_COLUMN plane Y_mm=125
+V3_COLUMN plane X_mm=-175
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN plane X_mm=162.5
+V3_COLUMN plane Y_mm=113.30303030303
+V3_COLUMN plane X_mm=-162.5
+V3_COLUMN plane Y_mm=-113.30303030303
+V3_COLUMN body=V3_Rail_Mounting_Strips[2] volume_mm3=1836780 box_m= 0.0970 -0.1580 0.0450 0.1430 -0.1250 1.2550
+V3_COLUMN plane X_mm=97
+V3_COLUMN plane Y_mm=-158
+V3_COLUMN plane X_mm=143
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN body=V3_Rail_Mounting_Strips[1] volume_mm3=1892440 box_m= -0.1430 -0.1620 0.0450 -0.0970 -0.1250 1.2550
+V3_COLUMN plane X_mm=-143
+V3_COLUMN plane Y_mm=-162
+V3_COLUMN plane X_mm=-131.5
+V3_COLUMN plane Y_mm=-158
+V3_COLUMN plane X_mm=-97
+V3_COLUMN plane Y_mm=-125
+rebuild force=True edit=True needs=False
+V3 CORE FIX ERROR number=4101 description=box tube volume must equal 18,687,500 mm3
+V3_COLUMN measured_density_kgm3=1 volume_mm3=21738159.3939394
+V3_COLUMN body=V3_Rail_Mounting_Strips[2] volume_mm3=1836780 box_m= 0.0970 -0.1580 0.0450 0.1430 -0.1250 1.2550
+V3_COLUMN plane X_mm=97
+V3_COLUMN plane Y_mm=-158
+V3_COLUMN plane X_mm=143
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN body=V3_Rail_Mounting_Strips[1] volume_mm3=1892440 box_m= -0.1430 -0.1620 0.0450 -0.0970 -0.1250 1.2550
+V3_COLUMN plane X_mm=-143
+V3_COLUMN plane Y_mm=-162
+V3_COLUMN plane X_mm=-131.5
+V3_COLUMN plane Y_mm=-158
+V3_COLUMN plane X_mm=-97
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN body=V3_Core_325x225 volume_mm3=18008939.3939394 box_m= -0.1750 -0.1250 0.0000 0.1750 0.1250 1.3000
+V3_COLUMN plane X_mm=175
+V3_COLUMN plane Y_mm=125
+V3_COLUMN plane X_mm=-175
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN plane X_mm=-162.5
+V3_COLUMN plane Y_mm=-113.30303030303
+V3_COLUMN plane X_mm=162.5
+V3_COLUMN plane Y_mm=113.30303030303
+All assembly references point to V3 Parts
+V3_LIVE_TRAVEL requested_mm=600 reached_mm=600 moved=True
+V3_LIVE_TRAVEL requested_mm=620 reached_mm=620 moved=True
+V3 TRAVEL ERROR number=4101 description=carrier crossed travel limit
+rebuild force=True edit=True needs=False
+V3 CORE VERIFY trial tube_volume_mm3=18687500
+V3 CORE FIX ERROR number=4101 description=tube/strips volume mismatch
+V3_COLUMN measured_density_kgm3=1 volume_mm3=18687500
+V3_COLUMN body=V3_Tube_350x250x12p5 volume_mm3=18687500 box_m= -0.1750 -0.1250 0.0000 0.1750 0.1250 1.3000
+V3_COLUMN plane X_mm=-175
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN plane X_mm=175
+V3_COLUMN plane Y_mm=125
+V3_COLUMN plane X_mm=-162.5
+V3_COLUMN plane Y_mm=-112.5
+V3_COLUMN plane X_mm=162.5
+V3_COLUMN plane Y_mm=112.5
+rebuild force=True edit=True needs=False
+V3 CORE VERIFY trial tube_volume_mm3=18687500
+PART UPDATED V3_02_Column.SLDPRT material=S355NH density_kgm3=7850 mass_kg=175.971252 bbox_mm=350.000x287.000x1300.000 tube_volume_mm3=18687500
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_02_Column.SLDPRT status=True error=0 warning=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_FINAL_CORE V3_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V3_FINAL_CORE V3_Lowest interference_count=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_FINAL_CORE V3_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V3_FINAL_CORE V3_Middle interference_count=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_FINAL_CORE V3_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V3_FINAL_CORE V3_Highest interference_count=0
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+V3_FINAL_CORE V3_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V3_FINAL_CORE V3_Travel interference_count=0
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Fixed_Column_V3.SLDASM status=True error=0 warning=0
+V3_COLUMN measured_density_kgm3=1 volume_mm3=22416720
+V3_COLUMN body=V3_Tube_350x250x12p5 volume_mm3=18687500 box_m= -0.1750 -0.1250 0.0000 0.1750 0.1250 1.3000
+V3_COLUMN plane X_mm=-175
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN plane X_mm=175
+V3_COLUMN plane Y_mm=125
+V3_COLUMN plane X_mm=-162.5
+V3_COLUMN plane Y_mm=-112.5
+V3_COLUMN plane X_mm=162.5
+V3_COLUMN plane Y_mm=112.5
+V3_COLUMN body=V3_Rail_Mounting_Strips[1] volume_mm3=1892440 box_m= -0.1430 -0.1620 0.0450 -0.0970 -0.1250 1.2550
+V3_COLUMN plane X_mm=-143
+V3_COLUMN plane Y_mm=-162
+V3_COLUMN plane X_mm=-131.5
+V3_COLUMN plane Y_mm=-158
+V3_COLUMN plane X_mm=-97
+V3_COLUMN plane Y_mm=-125
+V3_COLUMN body=V3_Rail_Mounting_Strips[2] volume_mm3=1836780 box_m= 0.0970 -0.1580 0.0450 0.1430 -0.1250 1.2550
+V3_COLUMN plane X_mm=97
+V3_COLUMN plane Y_mm=-158
+V3_COLUMN plane X_mm=143
+V3_COLUMN plane Y_mm=-125
+V3 LIMIT ACTIVE audit suppressed=False min_mm=0 max_mm=600 active_Z_mm=300
+All assembly references point to V3 Parts
+rebuild force=True edit=True needs=False
+PART UPDATED V3_21_Poly_Buffer.SLDPRT generic_material=Polyurethane Layout mass_kg=0.012028 bbox_mm=25.000x25.000x20.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Parts\V3_21_Poly_Buffer.SLDPRT status=True error=0 warning=0
+All assembly references point to V3 Parts
+save native E:\research\robot_body\output\solidworks_fixed_column_V3\Fixed_Column_V3.SLDASM status=True error=0 warning=0
+V3 FINAL VIEW EXPORTS COMPLETE
+V3 LIMIT ACTIVE audit suppressed=False min_mm=0 max_mm=600 active_Z_mm=300
+Native SOLIDWORKS Move Component / To XYZ Position. V3_Travel. Carrier X=0 mm, Y=-200 mm.
+Requested Z=600 mm, displayed 600 mm and reached the upper end. Requested Z=620 mm, remained at 600 mm.
+Requested Z=0 mm, displayed 0 mm and reached the lower end. Requested Z=-20 mm, remained at 0 mm.
+Restored Z=300 mm, then saved V3 only. The experimental DragAsUI path can bypass positional validation; the native Move Component check is the accepted mate test.
+Final screenshot export: six verified PNG files at 2200x1600.
+VBA staged entry points: ColumnV32.main on untouched staged copy, V3Interfaces.BuildInterfaces, V3DriveSafety.BuildDriveSafety, V3MotionAudit.FixCenteredCore, V3MotionAudit.AuditColumnDatums, V3MotionAudit.FinishViewsAndMaterial, V3MotionAudit.ShowMateAudit.
+S355NH final design mass is the exact sum of the three measured solid volumes multiplied by 7850 kg/m3. A separate read-only MassProperty call returned unit density, so it was not used for the reported S355NH mass.
+Current as-delivered model contains one assembly and 23 independent part files.
+Historical audit PASS. 91 file hashes, last-write timestamps and read-only flags match. CAD_V2_1 manifest 17/17.

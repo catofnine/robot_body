@@ -1,0 +1,125 @@
+[
+  {
+    "positionMm": 0,
+    "scope": "Modeled mechanical envelope parts only",
+    "hits": [
+      {
+        "a": "V5_02_Column",
+        "b": "V5_16_Front_Gusset_Left",
+        "volume": 5877.333333333334
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_16_Front_Gusset_Right",
+        "volume": 5877.333333333334
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_11_Nut",
+        "volume": 101.01678766675053
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_20_Fall_Arrestor_Left",
+        "volume": 486.75000000000045
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_20_Fall_Arrestor_Right",
+        "volume": 486.74999999999807
+      },
+      {
+        "a": "V5_17_Nut_Bracket",
+        "b": "V5_20_Fall_Arrestor_Left",
+        "volume": 515
+      },
+      {
+        "a": "V5_17_Nut_Bracket",
+        "b": "V5_20_Fall_Arrestor_Right",
+        "volume": 515
+      }
+    ]
+  },
+  {
+    "positionMm": 300,
+    "scope": "Modeled mechanical envelope parts only",
+    "hits": [
+      {
+        "a": "V5_02_Column",
+        "b": "V5_16_Front_Gusset_Left",
+        "volume": 5877.333333333334
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_16_Front_Gusset_Right",
+        "volume": 5877.333333333334
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_11_Nut",
+        "volume": 101.01678766675053
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_20_Fall_Arrestor_Left",
+        "volume": 486.75000000000045
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_20_Fall_Arrestor_Right",
+        "volume": 486.74999999999807
+      },
+      {
+        "a": "V5_17_Nut_Bracket",
+        "b": "V5_20_Fall_Arrestor_Left",
+        "volume": 515
+      },
+      {
+        "a": "V5_17_Nut_Bracket",
+        "b": "V5_20_Fall_Arrestor_Right",
+        "volume": 515
+      }
+    ]
+  },
+  {
+    "positionMm": 600,
+    "scope": "Modeled mechanical envelope parts only",
+    "hits": [
+      {
+        "a": "V5_02_Column",
+        "b": "V5_16_Front_Gusset_Left",
+        "volume": 5877.333333333334
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_16_Front_Gusset_Right",
+        "volume": 5877.333333333334
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_11_Nut",
+        "volume": 101.01678766675053
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_20_Fall_Arrestor_Left",
+        "volume": 486.75000000000045
+      },
+      {
+        "a": "V5_02_Column",
+        "b": "V5_20_Fall_Arrestor_Right",
+        "volume": 486.74999999999807
+      },
+      {
+        "a": "V5_17_Nut_Bracket",
+        "b": "V5_20_Fall_Arrestor_Left",
+        "volume": 515
+      },
+      {
+        "a": "V5_17_Nut_Bracket",
+        "b": "V5_20_Fall_Arrestor_Right",
+        "volume": 515
+      }
+    ]
+  }
+]

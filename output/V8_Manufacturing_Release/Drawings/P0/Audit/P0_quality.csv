@@ -1,0 +1,13 @@
+﻿图号,用途,PDF矢量路径组,DPI,原生保存完成,DWG,原生试印检查
+P0_ASM_01_FourGusset_Weldment_DRAFT,工艺图,1054,210,-,-,-
+P0_ASM_02_Datum_CMM_Inspection_DRAFT,工艺图,455,210,-,-,-
+P0_ASM_03_Match_Reaming_DRAFT,工艺图,351,210,-,-,-
+V8_01_Unified_Base,零件,262,210,True,完成,中文打印需复核
+V8_02_Column_L,零件,709,210,True,完成,中文打印需复核
+V8_02_Column_R,零件,709,210,True,完成,中文打印需复核
+V8_13_Unified_Flange_RevA,零件,543,210,True,完成,中文打印需复核
+V8_15_Outer_Gusset_FrontL,零件,56,210,True,完成,中文打印需复核
+V8_15_Outer_Gusset_FrontR,零件,56,210,True,完成,中文打印需复核
+V8_15_Outer_Gusset_RearL,零件,56,210,True,完成,中文打印需复核
+V8_15_Outer_Gusset_RearR,零件,56,210,True,完成,中文打印需复核
+V8_27_Top_Bridge_Plate,零件,228,210,True,完成,中文打印需复核

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1180" viewBox="0 0 1700 1180">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="12" y="12" width="1676" height="1156" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="40" y="46" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="26" fill="#111">model_ 整机装配布局（11 件自建零件 + xArm 7 双臂 + Wuji Hand 2 ×2）</text>
+<text x="40" y="76" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#666">单位 mm，绝对坐标，Z 轴向上　｜　零件 Z 范围与接口关系用于 SolidWorks 对齐　｜　2026-11-19</text>
+<rect x="40.0" y="100.0" width="760.0" height="940.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="56.0" y="130.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="17" fill="#111" font-weight="bold">A · 立面（X-Z 平面）—— Z 坐标链</text>
+<line x1="60.0" y1="1000.0" x2="780.0" y2="1000.0" stroke="#333" stroke-width="2.4"/>
+<line x1="60.0" y1="1000.0" x2="780.0" y2="1000.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="1004.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">0</text>
+<line x1="60.0" y1="937.7" x2="780.0" y2="937.7" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="941.7" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">100</text>
+<line x1="60.0" y1="875.4" x2="780.0" y2="875.4" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="879.4" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">200</text>
+<line x1="60.0" y1="813.1" x2="780.0" y2="813.1" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="817.1" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">300</text>
+<line x1="60.0" y1="750.8" x2="780.0" y2="750.8" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="754.8" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">400</text>
+<line x1="60.0" y1="688.5" x2="780.0" y2="688.5" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="692.5" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">500</text>
+<line x1="60.0" y1="626.2" x2="780.0" y2="626.2" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="630.2" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">600</text>
+<line x1="60.0" y1="563.8" x2="780.0" y2="563.8" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="567.8" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">700</text>
+<line x1="60.0" y1="501.5" x2="780.0" y2="501.5" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="505.5" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">800</text>
+<line x1="60.0" y1="439.2" x2="780.0" y2="439.2" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="443.2" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">900</text>
+<line x1="60.0" y1="376.9" x2="780.0" y2="376.9" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="380.9" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">1000</text>
+<line x1="60.0" y1="314.6" x2="780.0" y2="314.6" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="318.6" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">1100</text>
+<line x1="60.0" y1="252.3" x2="780.0" y2="252.3" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="64.0" y="256.3" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="10" fill="#889">1200</text>
+<rect x="167.7" y="805.6" width="504.7" height="194.4" rx="1" fill="#7fa8c9" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="996.0" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">01 底座  Z0~312</text>
+<rect x="307.8" y="760.7" width="224.3" height="44.9" rx="1" fill="#a8c97f" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="801.6" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">02 回转台  Z312~384</text>
+<rect x="223.7" y="748.3" width="392.5" height="12.5" rx="1" fill="#c9b87f" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="756.7" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">03 过渡板  Z384~404</text>
+<rect x="324.7" y="738.3" width="190.7" height="10.0" rx="1" fill="#c98f7f" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="744.3" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">07 柱底法兰  Z404~420</text>
+<rect x="335.9" y="312.1" width="168.2" height="436.2" rx="1" fill="#9f9f9f" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="728.3" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">04 立柱 S1  Z404~1104</text>
+<rect x="342.6" y="349.5" width="154.8" height="398.8" rx="1" fill="#b5b5b5" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="712.3" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">05 立柱 S2  Z404~1044</text>
+<rect x="349.3" y="386.9" width="141.3" height="361.4" rx="1" fill="#cbcbcb" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="696.3" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">06 立柱 S3  Z404~984</text>
+<rect x="291.0" y="302.2" width="258.0" height="324.0" rx="1" fill="#b8c9d9" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="622.2" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">09 躯壳  Z600~1120</text>
+<rect x="341.5" y="386.9" width="157.0" height="10.0" rx="1" fill="#d9c9a8" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="392.9" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">08 柱顶连接件  Z968~984</text>
+<rect x="363.9" y="224.9" width="112.2" height="162.0" rx="1" fill="#d9b8c9" stroke="#334" stroke-width="1.3"/>
+<text x="420.0" y="382.9" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#222">15 头部  Z984~1244</text>
+<line x1="518.1" y1="748.3" x2="518.1" y2="312.1" stroke="#b03a2e" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="522.1" y="526.5" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#b03a2e">S1 全高 700</text>
+<line x1="520.7" y1="386.9" x2="520.7" y2="748.3" stroke="#2e6b3a" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="524.7" y="626.2" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#2e6b3a">S3 顶 984</text>
+<text x="56.0" y="1026.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#555">总高（含头）1244 ｜ 立柱伸缩行程 0~600（S3 顶 984~1584）</text>
+<rect x="830.0" y="100.0" width="480.0" height="470.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="846.0" y="130.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="17" fill="#111" font-weight="bold">B · 平面（X-Y）—— 轮廓叠加</text>
+<rect x="865.0" y="195.6" width="410.0" height="318.9" rx="0" fill="none" stroke="#7fa8c9" stroke-width="1.5"/>
+<rect x="978.9" y="263.9" width="182.2" height="182.2" rx="0" fill="none" stroke="#a8c97f" stroke-width="1.5"/>
+<rect x="910.6" y="273.0" width="318.9" height="164.0" rx="0" fill="none" stroke="#c9b87f" stroke-width="1.5"/>
+<rect x="992.6" y="277.6" width="154.9" height="154.9" rx="0" fill="none" stroke="#c98f7f" stroke-width="1.5"/>
+<rect x="1001.7" y="286.7" width="136.7" height="136.7" rx="0" fill="none" stroke="#9f9f9f" stroke-width="1.5"/>
+<rect x="1007.1" y="292.1" width="125.7" height="125.7" rx="0" fill="none" stroke="#b5b5b5" stroke-width="1.5"/>
+<rect x="1012.6" y="297.6" width="114.8" height="114.8" rx="0" fill="none" stroke="#cbcbcb" stroke-width="1.5"/>
+<rect x="965.2" y="273.0" width="209.6" height="164.0" rx="0" fill="none" stroke="#b8c9d9" stroke-width="1.5"/>
+<rect x="1006.2" y="291.2" width="127.6" height="127.6" rx="0" fill="none" stroke="#d9c9a8" stroke-width="1.5"/>
+<rect x="1024.4" y="316.3" width="91.1" height="77.4" rx="0" fill="none" stroke="#d9b8c9" stroke-width="1.5"/>
+<text x="846.0" y="556.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="11" fill="#555">轮子 X ±250，Y ±120；躯壳 460×360；底座 900×700</text>
+<rect x="1330.0" y="100.0" width="330.0" height="470.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.6"/>
+<text x="1344.0" y="128.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="16" fill="#111" font-weight="bold">C · 关键接口</text>
+<text x="1346.0" y="162.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">底座 ↔ 回转台</text>
+<text x="1644.0" y="162.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">Z 312</text>
+<line x1="1344.0" y1="171.0" x2="1646.0" y2="171.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="192.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">回转台 ↔ 过渡板</text>
+<text x="1644.0" y="192.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">Z 384</text>
+<line x1="1344.0" y1="201.0" x2="1646.0" y2="201.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="222.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">过渡板 ↔ 柱底法兰</text>
+<text x="1644.0" y="222.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">Z 404</text>
+<line x1="1344.0" y1="231.0" x2="1646.0" y2="231.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="252.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">法兰 ↔ 立柱 S1</text>
+<text x="1644.0" y="252.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">Z 404</text>
+<line x1="1344.0" y1="261.0" x2="1646.0" y2="261.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="282.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">S1 内腔 ↔ S2</text>
+<text x="1644.0" y="282.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">单边 2 mm</text>
+<line x1="1344.0" y1="291.0" x2="1646.0" y2="291.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="312.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">S2 内腔 ↔ S3</text>
+<text x="1644.0" y="312.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">单边 2 mm</text>
+<line x1="1344.0" y1="321.0" x2="1646.0" y2="321.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="342.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">S3 顶 ↔ 柱顶件</text>
+<text x="1644.0" y="342.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">Z 984</text>
+<line x1="1344.0" y1="351.0" x2="1646.0" y2="351.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="372.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">柱顶件 ↔ 头部</text>
+<text x="1644.0" y="372.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">Z 984</text>
+<line x1="1344.0" y1="381.0" x2="1646.0" y2="381.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="402.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">躯壳 ⊂ 立柱</text>
+<text x="1644.0" y="402.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">间隙 27 mm</text>
+<line x1="1344.0" y1="411.0" x2="1646.0" y2="411.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="432.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">躯壳侧 ↔ xArm7</text>
+<text x="1644.0" y="432.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">待定</text>
+<line x1="1344.0" y1="441.0" x2="1646.0" y2="441.0" stroke="#e4e8ec" stroke-width="0.8"/>
+<text x="1346.0" y="462.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">xArm7 J7 ↔ Wuji手</text>
+<text x="1644.0" y="462.0" text-anchor="end" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">需转接件</text>
+<rect x="40.0" y="1060.0" width="1620.0" height="96.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.4"/>
+<text x="56.0" y="1088.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">D · 交付状态</text>
+<text x="56.0" y="1114.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#222">已交付：model_01 底座 / 02 回转台 / 03 过渡板 / 04~06 立柱三节 / 07 柱底法兰 / 08 柱顶连接件 / 09 躯壳 / 15 头部（STEP，均通过体积解析对账）</text>
+<text x="56.0" y="1136.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="12" fill="#8a4510">外部导入：xArm 7 STEP（用户已下载）/ Wuji Hand 2 左右手 STEP（44.4 + 43.6 MB，已验证 AP214、32 零件）　｜　待办：躯干↔臂基座接口、Wuji↔xArm 转接法兰</text>
+</svg>

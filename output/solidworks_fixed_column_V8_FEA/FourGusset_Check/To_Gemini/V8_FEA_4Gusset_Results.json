@@ -1,0 +1,1182 @@
+{
+  "accepted_balance": true,
+  "reactions": {
+    "S1": {
+      "mass_kg": 325.958,
+      "request_reaction_N": [
+        0.0,
+        0.0,
+        3197.6479800000006
+      ],
+      "solver_reaction_N": [
+        0.2502,
+        0.3068,
+        3197.0
+      ],
+      "sign": 1,
+      "error": 0.0002374697578276346
+    },
+    "S2": {
+      "mass_kg": 316.598,
+      "request_reaction_N": [
+        0.0,
+        930.79812,
+        3105.8263800000004
+      ],
+      "solver_reaction_N": [
+        0.421,
+        928.9,
+        3102.0
+      ],
+      "sign": 1,
+      "error": 0.001323750292218729
+    },
+    "X": {
+      "mass_kg": 316.598,
+      "request_reaction_N": [
+        -3105.8263800000004,
+        0.0,
+        0.0
+      ],
+      "solver_reaction_N": [
+        -3106.0,
+        1.705,
+        2.666
+      ],
+      "sign": 1,
+      "error": 0.0010204502800170458
+    },
+    "Y": {
+      "mass_kg": 316.598,
+      "request_reaction_N": [
+        0.0,
+        3105.8263800000004,
+        0.0
+      ],
+      "solver_reaction_N": [
+        -0.5564,
+        3106.0,
+        1.889
+      ],
+      "sign": 1,
+      "error": 0.0006365062193687104
+    }
+  },
+  "coarse_four": [
+    {
+      "mode": 1,
+      "hz": 60.16127921,
+      "period_s": 0.01662198698450847,
+      "xyz_percent": [
+        1.66883954115034e-05,
+        61.87631324149563,
+        0.05965494893461873
+      ],
+      "mass_kg": 316.1626585594305,
+      "modal_mass_kg": 1000.0152274706569
+    },
+    {
+      "mode": 2,
+      "hz": 77.46022908,
+      "period_s": 0.012909850795396072,
+      "xyz_percent": [
+        62.33336067112971,
+        1.8371144975041934e-05,
+        2.7432994985010705e-06
+      ],
+      "mass_kg": 316.1626585594305,
+      "modal_mass_kg": 1000.0131810048555
+    },
+    {
+      "mode": 3,
+      "hz": 130.7606541,
+      "period_s": 0.007647560398675001,
+      "xyz_percent": [
+        0.5782769496307817,
+        1.4464668071001252e-06,
+        8.78746581002209e-06
+      ],
+      "mass_kg": 316.1626585594305,
+      "modal_mass_kg": 1000.072396586011
+    },
+    {
+      "mode": 4,
+      "hz": 221.1763359,
+      "period_s": 0.004521279349035459,
+      "xyz_percent": [
+        3.027566703827514e-05,
+        0.02096878391749819,
+        0.1951022848635951
+      ],
+      "mass_kg": 316.1626585594305,
+      "modal_mass_kg": 1000.0433049918441
+    },
+    {
+      "mode": 5,
+      "hz": 369.3206757,
+      "period_s": 0.0027076740236777383,
+      "xyz_percent": [
+        0.005067355177222783,
+        7.670422915054055,
+        20.10586277886181
+      ],
+      "mass_kg": 316.1626585594305,
+      "modal_mass_kg": 1000.0631941106939
+    },
+    {
+      "mode": 6,
+      "hz": 384.7322558,
+      "period_s": 0.0025992101907874395,
+      "xyz_percent": [
+        9.84952011656781,
+        0.005693776609539975,
+        0.008436115013443131
+      ],
+      "mass_kg": 316.1626585594305,
+      "modal_mass_kg": 1000.0452282010126
+    }
+  ],
+  "static_six": [
+    {
+      "stress_mpa": 12.245344212392043,
+      "fos": {
+        "355": 117.04609730689825,
+        "503": 257.58231738134083,
+        "240": 1354.0892540787636
+      },
+      "optical": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          530339,
+          530338,
+          530337,
+          530336,
+          531154
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            2.4215621861158482e-05,
+            0.00157937750963444,
+            -0.0011016999934073384
+          ],
+          [
+            2.424395312742963e-05,
+            0.0015762000025887901,
+            -0.0011081105700798835
+          ],
+          [
+            2.5898087796061184e-05,
+            0.0015794202259949628,
+            -0.00129703744623852
+          ],
+          [
+            2.5931822488593295e-05,
+            0.0015762346150050047,
+            -0.001303447079179312
+          ],
+          [
+            2.5072051666175237e-05,
+            0.001577807547121613,
+            -0.0012026103415696738
+          ]
+        ],
+        "translation_mm": [
+          2.5072307387883566e-05,
+          0.0015778079800689618,
+          -0.0012025810860949455
+        ],
+        "roll_pitch_yaw_mrad": [
+          -0.0010852054498072497,
+          1.8853249431378452e-05,
+          -9.358515153373489e-06
+        ],
+        "tipping_angle_mrad": 0.0010853692059872885,
+        "max_displacement_um": 2.045522502730937,
+        "max_normal_deformation_about_fit_um": 2.925547472776053e-05
+      },
+      "location": null
+    },
+    {
+      "stress_mpa": 28.4718304560588,
+      "fos": {
+        "355": 57.72167316320576,
+        "503": 330.6560311016116,
+        "240": 1133.237914329118
+      },
+      "optical": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          530339,
+          530338,
+          530337,
+          530336,
+          531154
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            0.0001870153839154444,
+            -0.04364181287340326,
+            -0.004776449425002247
+          ],
+          [
+            0.0001870698132191573,
+            -0.04364191396175247,
+            -0.004823452039747265
+          ],
+          [
+            0.00018711149341512105,
+            -0.04364179750730259,
+            0.0025955381883694395
+          ],
+          [
+            0.000187082329568554,
+            -0.04364190330716509,
+            0.0025485335314982724
+          ],
+          [
+            0.00018706969391782866,
+            -0.0436418295318878,
+            -0.0011139667002224869
+          ]
+        ],
+        "translation_mm": [
+          0.00018706974280722108,
+          -0.04364185143630224,
+          -0.0011139592890208575
+        ],
+        "roll_pitch_yaw_mrad": [
+          0.040955481068381185,
+          0.00013824598767085987,
+          -3.036981243685867e-07
+        ],
+        "tipping_angle_mrad": 0.04095571439366718,
+        "max_displacement_um": 43.90805551308056,
+        "max_normal_deformation_about_fit_um": 7.411201625364756e-06
+      },
+      "location": null
+    }
+  ],
+  "static_four": [
+    {
+      "stress_mpa": 12.200852454556298,
+      "fos": {
+        "355": 114.98641465245544,
+        "503": 257.71729277375283,
+        "240": 1353.6914831955519
+      },
+      "optical": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          529396,
+          529395,
+          529394,
+          529393,
+          530211
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            -1.631779493919501e-05,
+            0.0015593408485429182,
+            -0.0011097430343391132
+          ],
+          [
+            -1.6289535231986044e-05,
+            0.0015578582612438391,
+            -0.0011058280279194466
+          ],
+          [
+            -1.5532527623215897e-05,
+            0.0015593836218299668,
+            -0.0013025480854941796
+          ],
+          [
+            -1.5498833485798354e-05,
+            0.001557892867866624,
+            -0.0012986318291686517
+          ],
+          [
+            -1.5910011070528122e-05,
+            0.001558618356644585,
+            -0.0012042242830314469
+          ]
+        ],
+        "translation_mm": [
+          -1.5909740470144686e-05,
+          0.0015586187912255867,
+          -0.0012041950519905676
+        ],
+        "roll_pitch_yaw_mrad": [
+          -0.0010711357011229763,
+          -1.151656286058019e-05,
+          -4.3736839878828055e-06
+        ],
+        "tipping_angle_mrad": 0.0010711976108264672,
+        "max_displacement_um": 2.0318833761981674,
+        "max_normal_deformation_about_fit_um": 2.923104087960332e-05
+      },
+      "location": "FEA_Annular_Footprint"
+    },
+    {
+      "stress_mpa": 28.761418665221907,
+      "fos": {
+        "355": 62.261108125217774,
+        "503": 326.82806206764974,
+        "240": 1132.7833786252024
+      },
+      "optical": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          529396,
+          529395,
+          529394,
+          529393,
+          530211
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            -1.0898346038214815e-06,
+            -0.04374614329368701,
+            -0.004814765296090505
+          ],
+          [
+            -1.035050004800286e-06,
+            -0.0437448162902686,
+            -0.004813848796704922
+          ],
+          [
+            -1.7487236259715567e-06,
+            -0.04374612801416769,
+            0.0025717233121416404
+          ],
+          [
+            -1.779161084918132e-06,
+            -0.0437448040513491,
+            0.0025726399601598976
+          ],
+          [
+            -1.4128714294060675e-06,
+            -0.04374544569399926,
+            -0.0011210719707059552
+          ]
+        ],
+        "translation_mm": [
+          -1.4131281497835046e-06,
+          -0.04374546746869433,
+          -0.0011210645582399692
+        ],
+        "roll_pitch_yaw_mrad": [
+          0.041036048236380455,
+          -2.6958050056464724e-06,
+          3.898204523617897e-06
+        ],
+        "tipping_angle_mrad": 0.041036048324929006,
+        "max_displacement_um": 44.010305828475836,
+        "max_normal_deformation_about_fit_um": 7.412465986142489e-06
+      },
+      "location": "FEA_Annular_Footprint"
+    }
+  ],
+  "modes_six": [
+    {
+      "mode": 1,
+      "hz": 58.98159106,
+      "period_s": 0.01695444259858527,
+      "xyz_percent": [
+        0.004515774302194196,
+        61.9816891492302,
+        0.05846536162215113
+      ],
+      "mass_kg": 316.2995952764094,
+      "modal_mass_kg": 1000.0087442788057
+    },
+    {
+      "mode": 2,
+      "hz": 75.10203879,
+      "period_s": 0.01331521775056195,
+      "xyz_percent": [
+        62.35978506753208,
+        0.004140274428512144,
+        7.109452283944382e-06
+      ],
+      "mass_kg": 316.2995952764094,
+      "modal_mass_kg": 1000.0068322622583
+    },
+    {
+      "mode": 3,
+      "hz": 126.7850397,
+      "period_s": 0.007887365909780916,
+      "xyz_percent": [
+        0.6150642029587455,
+        1.235826407778002e-07,
+        7.381762949180456e-06
+      ],
+      "mass_kg": 316.2995952764094,
+      "modal_mass_kg": 1000.0387905635802
+    },
+    {
+      "mode": 4,
+      "hz": 204.6600299,
+      "period_s": 0.004886151929561503,
+      "xyz_percent": [
+        1.0232348157828037e-08,
+        0.004522764430797095,
+        0.1672662218869975
+      ],
+      "mass_kg": 316.2995952764094,
+      "modal_mass_kg": 1000.0186094084688
+    },
+    {
+      "mode": 5,
+      "hz": 355.661011,
+      "period_s": 0.0028116660782927373,
+      "xyz_percent": [
+        0.00204040801624347,
+        6.537494027873278,
+        21.91099243150047
+      ],
+      "mass_kg": 316.2995952764094,
+      "modal_mass_kg": 1000.0311537187665
+    },
+    {
+      "mode": 6,
+      "hz": 368.3420131,
+      "period_s": 0.0027148681508902795,
+      "xyz_percent": [
+        9.197698086906414,
+        0.002276566633313794,
+        0.003156816452552871
+      ],
+      "mass_kg": 316.2995952764094,
+      "modal_mass_kg": 1000.0219351634925
+    }
+  ],
+  "modes_four": [
+    {
+      "mode": 1,
+      "hz": 58.93324865,
+      "period_s": 0.016968350174261095,
+      "xyz_percent": [
+        1.0863444965733614e-05,
+        62.02414525373045,
+        0.05901400058581401
+      ],
+      "mass_kg": 316.1309774633141,
+      "modal_mass_kg": 1000.0087264587161
+    },
+    {
+      "mode": 2,
+      "hz": 74.71759806,
+      "period_s": 0.013383727876222364,
+      "xyz_percent": [
+        62.44968387663589,
+        1.144243296446232e-05,
+        5.509344841696911e-07
+      ],
+      "mass_kg": 316.1309774633141,
+      "modal_mass_kg": 1000.0068580775215
+    },
+    {
+      "mode": 3,
+      "hz": 126.7320979,
+      "period_s": 0.007890660823661785,
+      "xyz_percent": [
+        0.597154166480446,
+        2.264410041681715e-06,
+        1.2925129366164052e-06
+      ],
+      "mass_kg": 316.1309774633141,
+      "modal_mass_kg": 1000.0388519603782
+    },
+    {
+      "mode": 4,
+      "hz": 204.6585937,
+      "period_s": 0.004886186218331276,
+      "xyz_percent": [
+        7.075553548248025e-07,
+        0.004559010134469307,
+        0.16765269007271416
+      ],
+      "mass_kg": 316.1309774633141,
+      "modal_mass_kg": 1000.0185931410349
+    },
+    {
+      "mode": 5,
+      "hz": 355.6453158,
+      "period_s": 0.0028117901616405883,
+      "xyz_percent": [
+        0.0022957058186180916,
+        6.542525933835736,
+        21.895724259048478
+      ],
+      "mass_kg": 316.1309774633141,
+      "modal_mass_kg": 1000.0312195231857
+    },
+    {
+      "mode": 6,
+      "hz": 368.223236,
+      "period_s": 0.002715743880975507,
+      "xyz_percent": [
+        9.179560508012937,
+        0.0021801449638280423,
+        0.0051455121233743625
+      ],
+      "mass_kg": 316.1309774633141,
+      "modal_mass_kg": 1000.0222397506926
+    }
+  ],
+  "rayleigh_six": {
+    "X": {
+      "peak_mm": 0.0677208395009729,
+      "node": 530339,
+      "nodes": 581507,
+      "nearest": {
+        "hz": 69.3019166655915,
+        "kg_m": [
+          0.010466352420872058,
+          -7.004905944278306e-05,
+          -6.30614057111269e-06
+        ],
+        "kg_m2": 5.415195408904675e-07
+      },
+      "affine": {
+        "hz": 69.30300381863361,
+        "kg_m": [
+          0.010466301197410904,
+          -7.019157618920032e-05,
+          -6.24322466182277e-06
+        ],
+        "kg_m2": 5.414999012672513e-07
+      }
+    },
+    "Y": {
+      "peak_mm": 0.10960864707166389,
+      "node": 530337,
+      "nodes": 581507,
+      "nearest": {
+        "hz": 55.92104482458605,
+        "kg_m": [
+          7.059477046250937e-05,
+          -0.015843544316913746,
+          -0.0004138028576409938
+        ],
+        "kg_m2": 1.2589574709005292e-06
+      },
+      "affine": {
+        "hz": 55.92159289270304,
+        "kg_m": [
+          7.0676074967674e-05,
+          -0.015843486831443446,
+          -0.0004134635694409299
+        ],
+        "kg_m2": 1.258928225998535e-06
+      }
+    }
+  },
+  "rayleigh_four": {
+    "X": {
+      "peak_mm": 0.06852835496276197,
+      "node": 529396,
+      "nodes": 580564,
+      "nearest": {
+        "hz": 68.8978209056636,
+        "kg_m": [
+          0.010595461802841053,
+          -6.573805731843252e-06,
+          2.0538560983008302e-06
+        ],
+        "kg_m2": 5.546489411531502e-07
+      },
+      "affine": {
+        "hz": 68.89890396062015,
+        "kg_m": [
+          0.010595411835857549,
+          -6.715042439500838e-06,
+          2.114017518751098e-06
+        ],
+        "kg_m2": 5.546288881255046e-07
+      }
+    },
+    "Y": {
+      "peak_mm": 0.10981891858040245,
+      "node": 529394,
+      "nodes": 580564,
+      "nearest": {
+        "hz": 55.86565169610515,
+        "kg_m": [
+          6.91711860232152e-06,
+          -0.015876769681617393,
+          -0.0004179126118041605
+        ],
+        "kg_m2": 1.2641007139973282e-06
+      },
+      "affine": {
+        "hz": 55.866210730140295,
+        "kg_m": [
+          6.9998643525716955e-06,
+          -0.01587671782439012,
+          -0.0004175717974799156
+        ],
+        "kg_m2": 1.2640712865134984e-06
+      }
+    }
+  },
+  "geometry_match": true,
+  "gates": {
+    "FoS ≥ 2.5": true,
+    "合成倾角 < 0.2 mrad": true,
+    "f1 > 25 Hz": true
+  },
+  "can_freeze": true,
+  "sha256": {
+    "execution.log": "d88a6ae66c016bddbe41eb9c1a59954189697eaee385f6bd9e3d504adb96a3d1",
+    "FEA_4Gusset_Mode1.png": "70da171f3f6bddd5acfec8079a97506277a1eb44a96d42dc2f0afa4fdfffc3fd",
+    "FGAudit.bas": "58f0238d776e5f9481d95a7369608e6476da20781c1b51fce8ae0ba7471b3096",
+    "FourCalc.bas": "e0f33a7acccf46c1181c18db4d73d1e43f302532818c49b94ed60392d571bf9c",
+    "FourPose.bas": "cbb375cd3169c49642a13e6b7c73a203aa72b7cf6473e3b868389431430ea2e7",
+    "FourReview.bas": "4a5ecbee58440d0445c6a03f0568d356d245b6849bed12ba2d69a5c89e90bc23",
+    "FourRunner.bas": "82338d461277662fec559e9ddffb57ab676b4ee7ba13986fd9a3249857dce3e2",
+    "Idealized_4G.step": "1f1b97108db5abe82e0391798ffd0ba9967006f752d4c7de67470fb32bfe4841",
+    "mode_preview.png": "af1b6ea62b2fd8318a9b3e2b9c72d55ba082a61f6d9850f14b39a5bd086a18f6",
+    "coarse\\solve.log": "d800640e3511c46cc11cc0c5e9c0a0d3077d55092ad06578dec7795cc715517e",
+    "coarse\\spooles.out": "8ab38d0aac1620bc103bf475565f965c34fb1dba1e3683c62639e8f678cf9a00",
+    "coarse\\v8.dat": "79ce6b810b7937e380a711dfda3b88933583cf7b04a4b6fc6f2053baf75f2073",
+    "coarse\\v8.frd": "30bb0eed7b9d0042fa99af2b849f903f2419ed8346184de3ba40eba9fc6f7b04",
+    "coarse\\v8.inp": "55b7956c18db48cf522ed4a24fa268a161f46fcbcde091da69aa5e3cb191c6da",
+    "FG_LC1\\FG_Review-FG_LC1.LOG": "406a17c0aa008e48930fd02a7f7ae9252d770238ff0d6c8610da5b90f8c4fd55",
+    "FG_LC1\\FG_Review-FG_LC1.OUT": "ee65f8ad0e10fe70b82c9dceceae29923b268ad7efe093f1c9477c3e36408354",
+    "FG_LC1\\Recovery\\FG_Review-FG_LC1.OUT": "ee65f8ad0e10fe70b82c9dceceae29923b268ad7efe093f1c9477c3e36408354",
+    "FG_LC2\\FG_Review-FG_LC2.LOG": "2552289f16ea23bced6be39b180365039128448100a56ae2e46746956769bcb4",
+    "FG_LC2\\FG_Review-FG_LC2.OUT": "28ee10ed3570bdce3f1f252d65f993e0d4379f03385641f1e5e8a6fc803fa90a",
+    "FG_LC2\\Recovery\\FG_Review-FG_LC2.OUT": "28ee10ed3570bdce3f1f252d65f993e0d4379f03385641f1e5e8a6fc803fa90a",
+    "FG_S1\\FG_Review-FG_S1.LOG": "406a17c0aa008e48930fd02a7f7ae9252d770238ff0d6c8610da5b90f8c4fd55",
+    "FG_S1\\FG_Review-FG_S1.OUT": "edcaca7d3ca02c269b242c69e10046765b1e4351db078d0d2b0c3fd24d5aa112",
+    "FG_S1\\Recovery\\FG_Review-FG_S1.OUT": "edcaca7d3ca02c269b242c69e10046765b1e4351db078d0d2b0c3fd24d5aa112",
+    "FG_S2\\FG_Review-FG_S2.LOG": "a83aa817180530c81c3122c211dbe74ae8e42457d470207726e5742a202a20be",
+    "FG_S2\\FG_Review-FG_S2.OUT": "4dc108b52208f7e0970bdcc72fdd5cdb1eeb78f807bf3b0ad68ee376f5802394",
+    "FG_S2\\Recovery\\FG_Review-FG_S2.OUT": "4dc108b52208f7e0970bdcc72fdd5cdb1eeb78f807bf3b0ad68ee376f5802394",
+    "FG_X\\Study.dat": "9598bb617889ce3d1b15513a716e485a06c71c239b402f5e827e012f081a97f2",
+    "FG_X2\\FG_Review-FG_X2.LOG": "a19a6f427d81828c32329f8eb605c049f834663d2d44f01e7fbd948f3c91edcd",
+    "FG_X2\\FG_Review-FG_X2.OUT": "555ba3b976a080c1f99c5682a52de5c1a6b38a16c125d5fa8b30d6541231c394",
+    "FG_X2\\Recovery\\FG_Review-FG_X2.OUT": "555ba3b976a080c1f99c5682a52de5c1a6b38a16c125d5fa8b30d6541231c394",
+    "FG_Y\\FG_Review-FG_Y.LOG": "a19a6f427d81828c32329f8eb605c049f834663d2d44f01e7fbd948f3c91edcd",
+    "FG_Y\\FG_Review-FG_Y.OUT": "23c2cf0e01da116b6b78fa9c3e57aa320264fd7f45e715828a0358ecda463f2f",
+    "FG_Y\\Recovery\\FG_Review-FG_Y.OUT": "23c2cf0e01da116b6b78fa9c3e57aa320264fd7f45e715828a0358ecda463f2f",
+    "fine\\solve.log": "77d710e713c4c4b6b2d6d6db0fb491da46970f486cf07d360a13c49648cf30fd",
+    "fine\\spooles.out": "36dec1b8521d450eed39be131a171c88addd26522d3b9188590642d1d5cd381f",
+    "fine\\v8.dat": "c32b27270da666964a3dd5293564b840906f46005ad9c5b67114001df1a0f14a",
+    "fine\\v8.frd": "c9ea05e37f3181bd2587662f648782eed451da8ca721d83e78e5630b64529a93",
+    "fine\\v8.inp": "c9b80d06902c0f9fbc4c962af29575aaab6292b2deb771aef5ac506d14001779",
+    "signed_receipt.json": "ba1fd8575d3da4c0a96afb386a784774388e8dd8d689486129c19e8946cf5b19",
+    "step_check.json": "e06881cb3da8226ece3b23de8c21b6bc91e583fa4697e1c132729063b3c3ee36",
+    "fine\\modes.json": "d59a09291314b3c35672538d75276b54b945417bce88f350d5cffdc5b7c9c662",
+    "fine\\mesh.npz": "8d5e31079742c1c6d15a4c622f161fe6878c78928ee367265574af0773eca9f1",
+    "post.py": "4ab2b3d5b0f3a32c0209ddedf3c020eb9636a07328f4fc397b4314d7fb8c0dfd",
+    "submesh.py": "26b5788759f1bf4c6e47fb4fad0e3f9d7c48a32268067f70bf53dd774a5e09f4",
+    "verified.py": "0fe589568942ec74e31776c651d3e43c1b2f67908b3cb4d03670c912ca10c5d9",
+    "balance.py": "82640c0d50bb5fde667de3a91e9a2956bff4962affb0bec8258e381ed178d4a8",
+    "ray.json": "6a1ce5655be2d1daf03134c5a6fa9cd053d1ce7ec7808578c494651dc88c9c28",
+    "balance.json": "6421ebf9724ebdd61d8f2036173e14074101656ac5dc3f484770dce6a9537976",
+    "FG_S1\\Recovery\\FG_Review-FG_S1.GEN": "c6f593056910e33fae44a6fc7e9eaab16f7102557d8088c05147f84216115564",
+    "FG_S1\\Recovery\\FG_Review-FG_S1.LCD": "85698924edddab127ad6f525aea37ea641969fbb75b6779f8dc47c32e10c651f",
+    "FG_S1\\Recovery\\FG_Review-FG_S1.STE": "a536c002d07da88896c77e95e6361ae7ce7e54fcc6b4444a6ce10d76bd678d44",
+    "FG_S1\\material_fos.json": "bda6cdab330c1a2c4b1e53ce117e018d5bbbe7a8263a309ac1915ccc31b035c1",
+    "FG_S1\\optical_nodes.json": "b6a41ccf52af7746362bb5a0c26fafbc3a2811a2e9b182342c826e5c5a2d47ce",
+    "FG_S2\\Recovery\\FG_Review-FG_S2.GEN": "9533f1e247c311469ba333506d7648341e407839d0ebf1bfb2c7dd414dad9413",
+    "FG_S2\\Recovery\\FG_Review-FG_S2.LCD": "4627953f33e0a5ae6d069fd959bcd61fba558a893ba97f1a70ec7ef36d769227",
+    "FG_S2\\Recovery\\FG_Review-FG_S2.STE": "494bbabf7bb48d35a4b70873f95b848ae7012945e4754c5441a7c9574c980e5f",
+    "FG_S2\\material_fos.json": "1d849b63192065688201169cd989260fa22420245a088d5993904d25435966ca",
+    "FG_S2\\optical_nodes.json": "4df705910ef79f8df185dc2310b0566fb1a5d1b28e5552775ffb043dfbedda66",
+    "FG_X2\\Recovery\\FG_Review-FG_X2.GEN": "b973208df4192f97aff8f817cea6940feac436f150ebc7818fd586f5d023621a",
+    "FG_X2\\Recovery\\FG_Review-FG_X2.LCD": "f592b596429309940c859a83e3de9a52ff93039ce13747acd13d867e039a4df1",
+    "FG_X2\\Recovery\\FG_Review-FG_X2.STE": "a8c0bc718866f8f80e183ac31aa7a28a0232139e0af85a52865fb5e07c03ab0d",
+    "FG_Y\\Recovery\\FG_Review-FG_Y.GEN": "89259e0a6390548fc5488402e5ad4832ec1cc1f95883e0594337f91187857002",
+    "FG_Y\\Recovery\\FG_Review-FG_Y.LCD": "b3429875e1b217655f18c1660f0d04c334accf40af9c749f06a1a0167b53f638",
+    "FG_Y\\Recovery\\FG_Review-FG_Y.STE": "034552bafdf52da38212ad6f40c88f31efda8ef04551f84e45685710b4b05105"
+  },
+  "native_run": {
+    "id": "e20bdf36-76c9-4c79-9cb8-e39e6c2ada1b",
+    "operation": "run_macro",
+    "state": "ok",
+    "solidworks_revision": "32.0.1",
+    "document_path": "E:\\research\\robot_body\\output\\solidworks_fixed_column_V8_FEA\\FourGusset_Check\\FG_Review.SLDASM",
+    "configuration": "V8_FEA_Idealized",
+    "configurations": [
+      "V8_Arms_Lowest_Panel_Mid",
+      "V8_Arms_Middle_Panel_Mid",
+      "V8_Arms_Highest_Panel_Top",
+      "V8_FEA_Idealized",
+      "V8_FEA_BrakeOnly",
+      "V8_Interactive_Travel"
+    ],
+    "component_count": 105,
+    "needs_rebuild": 0,
+    "dirty": true
+  },
+  "load_cases": {
+    "FG_S1": {
+      "materials": [
+        "FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1",
+        "V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1"
+      ],
+      "masses": [
+        "5 at 0,-0.02,1.46",
+        "2.8 at -0.188,0.132,0.14",
+        "2.8 at 0.188,0.132,0.14",
+        "2.5 at 0,0.145,1.15",
+        "15.25 at -0.582,0,0.98",
+        "8.13 at -0.982,0,0.98",
+        "15.25 at 0.582,0,0.98",
+        "8.13 at 0.982,0,0.98"
+      ],
+      "nodes": 580564,
+      "elements": 330415,
+      "gravity": "前视基准面 local=0,0,-9.81 reversed=False,False,True"
+    },
+    "FG_S2": {
+      "materials": [
+        "FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1",
+        "V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1"
+      ],
+      "masses": [
+        "5 at 0,-0.02,1.46",
+        "2.8 at -0.188,0.132,0.14",
+        "2.8 at 0.188,0.132,0.14",
+        "2.5 at 0,0.145,1.15",
+        "12.2 at -0.32,-0.32,0.98",
+        "6.5 at -0.32,-0.72,0.98",
+        "12.2 at 0.32,-0.32,0.98",
+        "6.5 at 0.32,-0.72,0.98"
+      ],
+      "nodes": 580564,
+      "elements": 330415,
+      "gravity": "前视基准面 local=-0,-2.94,-9.81 reversed=False,True,True"
+    },
+    "FG_X2": {
+      "materials": [
+        "FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1",
+        "V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1"
+      ],
+      "masses": [
+        "5 at 0,-0.02,1.46",
+        "2.8 at -0.188,0.132,0.14",
+        "2.8 at 0.188,0.132,0.14",
+        "2.5 at 0,0.145,1.15",
+        "18.7 at -0.48,-0.18,1.02",
+        "18.7 at 0.48,-0.18,1.02"
+      ],
+      "nodes": 580564,
+      "elements": 330415,
+      "gravity": "前视基准面 local=9.81,0,0 reversed=False,False,False"
+    },
+    "FG_Y": {
+      "materials": [
+        "FEA_Annular_Footprint_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-10 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-11 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-12 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-8 FEA idealized stiff connection bodies=1",
+        "FEA_Annular_Footprint_FG-9 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Panel_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-1 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-2 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-3 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-4 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-5 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-6 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-7 FEA idealized stiff connection bodies=1",
+        "FEA_Rigid_Slide_Link_FG-8 FEA idealized stiff connection bodies=1",
+        "V8_01_Unified_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_02_Column_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_06_Carrier_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_06_Carrier_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_12_Torso_Interface_FG-2 FEA 7075-T6 nominal bodies=1",
+        "V8_13_Unified_Flange_RevA_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_FrontR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearL_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_15_Outer_Gusset_RearR_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_380_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_25_Front_Tie_Plate_820_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_26_Rear_Tie_Base_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_27_Top_Bridge_Plate_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_28_Rear_Slide_Track_L_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_28_Rear_Slide_Track_R_FG-1 FEA 6061-T6 provisional bodies=1",
+        "V8_29_Panel_Carriage_FG-1 FEA 7075-T6 nominal bodies=1",
+        "V8_31_Root_Bearing_Pedestal_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_31_Root_Bearing_Pedestal_R_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_L_FG-1 FEA structural steel 355 MPa bodies=1",
+        "V8_32_Root_Motor_Mount_R_FG-1 FEA structural steel 355 MPa bodies=1"
+      ],
+      "masses": [
+        "5 at 0,-0.02,1.46",
+        "2.8 at -0.188,0.132,0.14",
+        "2.8 at 0.188,0.132,0.14",
+        "2.5 at 0,0.145,1.15",
+        "18.7 at -0.48,-0.18,1.02",
+        "18.7 at 0.48,-0.18,1.02"
+      ],
+      "nodes": 580564,
+      "elements": 330415,
+      "gravity": "前视基准面 local=0,-9.81,0 reversed=False,True,False"
+    }
+  },
+  "ray_error_pct": {
+    "Y": -5.204257342191687,
+    "X": -7.787581842108072
+  },
+  "limits": [
+    "Bonded, 12 assumed anchors, idealized slider links",
+    "V8_29 follows six-gusset 7075 comparison model; manufacturing specifies 6061",
+    "Not a release for cutting"
+  ]
+}

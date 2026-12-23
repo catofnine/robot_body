@@ -1,0 +1,28 @@
+{
+  "request": {
+    "id": "bb8e7f8d-9200-4708-ad44-3bebddbf4c7f",
+    "operation": "assembly_status",
+    "state": "queued",
+    "trigger_log": "parent: starting Win32 trigger\nchild: entered trigger\n0.022s SolidWorks inbox listener active, skipping keyboard input",
+    "task_file": "E:\\research\\robot_body\\mcp_server\\mcp_bridge\\inbox\\task.json",
+    "sendkeys": "^m"
+  },
+  "result": {
+    "id": "bb8e7f8d-9200-4708-ad44-3bebddbf4c7f",
+    "operation": "assembly_status",
+    "state": "ok",
+    "listener": "FGRelease",
+    "solidworks_revision": "32.0.1",
+    "document_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\Dual_Column_BackToBack_V8_4Gusset.SLDASM",
+    "configuration": "V8_Arms_Middle_Panel_Mid",
+    "configurations": [
+      "V8_Arms_Lowest_Panel_Mid",
+      "V8_Arms_Middle_Panel_Mid",
+      "V8_Arms_Highest_Panel_Top",
+      "V8_Interactive_Travel"
+    ],
+    "component_count": 83,
+    "needs_rebuild": 0,
+    "dirty": true
+  }
+}

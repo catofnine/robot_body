@@ -1,0 +1,261 @@
+SOLIDWORKS revision=32.0.1
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_01_Base.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_02_Column.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_03_Rail_Left.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_04_Rail_Right.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_05_Screw.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_06_Carrier.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_07_Block_Lower_Left.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_08_Block_Upper_Left.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_09_Block_Lower_Right.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_10_Block_Upper_Right.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_11_Nut.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_12_Torso_Interface.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_13_Column_Flange.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_14_Bearing_Envelope.SLDPRT
+reference E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_15_Rear_Gusset.SLDPRT
+All assembly references point to V2.1 Parts
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+PART V2_1_01_Base.SLDPRT material=AISI 1020 basis=requested kg=29.674204 volume_mm3=3756228.321 exact_bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 size_mm=440.000,430.000,20.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_01_Base.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 01_Base
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+PART V2_1_02_Column.SLDPRT material=AISI 1020 basis=requested kg=139.466600 volume_mm3=17654000.000 exact_bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 size_mm=350.000,250.000,1300.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_02_Column.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 02_Column
+rebuild force=True edit=True needs=False
+PART V2_1_03_Rail_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=6.825600 volume_mm3=864000.000 exact_bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1200.000 size_mm=36.000,20.000,1200.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_03_Rail_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_04_Rail_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=6.825600 volume_mm3=864000.000 exact_bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1200.000 size_mm=36.000,20.000,1200.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_04_Rail_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_05_Screw.SLDPRT material=AISI 1020 basis=placeholder_density kg=4.874525 volume_mm3=617028.432 exact_bbox_mm= -12.500 -12.500 0.000 12.500 12.500 1257.000 size_mm=25.000,25.000,1257.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_05_Screw.SLDPRT status=True error=0 warning=0
+ERROR stage=part 06_Carrier number=4101 description=material expected=7075-T6, Plate (SS) actual=
+SOLIDWORKS revision=32.0.1
+All assembly references point to V2.1 Parts
+rebuild force=True edit=True needs=False
+PART V2_1_01_Base.SLDPRT material=AISI 1020 basis=requested kg=29.674204 volume_mm3=3756228.321 exact_bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 size_mm=440.000,430.000,20.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_01_Base.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 01_Base
+rebuild force=True edit=True needs=False
+PART V2_1_02_Column.SLDPRT material=AISI 1020 basis=requested kg=139.466600 volume_mm3=17654000.000 exact_bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 size_mm=350.000,250.000,1300.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_02_Column.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 02_Column
+rebuild force=True edit=True needs=False
+PART V2_1_03_Rail_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=6.825600 volume_mm3=864000.000 exact_bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1200.000 size_mm=36.000,20.000,1200.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_03_Rail_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_04_Rail_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=6.825600 volume_mm3=864000.000 exact_bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1200.000 size_mm=36.000,20.000,1200.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_04_Rail_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_05_Screw.SLDPRT material=AISI 1020 basis=placeholder_density kg=4.874525 volume_mm3=617028.432 exact_bbox_mm= -12.500 -12.500 0.000 12.500 12.500 1257.000 size_mm=25.000,25.000,1257.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_05_Screw.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_06_Carrier.SLDPRT material=7075-T6 (SN) basis=requested kg=10.257624 volume_mm3=3650400.000 exact_bbox_mm= -169.000 -12.000 150.000 169.000 12.000 600.000 size_mm=338.000,24.000,450.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_06_Carrier.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_07_Block_Lower_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_07_Block_Lower_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_08_Block_Upper_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_08_Block_Upper_Left.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_09_Block_Lower_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_09_Block_Lower_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_10_Block_Upper_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_10_Block_Upper_Right.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_11_Nut.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.130524 volume_mm3=143104.250 exact_bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 size_mm=54.000,54.000,60.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_11_Nut.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+PART V2_1_12_Torso_Interface.SLDPRT material=7075-T6 (SN) basis=requested kg=4.046400 volume_mm3=1440000.000 exact_bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 size_mm=300.000,24.000,200.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_12_Torso_Interface.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+PART V2_1_13_Column_Flange.SLDPRT material=AISI 1020 basis=requested kg=9.652346 volume_mm3=1221815.949 exact_bbox_mm= -209.000 -200.000 0.000 209.000 200.000 16.000 size_mm=418.000,400.000,16.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_13_Column_Flange.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 13_Column_Flange
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+PART V2_1_14_Bearing_Envelope.SLDPRT material=AISI 1020 basis=placeholder_density kg=0.643905 volume_mm3=81506.974 exact_bbox_mm= -37.000 -36.000 0.000 37.000 36.000 28.000 size_mm=74.000,72.000,28.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_14_Bearing_Envelope.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 14_Bearing_Envelope
+rebuild force=True edit=True needs=False
+PART V2_1_15_Rear_Gusset.SLDPRT material=AISI 1020 basis=requested kg=0.453460 volume_mm3=57400.000 exact_bbox_mm= 0.000 0.000 0.000 70.000 164.000 10.000 size_mm=70.000,164.000,10.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_15_Rear_Gusset.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+assembly rebuild after part 15_Rear_Gusset
+rebuild force=True edit=True needs=False
+PART V2_1_16_Front_Gusset.SLDPRT material=AISI 1020 basis=requested kg=0.421070 volume_mm3=53300.000 exact_bbox_mm= 0.000 0.000 0.000 65.000 164.000 10.000 size_mm=65.000,164.000,10.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_16_Front_Gusset.SLDPRT status=True error=0 warning=0
+Mate V21_Fixed_03_Rail_Left
+rebuild force=True edit=True needs=False
+Mate V21_Fixed_04_Rail_Right
+rebuild force=True edit=True needs=False
+Mate V21_Fixed_05_Screw
+rebuild force=True edit=True needs=False
+Mate V21_Rigid_07_Block_Lower_Left
+rebuild force=True edit=True needs=False
+Mate V21_Rigid_08_Block_Upper_Left
+rebuild force=True edit=True needs=False
+Mate V21_Rigid_09_Block_Lower_Right
+rebuild force=True edit=True needs=False
+Mate V21_Rigid_10_Block_Upper_Right
+rebuild force=True edit=True needs=False
+Mate V21_Fixed_Bearing_Lower
+rebuild force=True edit=True needs=False
+Mate V21_Fixed_Bearing_Upper
+rebuild force=True edit=True needs=False
+added V2_1_16_Front_Gusset
+Mate Fixed_Front_Gusset_Right
+rebuild force=True edit=True needs=False
+added V2_1_16_Front_Gusset
+Mate Fixed_Front_Gusset_Left
+rebuild force=True edit=True needs=False
+interface geometry verification
+V2_1_01_Base.SLDPRT 8 bolt + 2 dowel cylinder axes verified
+rebuild force=True edit=True needs=False
+recess actual_z_mm=6,16
+V2_1_13_Column_Flange.SLDPRT 8 bolt + 2 dowel cylinder axes verified
+rebuild force=True edit=True needs=False
+PART V2_1_13_Column_Flange.SLDPRT material=AISI 1020 basis=requested kg=9.642915 volume_mm3=1220622.144 exact_bbox_mm= -209.000 -200.000 0.000 209.000 200.000 16.000 size_mm=418.000,400.000,16.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Parts\V2_1_13_Column_Flange.SLDPRT status=True error=0 warning=0
+All assembly references point to V2.1 Parts
+Interfaces_Recheck begin V2_1_Lowest
+Interfaces_Recheck_V2_1_Lowest resolved_components=19
+rebuild force=True edit=True needs=False
+Interfaces_Recheck_V2_1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Interfaces_Recheck_V2_1_Lowest interference_count=0
+Interfaces_Recheck_V2_1_Lowest offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=102.000 upper clearance_mm=665.000
+Interfaces_Recheck begin V2_1_Middle
+Interfaces_Recheck_V2_1_Middle resolved_components=19
+rebuild force=True edit=True needs=False
+Interfaces_Recheck_V2_1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Interfaces_Recheck_V2_1_Middle interference_count=0
+Interfaces_Recheck_V2_1_Middle offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=402.000 upper clearance_mm=365.000
+Interfaces_Recheck begin V2_1_Highest
+Interfaces_Recheck_V2_1_Highest resolved_components=19
+rebuild force=True edit=True needs=False
+Interfaces_Recheck_V2_1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Interfaces_Recheck_V2_1_Highest interference_count=0
+Interfaces_Recheck_V2_1_Highest offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=702.000 upper clearance_mm=65.000
+Interfaces_Recheck begin V2_1_Travel
+Interfaces_Recheck_V2_1_Travel resolved_components=19
+rebuild force=True edit=True needs=False
+Interfaces_Recheck_V2_1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Interfaces_Recheck_V2_1_Travel interference_count=0
+Interfaces_Recheck_V2_1_Travel offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=402.000 upper clearance_mm=365.000
+Interfaces_Recheck travel mate lower_mm=0 upper_mm=600
+save native E:\research\robot_body\output\solidworks_fixed_column_V2_1\Fixed_Column_V2_1.SLDASM status=True error=0 warning=0
+INTERFACES COMPLETE
+UI Travel: 300 to 600, further positive travel blocked; 600 to 0, further negative travel blocked.
+All assembly references point to V2.1 Parts
+Disk_Reopened begin V2_1_Lowest
+Disk_Reopened_V2_1_Lowest resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Disk_Reopened_V2_1_Lowest interference_count=0
+Disk_Reopened_V2_1_Lowest offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=102.000 upper clearance_mm=665.000
+Disk_Reopened begin V2_1_Middle
+Disk_Reopened_V2_1_Middle resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Disk_Reopened_V2_1_Middle interference_count=0
+Disk_Reopened_V2_1_Middle offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=402.000 upper clearance_mm=365.000
+Disk_Reopened begin V2_1_Highest
+Disk_Reopened_V2_1_Highest resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Disk_Reopened_V2_1_Highest interference_count=0
+Disk_Reopened_V2_1_Highest offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=702.000 upper clearance_mm=65.000
+Disk_Reopened begin V2_1_Travel
+Disk_Reopened_V2_1_Travel resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Disk_Reopened_V2_1_Travel interference_count=0
+Disk_Reopened_V2_1_Travel offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=402.000 upper clearance_mm=365.000
+Disk_Reopened travel mate lower_mm=0 upper_mm=600
+DISK REOPEN COMPLETE
+column vertical Y plane mm=125
+column vertical Y plane mm=-125
+column vertical Y plane mm=115
+column vertical Y plane mm=-109
+Core inner planes verified: X=-165,+165; Y=-109,+115; center Y=+3 mm.
+rebuild force=True edit=True needs=False
+PART V2_1_01_Base.SLDPRT material=AISI 1020 basis=requested kg=29.674204 volume_mm3=3756228.321 exact_bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 size_mm=440.000,430.000,20.000
+V2_1_01_Base.SLDPRT 8 bolt + 2 dowel cylinder axes verified
+rebuild force=True edit=True needs=False
+PART V2_1_02_Column.SLDPRT material=AISI 1020 basis=requested kg=139.466600 volume_mm3=17654000.000 exact_bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 size_mm=350.000,250.000,1300.000
+rebuild force=True edit=True needs=False
+PART V2_1_03_Rail_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=6.825600 volume_mm3=864000.000 exact_bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1200.000 size_mm=36.000,20.000,1200.000
+rebuild force=True edit=True needs=False
+PART V2_1_04_Rail_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=6.825600 volume_mm3=864000.000 exact_bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1200.000 size_mm=36.000,20.000,1200.000
+rebuild force=True edit=True needs=False
+PART V2_1_05_Screw.SLDPRT material=AISI 1020 basis=placeholder_density kg=4.874525 volume_mm3=617028.432 exact_bbox_mm= -12.500 -12.500 0.000 12.500 12.500 1257.000 size_mm=25.000,25.000,1257.000
+rebuild force=True edit=True needs=False
+PART V2_1_06_Carrier.SLDPRT material=7075-T6 (SN) basis=requested kg=10.257624 volume_mm3=3650400.000 exact_bbox_mm= -169.000 -12.000 150.000 169.000 12.000 600.000 size_mm=338.000,24.000,450.000
+rebuild force=True edit=True needs=False
+PART V2_1_07_Block_Lower_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+rebuild force=True edit=True needs=False
+PART V2_1_08_Block_Upper_Left.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+rebuild force=True edit=True needs=False
+PART V2_1_09_Block_Lower_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+rebuild force=True edit=True needs=False
+PART V2_1_10_Block_Upper_Right.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.739264 volume_mm3=220160.000 exact_bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 size_mm=64.000,43.000,80.000
+rebuild force=True edit=True needs=False
+PART V2_1_11_Nut.SLDPRT material=AISI 1020 basis=placeholder_density kg=1.130524 volume_mm3=143104.250 exact_bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 size_mm=54.000,54.000,60.000
+rebuild force=True edit=True needs=False
+PART V2_1_12_Torso_Interface.SLDPRT material=7075-T6 (SN) basis=requested kg=4.046400 volume_mm3=1440000.000 exact_bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 size_mm=300.000,24.000,200.000
+rebuild force=True edit=True needs=False
+PART V2_1_13_Column_Flange.SLDPRT material=AISI 1020 basis=requested kg=9.642915 volume_mm3=1220622.144 exact_bbox_mm= -209.000 -200.000 0.000 209.000 200.000 16.000 size_mm=418.000,400.000,16.000
+recess actual_z_mm=6,16
+V2_1_13_Column_Flange.SLDPRT 8 bolt + 2 dowel cylinder axes verified
+rebuild force=True edit=True needs=False
+PART V2_1_14_Bearing_Envelope.SLDPRT material=AISI 1020 basis=placeholder_density kg=0.643905 volume_mm3=81506.974 exact_bbox_mm= -37.000 -36.000 0.000 37.000 36.000 28.000 size_mm=74.000,72.000,28.000
+rebuild force=True edit=True needs=False
+PART V2_1_15_Rear_Gusset.SLDPRT material=AISI 1020 basis=requested kg=0.453460 volume_mm3=57400.000 exact_bbox_mm= 0.000 0.000 0.000 70.000 164.000 10.000 size_mm=70.000,164.000,10.000
+rebuild force=True edit=True needs=False
+PART V2_1_16_Front_Gusset.SLDPRT material=AISI 1020 basis=requested kg=0.421070 volume_mm3=53300.000 exact_bbox_mm= 0.000 0.000 0.000 65.000 164.000 10.000 size_mm=65.000,164.000,10.000
+CURRENT DISK PARTS COMPLETE
+UI Travel: 300 to 600, further positive travel blocked; 600 to 0, further negative travel blocked.
+All assembly references point to V2.1 Parts
+Disk_Reopened begin V2_1_Lowest
+Disk_Reopened_V2_1_Lowest resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Disk_Reopened_V2_1_Lowest interference_count=0
+Disk_Reopened_V2_1_Lowest offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=102.000 upper clearance_mm=665.000
+Disk_Reopened begin V2_1_Middle
+Disk_Reopened_V2_1_Middle resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Disk_Reopened_V2_1_Middle interference_count=0
+Disk_Reopened_V2_1_Middle offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=402.000 upper clearance_mm=365.000
+Disk_Reopened begin V2_1_Highest
+Disk_Reopened_V2_1_Highest resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Disk_Reopened_V2_1_Highest interference_count=0
+Disk_Reopened_V2_1_Highest offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=702.000 upper clearance_mm=65.000
+Disk_Reopened begin V2_1_Travel
+Disk_Reopened_V2_1_Travel resolved_components=19
+rebuild force=True edit=True needs=False
+Disk_Reopened_V2_1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Disk_Reopened_V2_1_Travel interference_count=0
+Disk_Reopened_V2_1_Travel offsets checked; rail spacing_mm=240 block spacing_mm=340; lower clearance_mm=402.000 upper clearance_mm=365.000
+Disk_Reopened travel mate lower_mm=0 upper_mm=600
+DISK REOPEN COMPLETE
+V1 directory rename completed: solidworks_fixed_column_2 -> solidworks_fixed_column_v1. All 30 V1 files match the baseline SHA-256.
+Follow-up audit: V2 16 native CAD files differ from baseline; V2 sample write timestamp 2026-11-26 19:27:47 follows the original V2.1 verification. Changes were not rolled back.

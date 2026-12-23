@@ -1,0 +1,13 @@
+stress_Pa_minmax,api_error=0,563903,2.170479,504,1.224534E+07
+displacement_mm_minmax,api_error=0,18,1E-30,563168,3.696684E-03
+optical_mm_component_0,api_error=7
+optical_mm_component_1,api_error=7
+optical_mm_component_2,api_error=7
+stress_Pa_minmax,api_error=0,563903,2.170479,504,1.224534E+07
+displacement_mm_minmax,api_error=0,18,1E-30,563168,3.696684E-03
+support_reaction_N,api_error=1
+fos_steel,api_error=3
+fos_aluminum,api_error=3
+support_reaction_N,api_error=1
+fos_steel,api_error=3
+fos_aluminum,api_error=3

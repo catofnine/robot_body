@@ -1,0 +1,1259 @@
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+01_Base local_bounds_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3784000.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\01_Base.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\01_Base.step errors=0 warnings=0
+02_Column local_bounds_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=113750000.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\02_Column.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\02_Column.step errors=0 warnings=0
+03_Rail_Left local_bounds_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\03_Rail_Left.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\03_Rail_Left.step errors=0 warnings=0
+04_Rail_Right local_bounds_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\04_Rail_Right.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\04_Rail_Right.step errors=0 warnings=0
+05_Screw local_bounds_mm= -12.000 -12.000 0.000 12.000 12.000 1170.000 volume_mm3=529295.530 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\05_Screw.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\05_Screw.step errors=0 warnings=0
+06_Carrier local_bounds_mm= -169.000 -12.000 170.000 169.000 12.000 590.000 volume_mm3=3407040.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\06_Carrier.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\06_Carrier.step errors=0 warnings=0
+07_Block_Lower_Left local_bounds_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\07_Block_Lower_Left.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\07_Block_Lower_Left.step errors=0 warnings=0
+08_Block_Upper_Left local_bounds_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\08_Block_Upper_Left.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\08_Block_Upper_Left.step errors=0 warnings=0
+09_Block_Lower_Right local_bounds_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\09_Block_Lower_Right.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\09_Block_Lower_Right.step errors=0 warnings=0
+10_Block_Upper_Right local_bounds_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\10_Block_Upper_Right.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\10_Block_Upper_Right.step errors=0 warnings=0
+11_Nut local_bounds_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 volume_mm3=143104.250 bodies=1
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Parts\11_Nut.SLDPRT errors=0 warnings=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\11_Nut.step errors=0 warnings=0
+12_Torso_Interface local_bounds_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 volume_mm3=1440000.000 bodies=1
+save=E:\research\robot_body\outpuRESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponent5 enter 01_Base
+AddComponent5 returned 01_Base
+first base fixed at assembly origin
+insert 02_Column
+AddComponent5 enter 02_Column
+AddComponent5 returned 02_Column
+select data created 02_Column
+transform prepared 02_Column
+ERROR stage=insert 02_Column number=438 description=对象不支持该属性或方法
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+ERROR stage=insert 01_Base number=4101 description=select to fix
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+ERROR stage=insert 01_Base number=4101 description=select to fix 01_Base-1@装配体6
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+ERROR stage=insert 12_Torso_Interface number=438 description=对象不支持该属性或方法
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+ERROR stage=initial rebuild number=4101 description=ForceRebuild3 failed
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+save=E:\research\robot_body\models\solidworks_fixed_column_api\Layout_Checkpoint.SLDASM errors=0 warnings=0
+ERROR stage=anchor fixed components number=4101 description=select to fix 01_Base-1
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+ERROR stage=anchor fixed components number=4101 description=select to fix 01_Base-1@Layout_Checkpoint
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+ERROR stage=insert 01_Base number=4101 description=base fixed
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+ERROR stage=insert 01_Base number=4101 description=base fixed
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,200.000,0.000
+ERROR stage=linear guide mates number=4101 description=unexpected carrier location
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+ERROR stage=travel limit number=4101 description=motion solver returned false at 0.3
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+rebuild force=True edit=True needs=False
+Travel_300 carrier_xyz_mm=0.000,-200.000,300.000
+Travel_300 interference_count=0
+solve requested=0 result=True actual=0.3
+drag requested=0 result=True ended=True actual=0
+rebuild force=True edit=True needs=False
+Travel_0 carrier_xyz_mm=0.000,-200.000,300.000
+ERROR stage=travel limit number=4101 description=unexpected carrier location
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+limit advanced=True min=0 max=0.6 starting=0.3
+ERROR stage=travel limit number=4101 description=travel limit readback
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+limit advanced=True min=0 max=0.6 starting=0.3
+rebuild force=True edit=True needs=False
+Travel_300 carrier_xyz_mm=0.000,-200.000,300.000
+Travel_300 interference_count=0
+solve requested=0 result=True actual=0.3
+drag requested=0 result=True ended=True actual=0
+Travel_0 carrier_xyz_mm=0.000,-200.000,0.000
+Travel_0 interference_count=0
+solve requested=0.6 result=True actual=0.3
+drag requested=0.6 result=True ended=True actual=0.6
+Travel_600 carrier_xyz_mm=0.000,-200.000,600.000
+Travel_600 interference_count=0
+solve requested=0.65 result=True actual=0.3
+drag requested=0.65 result=True ended=True actual=0.65
+Attempt_650 actual_mm=650.000
+ERROR stage=travel limit number=4101 description=limit violated
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+limit advanced=True min=0 max=0.6 starting=0.3
+rebuild force=True edit=True needs=False
+Travel_300 carrier_xyz_mm=0.000,-200.000,300.000
+Travel_300 interference_count=0
+solve requested=0 result=True actual=0.3
+drag requested=0 result=True ended=True actual=0
+Travel_0_drag actual_mm=0.000
+solve requested=0.6 result=True actual=0.3
+drag requested=0.6 result=True ended=True actual=0.6
+Travel_600_drag actual_mm=600.000
+solve requested=0.65 result=True actual=0.3
+drag requested=0.65 result=True ended=True actual=0.65
+Attempt_650 actual_mm=650.000
+Attempt_650 drag API exceeded range; check native UI
+solve requested=-0.05 result=True actual=0.3
+drag requested=-0.05 result=True ended=True actual=-0.05
+Attempt_minus_50 actual_mm=-50.000
+Attempt_minus_50 drag API exceeded range; check native UI
+ERROR stage=position configurations number=4101 description=activate Travel for config creation
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+limit advanced=True min=0 max=0.6 starting=0.3
+rebuild force=True edit=True needs=False
+Travel_300 carrier_xyz_mm=0.000,-200.000,300.000
+Travel_300 interference_count=0
+solve requested=0 result=True actual=0.3
+drag requested=0 result=True ended=True actual=0
+Travel_0_drag actual_mm=0.000
+solve requested=0.6 result=True actual=0.3
+drag requested=0.6 result=True ended=True actual=0.6
+Travel_600_drag actual_mm=600.000
+solve requested=0.65 result=True actual=0.3
+drag requested=0.65 result=True ended=True actual=0.65
+Attempt_650 actual_mm=650.000
+Attempt_650 drag API exceeded range; check native UI
+solve requested=-0.05 result=True actual=0.3
+drag requested=-0.05 result=True ended=True actual=-0.05
+Attempt_minus_50 actual_mm=-50.000
+Attempt_minus_50 drag API exceeded range; check native UI
+active after rename=Travel
+show=Travel result=True active=Travel
+show=Travel result=True active=Travel
+show=Lowest result=True active=Lowest
+ERROR stage=configure Lowest number=4101 description=suppress travel limit in inspection configuration
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+show=Travel result=True active=Travel
+show=Travel result=True active=Travel
+show=Lowest result=True active=Lowest
+ERROR stage=configure Lowest number=4101 description=missing reference plane axis 2
+RESUME assembly and configuration validation
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\零件.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+insert 01_Base
+AddComponents3 enter 01_Base
+AddComponents3 returned 01_Base
+select data created 01_Base
+transform read 01_Base
+insert 02_Column
+AddComponents3 enter 02_Column
+AddComponents3 returned 02_Column
+select data created 02_Column
+transform read 02_Column
+insert 03_Rail_Left
+AddComponents3 enter 03_Rail_Left
+AddComponents3 returned 03_Rail_Left
+select data created 03_Rail_Left
+transform read 03_Rail_Left
+insert 04_Rail_Right
+AddComponents3 enter 04_Rail_Right
+AddComponents3 returned 04_Rail_Right
+select data created 04_Rail_Right
+transform read 04_Rail_Right
+insert 05_Screw
+AddComponents3 enter 05_Screw
+AddComponents3 returned 05_Screw
+select data created 05_Screw
+transform read 05_Screw
+insert 06_Carrier
+AddComponents3 enter 06_Carrier
+AddComponents3 returned 06_Carrier
+select data created 06_Carrier
+transform read 06_Carrier
+insert 07_Block_Lower_Left
+AddComponents3 enter 07_Block_Lower_Left
+AddComponents3 returned 07_Block_Lower_Left
+select data created 07_Block_Lower_Left
+transform read 07_Block_Lower_Left
+insert 08_Block_Upper_Left
+AddComponents3 enter 08_Block_Upper_Left
+AddComponents3 returned 08_Block_Upper_Left
+select data created 08_Block_Upper_Left
+transform read 08_Block_Upper_Left
+insert 09_Block_Lower_Right
+AddComponents3 enter 09_Block_Lower_Right
+AddComponents3 returned 09_Block_Lower_Right
+select data created 09_Block_Lower_Right
+transform read 09_Block_Lower_Right
+insert 10_Block_Upper_Right
+AddComponents3 enter 10_Block_Upper_Right
+AddComponents3 returned 10_Block_Upper_Right
+select data created 10_Block_Upper_Right
+transform read 10_Block_Upper_Right
+insert 11_Nut
+AddComponents3 enter 11_Nut
+AddComponents3 returned 11_Nut
+select data created 11_Nut
+transform read 11_Nut
+insert 12_Torso_Interface
+AddComponents3 enter 12_Torso_Interface
+AddComponents3 returned 12_Torso_Interface
+select data created 12_Torso_Interface
+transform read 12_Torso_Interface
+rebuild force=True edit=True needs=False
+Mate Base_Origin_0
+Mate Base_Origin_1
+Mate Base_Origin_2
+Mate Fixed_02_Column
+Mate Fixed_03_Rail_Left
+Mate Fixed_04_Rail_Right
+Mate Fixed_05_Screw
+Mate Rigid_07_Block_Lower_Left
+Mate Rigid_08_Block_Upper_Left
+Mate Rigid_09_Block_Lower_Right
+Mate Rigid_10_Block_Upper_Right
+Mate Rigid_11_Nut
+Mate Rigid_12_Torso_Interface
+Mate Guide_Centre_X
+Mate Guide_Offset_Y
+rebuild force=True edit=True needs=False
+Guide_Before_Limit carrier_xyz_mm=0.000,-200.000,0.000
+Guide_Before_Limit interference_count=0
+show=Travel result=True active=Travel
+show=Travel result=True active=Travel
+show=Lowest result=True active=Lowest
+carrier status=2 component_count=12
+Mate Inspection_Lowest
+rebuild force=True edit=True needs=False
+Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Lowest interference_count=0
+show=Middle result=True active=Middle
+carrier status=2 component_count=12
+Mate Inspection_Middle
+rebuild force=True edit=True needs=False
+Middle carrier_xyz_mm=0.000,-200.000,300.000
+Middle interference_count=0
+show=Highest result=True active=Highest
+carrier status=2 component_count=12
+Mate Inspection_Highest
+rebuild force=True edit=True needs=False
+Highest carrier_xyz_mm=0.000,-200.000,600.000
+Highest interference_count=0
+show=Travel result=True active=Travel
+carrier status=2 component_count=12
+limit advanced=True min=0 max=0.6 starting=0.3
+rebuild force=True edit=True needs=False
+Travel_300 carrier_xyz_mm=0.000,-200.000,300.000
+Travel_300 interference_count=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\Fixed_Column.SLDASM errors=0 warnings=0
+show=Lowest result=True active=Lowest
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Export_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Export_Lowest interference_count=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\Fixed_Column_Lowest.step errors=0 warnings=0
+show=Middle result=True active=Middle
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Export_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Export_Middle interference_count=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\Fixed_Column_Middle.step errors=0 warnings=0
+show=Highest result=True active=Highest
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Export_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Export_Highest interference_count=0
+save=E:\research\robot_body\output\solidworks_fixed_column_2\STEP\Fixed_Column_Highest.step errors=0 warnings=0
+show=Travel result=True active=Travel
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Final_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Final_Travel interference_count=0
+COMPLETE
+REOPEN packed native assembly on disk
+reopen errors=0 warnings=32
+show=Lowest result=True active=Lowest
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Reopen_Lowest interference_count=0
+Reopen_Lowest all 12 component positions verified
+show=Middle result=True active=Middle
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Reopen_Middle interference_count=0
+Reopen_Middle all 12 component positions verified
+show=Highest result=True active=Highest
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Reopen_Highest interference_count=0
+Reopen_Highest all 12 component positions verified
+show=Travel result=True active=Travel
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Reopen_Travel interference_count=0
+Reopen_Travel all 12 component positions verified
+reopen travel advanced=True minimum_mm=0 maximum_mm=600
+REOPEN COMPLETE
+REOPEN packed native assembly on disk
+reopen errors=0 warnings=32
+show=Lowest result=True active=Lowest
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Reopen_Lowest interference_count=0
+Reopen_Lowest all 12 component positions verified
+show=Middle result=True active=Middle
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Reopen_Middle interference_count=0
+Reopen_Middle all 12 component positions verified
+show=Highest result=True active=Highest
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Reopen_Highest interference_count=0
+Reopen_Highest all 12 component positions verified
+show=Travel result=True active=Travel
+carrier status=2 component_count=12
+rebuild force=True edit=True needs=False
+Reopen_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Reopen_Travel interference_count=0
+Reopen_Travel all 12 component positions verified
+reopen travel advanced=True minimum_mm=0 maximum_mm=600
+REOPEN COMPLETE

@@ -1,0 +1,6 @@
+Revision=32.0.1
+Default part=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\Áã¼þ.prtdot exists=False
+Default assembly=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot exists=True
+Part template used=C:\ProgramData\SOLIDWORKS\SOLIDWORKS 2024\templates\gb_part.prtdot
+Assembly template used=C:\ProgramData\SolidWorks\SOLIDWORKS 2024\templates\gb_assembly.asmdot
+ERROR stage=preflight number=4101 description=dimension input setting

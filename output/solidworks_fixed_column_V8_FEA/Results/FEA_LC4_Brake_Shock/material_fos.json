@@ -1,0 +1,157 @@
+{
+  "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+  "source_folder": "Results/FEA_LC4_Brake_Shock/Recovery",
+  "maximum_node": 504,
+  "maximum_von_mises_mpa": 15.694019048981435,
+  "minimum_fos_steel": 93.29020145955434,
+  "minimum_fos_aluminum": 1259.870631879428,
+  "mesh_bodies": [
+    {
+      "mesh_body": 1,
+      "peak_node": 386422,
+      "peak_von_mises_mpa": 0.9983513686374347,
+      "yield_mpa": 355,
+      "minimum_fos": 355.58623061188314
+    },
+    {
+      "mesh_body": 2,
+      "peak_node": 387901,
+      "peak_von_mises_mpa": 1.8522863178364977,
+      "yield_mpa": 355,
+      "minimum_fos": 191.6550354993963
+    },
+    {
+      "mesh_body": 3,
+      "peak_node": 388611,
+      "peak_von_mises_mpa": 1.8912364433248663,
+      "yield_mpa": 355,
+      "minimum_fos": 187.70788880098797
+    },
+    {
+      "mesh_body": 4,
+      "peak_node": 386952,
+      "peak_von_mises_mpa": 1.0816470676438181,
+      "yield_mpa": 355,
+      "minimum_fos": 328.2031733080055
+    },
+    {
+      "mesh_body": 5,
+      "peak_node": 389881,
+      "peak_von_mises_mpa": 0.21758113965003137,
+      "yield_mpa": 355,
+      "minimum_fos": 1631.5752393383
+    },
+    {
+      "mesh_body": 6,
+      "peak_node": 497102,
+      "peak_von_mises_mpa": 0.9672625743223492,
+      "yield_mpa": 355,
+      "minimum_fos": 367.015130559257
+    },
+    {
+      "mesh_body": 7,
+      "peak_node": 389380,
+      "peak_von_mises_mpa": 1.6463061076463736,
+      "yield_mpa": 355,
+      "minimum_fos": 215.63426045203857
+    },
+    {
+      "mesh_body": 8,
+      "peak_node": 126410,
+      "peak_von_mises_mpa": 2.018977824809321,
+      "yield_mpa": 355,
+      "minimum_fos": 175.831549825728
+    },
+    {
+      "mesh_body": 9,
+      "peak_node": 21176,
+      "peak_von_mises_mpa": 2.8653656057335373,
+      "yield_mpa": 355,
+      "minimum_fos": 123.89343938855563
+    },
+    {
+      "mesh_body": 10,
+      "peak_node": 498801,
+      "peak_von_mises_mpa": 0.9004639265905903,
+      "yield_mpa": 355,
+      "minimum_fos": 394.24122334820214
+    },
+    {
+      "mesh_body": 11,
+      "peak_node": 464699,
+      "peak_von_mises_mpa": 0.031209451714446067,
+      "yield_mpa": 355,
+      "minimum_fos": 11374.759263575253
+    },
+    {
+      "mesh_body": 12,
+      "peak_node": 392433,
+      "peak_von_mises_mpa": 0.2905277652596914,
+      "yield_mpa": 355,
+      "minimum_fos": 1221.9141935803602
+    },
+    {
+      "mesh_body": 13,
+      "peak_node": 366115,
+      "peak_von_mises_mpa": 2.551410087630596,
+      "yield_mpa": 355,
+      "minimum_fos": 139.13874595113634
+    },
+    {
+      "mesh_body": 14,
+      "peak_node": 405816,
+      "peak_von_mises_mpa": 0.1893790497892022,
+      "yield_mpa": 355,
+      "minimum_fos": 1874.5473715025526
+    },
+    {
+      "mesh_body": 15,
+      "peak_node": 423749,
+      "peak_von_mises_mpa": 0.3609456788985685,
+      "yield_mpa": 355,
+      "minimum_fos": 983.5274966673328
+    },
+    {
+      "mesh_body": 16,
+      "peak_node": 479644,
+      "peak_von_mises_mpa": 0.10930413333417446,
+      "yield_mpa": 240,
+      "minimum_fos": 2195.7083659979294
+    },
+    {
+      "mesh_body": 17,
+      "peak_node": 486762,
+      "peak_von_mises_mpa": 0.1316942202159845,
+      "yield_mpa": 240,
+      "minimum_fos": 1822.403440381735
+    },
+    {
+      "mesh_body": 18,
+      "peak_node": 501801,
+      "peak_von_mises_mpa": 3.805329975130444,
+      "yield_mpa": 355,
+      "minimum_fos": 93.29020145955434
+    },
+    {
+      "mesh_body": 19,
+      "peak_node": 505491,
+      "peak_von_mises_mpa": 2.9744050911827236,
+      "yield_mpa": 355,
+      "minimum_fos": 119.35159775390247
+    },
+    {
+      "mesh_body": 20,
+      "peak_node": 284704,
+      "peak_von_mises_mpa": 1.9617882838788994,
+      "yield_mpa": 355,
+      "minimum_fos": 180.95734535537375
+    },
+    {
+      "mesh_body": 22,
+      "peak_node": 491299,
+      "peak_von_mises_mpa": 0.3992473411731515,
+      "yield_mpa": 503,
+      "minimum_fos": 1259.870631879428
+    }
+  ]
+}

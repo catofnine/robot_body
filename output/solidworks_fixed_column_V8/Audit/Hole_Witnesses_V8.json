@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      -205,
+      -140,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      -205,
+      -140,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      -128,
+      -140,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      -128,
+      -140,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      -43,
+      -140,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      -43,
+      -140,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      43,
+      -140,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      43,
+      -140,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      128,
+      -140,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      128,
+      -140,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      205,
+      -140,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      205,
+      -140,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      -90,
+      142,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      -90,
+      142,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      -58,
+      142,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      -58,
+      142,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      -22,
+      142,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      -22,
+      142,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      22,
+      142,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      22,
+      142,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      58,
+      142,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      58,
+      142,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "M12 pilot",
+    "xyz": [
+      90,
+      142,
+      4.02
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 5.05,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D13.5 through bore",
+    "xyz": [
+      90,
+      142,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 6.7,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "D10 H7 pilot",
+    "xyz": [
+      -100,
+      -109,
+      8
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 11.97,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D10 H7 through bore",
+    "xyz": [
+      -100,
+      -109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "D10 H7 pilot",
+    "xyz": [
+      -100,
+      109,
+      8
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 11.97,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D10 H7 through bore",
+    "xyz": [
+      -100,
+      109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "D10 H7 pilot",
+    "xyz": [
+      100,
+      -109,
+      8
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 11.97,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D10 H7 through bore",
+    "xyz": [
+      100,
+      -109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_01_Unified_Base",
+    "tag": "D10 H7 pilot",
+    "xyz": [
+      100,
+      109,
+      8
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 11.97,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "tag": "D10 H7 through bore",
+    "xyz": [
+      100,
+      109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.95,
+    "length": 15.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      -120,
+      -55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_L",
+    "tag": "M8 pilot",
+    "xyz": [
+      55,
+      -40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      -120,
+      55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_L",
+    "tag": "M8 pilot",
+    "xyz": [
+      -55,
+      -40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      -40,
+      -55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_L",
+    "tag": "M8 pilot",
+    "xyz": [
+      55,
+      40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      -40,
+      55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_L",
+    "tag": "M8 pilot",
+    "xyz": [
+      -55,
+      40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      40,
+      -55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_R",
+    "tag": "M8 pilot",
+    "xyz": [
+      -55,
+      40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      40,
+      55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_R",
+    "tag": "M8 pilot",
+    "xyz": [
+      55,
+      40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      120,
+      -55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_R",
+    "tag": "M8 pilot",
+    "xyz": [
+      -55,
+      -40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "tag": "D9 through bore",
+    "xyz": [
+      120,
+      55,
+      1320.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_02_Column_R",
+    "tag": "M8 pilot",
+    "xyz": [
+      55,
+      -40,
+      1308.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 3.35,
+    "length": 11.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      -72,
+      -161.99,
+      300
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      -72,
+      -181.99,
+      300
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      -72,
+      -161.99,
+      340
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      -72,
+      -181.99,
+      340
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      -72,
+      -161.99,
+      420
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      -72,
+      -181.99,
+      420
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      -72,
+      -161.99,
+      460
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      -72,
+      -181.99,
+      460
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      72,
+      -161.99,
+      300
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      72,
+      -181.99,
+      300
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      72,
+      -161.99,
+      340
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      72,
+      -181.99,
+      340
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      72,
+      -161.99,
+      420
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      72,
+      -181.99,
+      420
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_06_Carrier",
+    "tag": "M8 pilot",
+    "xyz": [
+      72,
+      -161.99,
+      460
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 3.35,
+    "length": 15.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "D9 through bore",
+    "xyz": [
+      72,
+      -181.99,
+      460
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 4.45,
+    "length": 19.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "XI1305 M5 pilot",
+    "xyz": [
+      -47.631397,
+      -181.99,
+      352.5
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 2.05,
+    "length": 11.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "XI1305 M5 pilot",
+    "xyz": [
+      -47.631397,
+      -181.99,
+      407.5
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 2.05,
+    "length": 11.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "XI1305 M5 pilot",
+    "xyz": [
+      47.631397,
+      -181.99,
+      352.5
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 2.05,
+    "length": 11.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "XI1305 M5 pilot",
+    "xyz": [
+      47.631397,
+      -181.99,
+      407.5
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 2.05,
+    "length": 11.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "tag": "XI1305 M5 pilot",
+    "xyz": [
+      0,
+      -181.99,
+      435
+    ],
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "radius": 2.05,
+    "length": 11.96,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -242,
+      106,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -242,
+      109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -242,
+      112,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -242,
+      155,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -242,
+      158,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -242,
+      161,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -134,
+      106,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -134,
+      109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -134,
+      112,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -134,
+      155,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -134,
+      158,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      -134,
+      161,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      134,
+      106,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      134,
+      109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      134,
+      112,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      134,
+      155,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      134,
+      158,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      134,
+      161,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      242,
+      106,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      242,
+      109,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      242,
+      112,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      242,
+      155,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      242,
+      158,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "tag": "Motor foot travel slot",
+    "xyz": [
+      242,
+      161,
+      20.01
+    ],
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "radius": 4.45,
+    "length": 7.98,
+    "mm3": 0,
+    "pass": true
+  }
+]

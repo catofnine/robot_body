@@ -1,0 +1,102 @@
+{
+  "V8_13_Unified_Flange_RevA": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_13_Unified_Flange_RevA.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -240.0000001,
+      -160.0000001,
+      19.9999999
+    ],
+    "max_mm": [
+      240.0000001,
+      160.0000001,
+      36.00000010000826
+    ],
+    "size_mm": [
+      480.0000002,
+      320.0000002,
+      16.00000020000826
+    ],
+    "volume_mm3": 1378368.4299147828
+  },
+  "V8_25_Front_Tie_Plate_380": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_25_Front_Tie_Plate_380.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -160.0000001,
+      -96.00000010000015,
+      379.9999999
+    ],
+    "max_mm": [
+      160.0000001,
+      -79.99999989999999,
+      520.0000001
+    ],
+    "size_mm": [
+      320.0000002,
+      16.00000020000016,
+      140.0000002
+    ],
+    "volume_mm3": 695837.7530429891
+  },
+  "V8_25_Front_Tie_Plate_820": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_25_Front_Tie_Plate_820.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -160.0000001,
+      -96.00000010000012,
+      819.9999999
+    ],
+    "max_mm": [
+      160.0000001,
+      -79.99999989999999,
+      960.0000001
+    ],
+    "size_mm": [
+      320.0000002,
+      16.00000020000013,
+      140.00000019999993
+    ],
+    "volume_mm3": 695837.7530429891
+  },
+  "V8_15_Outer_Gusset_SideL": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_15_Outer_Gusset_SideL.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -220.0000001,
+      -42.0000001,
+      35.9999998999901
+    ],
+    "max_mm": [
+      -159.99999989998693,
+      -31.9999999,
+      176.0000001000079
+    ],
+    "size_mm": [
+      60.00000020001306,
+      10.000000200000002,
+      140.00000020001778
+    ],
+    "volume_mm3": 15302.514380953755
+  },
+  "V8_15_Outer_Gusset_SideR": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_15_Outer_Gusset_SideR.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      159.9999999,
+      31.9999999,
+      95.19999989999899
+    ],
+    "max_mm": [
+      194.62857152858052,
+      42.0000001,
+      176.0000001000079
+    ],
+    "size_mm": [
+      34.62857162858052,
+      10.000000200000002,
+      80.80000020000891
+    ],
+    "volume_mm3": 6177.461809526557
+  }
+}

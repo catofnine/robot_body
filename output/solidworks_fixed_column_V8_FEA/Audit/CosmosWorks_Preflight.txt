@@ -1,0 +1,78 @@
+REVISION 32.0.1
+PREFLIGHT ERROR reference redirect 4101 reference redirect E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_FrontL.SLDPRT
+REVISION 32.0.1
+LOAD ADDIN 0 err=0 
+COSMOSWORKS ACTIVE DOCUMENT UNAVAILABLE 0 
+REBIND OK Parts\V8_15_Outer_Gusset_FrontR.SLDPRT
+REBIND OK Parts\V8_15_Outer_Gusset_RearL.SLDPRT
+REBIND OK Parts\V8_15_Outer_Gusset_RearR.SLDPRT
+REBIND OK Parts\V8_15_Outer_Gusset_SideL.SLDPRT
+REBIND OK Parts\V8_15_Outer_Gusset_SideR.SLDPRT
+REBIND OK Parts\V8_31_Root_Bearing_Pedestal_L.SLDPRT
+REBIND OK Parts\V8_19_Servo_Motor_L.SLDPRT
+REBIND OK Parts\V8_33_Timing_Pulley_Screw_L.SLDPRT
+REBIND OK Parts\V8_33_Timing_Pulley_Motor_L.SLDPRT
+REBIND OK Parts\V8_34_Timing_Belt_L.SLDPRT
+REBIND OK Parts\V8_35_Timing_Guard_L.SLDPRT
+REBIND OK Parts\V8_31_Root_Bearing_Pedestal_R.SLDPRT
+REBIND OK Parts\V8_19_Servo_Motor_R.SLDPRT
+REBIND OK Parts\V8_33_Timing_Pulley_Screw_R.SLDPRT
+REBIND OK Parts\V8_33_Timing_Pulley_Motor_R.SLDPRT
+REBIND OK Parts\V8_34_Timing_Belt_R.SLDPRT
+REBIND OK Parts\V8_35_Timing_Guard_R.SLDPRT
+REBIND OK Parts\V8_01_Unified_Base.SLDPRT
+REBIND OK Parts\V8_27_Top_Bridge_Plate.SLDPRT
+REBIND OK Parts\V8_25_Front_Tie_Plate_380.SLDPRT
+REBIND OK Parts\V8_25_Front_Tie_Plate_820.SLDPRT
+REBIND OK Parts\V8_26_Rear_Tie_Base.SLDPRT
+REBIND OK Parts\V8_28_Rear_Slide_Track_L.SLDPRT
+REBIND OK Parts\V8_36_POM_Wear_Strip_L1.SLDPRT
+REBIND OK Parts\V8_36_POM_Wear_Strip_L2.SLDPRT
+REBIND OK Parts\V8_28_Rear_Slide_Track_R.SLDPRT
+REBIND OK Parts\V8_36_POM_Wear_Strip_R1.SLDPRT
+REBIND OK Parts\V8_36_POM_Wear_Strip_R2.SLDPRT
+REBIND OK Parts\V8_32_Root_Motor_Mount_L.SLDPRT
+REBIND OK Parts\V8_35_Tensioner_Block_L.SLDPRT
+REBIND OK Parts\V8_38_Adjusting_Screw_L.SLDPRT
+REBIND OK Parts\V8_32_Root_Motor_Mount_R.SLDPRT
+REBIND OK Parts\V8_35_Tensioner_Block_R.SLDPRT
+REBIND OK Parts\V8_38_Adjusting_Screw_R.SLDPRT
+REBIND OK Parts\V8_03_Rail_Left.SLDPRT
+REBIND OK Parts\V8_04_Rail_Right.SLDPRT
+REBIND OK Parts\V8_05_Screw.SLDPRT
+REBIND OK Parts\V8_14_Bearing_BK15.SLDPRT
+REBIND OK Parts\V8_14_Bearing_BF15.SLDPRT
+REBIND OK Parts\V8_36_Upper_Float_Seat.SLDPRT
+REBIND OK Parts\V8_21_Poly_Buffer_Lower_Left.SLDPRT
+REBIND OK Parts\V8_21_Poly_Buffer_Lower_Right.SLDPRT
+REBIND OK Parts\V8_21_Poly_Buffer_Upper_Left.SLDPRT
+REBIND OK Parts\V8_21_Poly_Buffer_Upper_Right.SLDPRT
+REBIND OK Parts\V8_02_Column_L.SLDPRT
+REBIND OK Parts\V8_06_Carrier.SLDPRT
+REBIND OK Parts\V8_07_Block_Lower_Left.SLDPRT
+REBIND OK Parts\V8_08_Block_Upper_Left.SLDPRT
+REBIND OK Parts\V8_09_Block_Lower_Right.SLDPRT
+REBIND OK Parts\V8_10_Block_Upper_Right.SLDPRT
+REBIND OK Parts\V8_20_Fall_Arrestor_Left.SLDPRT
+REBIND OK Parts\V8_20_Fall_Arrestor_Right.SLDPRT
+REBIND OK Parts\V8_XI1305_Single.SLDPRT
+REBIND OK Parts\V8_11_Nut.SLDPRT
+REBIND OK Parts\V8_17_Nut_Bracket.SLDPRT
+REBIND OK Parts\V8_12_Torso_Interface.SLDPRT
+REBIND OK Parts\V8_02_Column_R.SLDPRT
+REBIND OK Parts\V8_29_Panel_Carriage.SLDPRT
+REBIND OK Parts\V8_30_Control_Panel.SLDPRT
+REBIND OK Parts\V8_31_Panel_Lock_Pin.SLDPRT
+REBIND OK Parts\V8_13_Unified_Flange_RevA.SLDPRT
+REFERENCES REBOUND 61
+SOURCE CONFIG V8_Arms_Highest_Panel_Top
+CARRIER V8_06_Carrier-1 z_mm=600
+CARRIER V8_06_Carrier-2 z_mm=600
+NATIVE CLONE REFS 83
+COSMOSWORKS READY existing studies=0
+IDEALIZED CORE INSTANCES 25
+IDEALIZED POSE V8_29_Panel_Carriage-1 z_mm=1150
+IDEALIZED POSE V8_06_Carrier-2 z_mm=600
+IDEALIZED POSE V8_06_Carrier-1 z_mm=600
+IDEALIZED SAVED e=0
+BRAKE ONLY SAVED

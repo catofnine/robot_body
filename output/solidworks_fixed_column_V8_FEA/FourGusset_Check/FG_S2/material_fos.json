@@ -1,0 +1,195 @@
+{
+  "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+  "source_folder": "FG_S2/Recovery",
+  "location": "FEA_Annular_Footprint",
+  "maximum_node": 774,
+  "maximum_von_mises_mpa": 28.761418665221907,
+  "minimum_fos_steel": 62.261108125217774,
+  "minimum_fos_aluminum": 326.82806206764974,
+  "mesh_bodies": [
+    {
+      "part": "V8_15_Outer_Gusset_FrontL",
+      "mesh_body": 1,
+      "peak_node": 459248,
+      "peak_von_mises_mpa": 3.7909384743366212,
+      "yield_mpa": 355,
+      "minimum_fos": 93.6443580931821
+    },
+    {
+      "part": "V8_15_Outer_Gusset_FrontR",
+      "mesh_body": 2,
+      "peak_node": 459982,
+      "peak_von_mises_mpa": 4.178792079763636,
+      "yield_mpa": 355,
+      "minimum_fos": 84.95277899064071
+    },
+    {
+      "part": "V8_15_Outer_Gusset_RearL",
+      "mesh_body": 3,
+      "peak_node": 460724,
+      "peak_von_mises_mpa": 2.323530808179925,
+      "yield_mpa": 355,
+      "minimum_fos": 152.78471830467342
+    },
+    {
+      "part": "V8_15_Outer_Gusset_RearR",
+      "mesh_body": 4,
+      "peak_node": 461469,
+      "peak_von_mises_mpa": 2.3446783012495405,
+      "yield_mpa": 355,
+      "minimum_fos": 151.4066982284142
+    },
+    {
+      "part": "V8_31_Root_Bearing_Pedestal_L",
+      "mesh_body": 5,
+      "peak_node": 569189,
+      "peak_von_mises_mpa": 3.087347029291543,
+      "yield_mpa": 355,
+      "minimum_fos": 114.9854540587432
+    },
+    {
+      "part": "V8_31_Root_Bearing_Pedestal_R",
+      "mesh_body": 6,
+      "peak_node": 571357,
+      "peak_von_mises_mpa": 2.9701749472907175,
+      "yield_mpa": 355,
+      "minimum_fos": 119.52157913250791
+    },
+    {
+      "part": "V8_01_Unified_Base",
+      "mesh_body": 7,
+      "peak_node": 22554,
+      "peak_von_mises_mpa": 4.161977130283371,
+      "yield_mpa": 355,
+      "minimum_fos": 85.29599968653109
+    },
+    {
+      "part": "V8_13_Unified_Flange_RevA",
+      "mesh_body": 8,
+      "peak_node": 442440,
+      "peak_von_mises_mpa": 5.701793795350286,
+      "yield_mpa": 355,
+      "minimum_fos": 62.261108125217774
+    },
+    {
+      "part": "V8_27_Top_Bridge_Plate",
+      "mesh_body": 9,
+      "peak_node": 536216,
+      "peak_von_mises_mpa": 0.03634810038835118,
+      "yield_mpa": 355,
+      "minimum_fos": 9766.67270660918
+    },
+    {
+      "part": "V8_25_Front_Tie_Plate_380",
+      "mesh_body": 10,
+      "peak_node": 464536,
+      "peak_von_mises_mpa": 1.602588236376944,
+      "yield_mpa": 355,
+      "minimum_fos": 221.51666406997177
+    },
+    {
+      "part": "V8_25_Front_Tie_Plate_820",
+      "mesh_body": 11,
+      "peak_node": 477896,
+      "peak_von_mises_mpa": 0.7546641723168993,
+      "yield_mpa": 355,
+      "minimum_fos": 470.40791523216507
+    },
+    {
+      "part": "V8_26_Rear_Tie_Base",
+      "mesh_body": 12,
+      "peak_node": 495836,
+      "peak_von_mises_mpa": 0.8392795795921212,
+      "yield_mpa": 355,
+      "minimum_fos": 422.98181515690555
+    },
+    {
+      "part": "V8_28_Rear_Slide_Track_L",
+      "mesh_body": 13,
+      "peak_node": 548211,
+      "peak_von_mises_mpa": 0.15658192464036738,
+      "yield_mpa": 240,
+      "minimum_fos": 1532.743964868389
+    },
+    {
+      "part": "V8_28_Rear_Slide_Track_R",
+      "mesh_body": 14,
+      "peak_node": 556914,
+      "peak_von_mises_mpa": 0.21186751547438396,
+      "yield_mpa": 240,
+      "minimum_fos": 1132.7833786252024
+    },
+    {
+      "part": "V8_32_Root_Motor_Mount_L",
+      "mesh_body": 15,
+      "peak_node": 573888,
+      "peak_von_mises_mpa": 3.137108303284218,
+      "yield_mpa": 355,
+      "minimum_fos": 113.16153784947521
+    },
+    {
+      "part": "V8_32_Root_Motor_Mount_R",
+      "mesh_body": 16,
+      "peak_node": 577578,
+      "peak_von_mises_mpa": 2.439551874816173,
+      "yield_mpa": 355,
+      "minimum_fos": 145.51852890062042
+    },
+    {
+      "part": "V8_02_Column_L",
+      "mesh_body": 17,
+      "peak_node": 114583,
+      "peak_von_mises_mpa": 3.780629445684593,
+      "yield_mpa": 355,
+      "minimum_fos": 93.89970773391067
+    },
+    {
+      "part": "V8_06_Carrier",
+      "mesh_body": 18,
+      "peak_node": 370299,
+      "peak_von_mises_mpa": 1.4645895559613933,
+      "yield_mpa": 503,
+      "minimum_fos": 343.44093056830394
+    },
+    {
+      "part": "V8_12_Torso_Interface",
+      "mesh_body": 19,
+      "peak_node": 411702,
+      "peak_von_mises_mpa": 1.0167434417434662,
+      "yield_mpa": 503,
+      "minimum_fos": 494.7167390993721
+    },
+    {
+      "part": "V8_02_Column_R",
+      "mesh_body": 20,
+      "peak_node": 268771,
+      "peak_von_mises_mpa": 3.999792831014292,
+      "yield_mpa": 355,
+      "minimum_fos": 88.754596799949
+    },
+    {
+      "part": "V8_06_Carrier",
+      "mesh_body": 21,
+      "peak_node": 388207,
+      "peak_von_mises_mpa": 1.5390355308470562,
+      "yield_mpa": 503,
+      "minimum_fos": 326.82806206764974
+    },
+    {
+      "part": "V8_12_Torso_Interface",
+      "mesh_body": 22,
+      "peak_node": 426258,
+      "peak_von_mises_mpa": 0.9880147911237402,
+      "yield_mpa": 503,
+      "minimum_fos": 509.10169009504597
+    },
+    {
+      "part": "V8_29_Panel_Carriage",
+      "mesh_body": 23,
+      "peak_node": 563386,
+      "peak_von_mises_mpa": 0.5152516374399624,
+      "yield_mpa": 503,
+      "minimum_fos": 976.2220310432493
+    }
+  ]
+}

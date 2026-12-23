@@ -1,0 +1,524 @@
+[
+  {
+    "id": "V7_02_Column",
+    "partNumber": "S355NH 160x160x10 L1300",
+    "brand": "EN 10210",
+    "spec": "18 x 1.30 nut sweep relief Z349-968",
+    "qty": 2,
+    "moving": false,
+    "status": "Modified; verify minimum wall and fatigue",
+    "bounds": [
+      -80.00000015,
+      -115.00000015,
+      19.99999984999993,
+      80.00000015,
+      80.00000015,
+      1320.00000015
+    ],
+    "volume": 10365299.36660437
+  },
+  {
+    "id": "V7_13_Unified_Flange",
+    "partNumber": "V7-13",
+    "brand": "Q355B",
+    "spec": "V6 with shallow belt trench and through pockets at feet",
+    "qty": 1,
+    "moving": false,
+    "status": "Flange edge/sockets and anchoring require redesign review",
+    "bounds": [
+      -240.00000015,
+      -160.00000015,
+      19.99999985,
+      240.00000015,
+      160.00000015,
+      36.00000015
+    ],
+    "volume": 1445782.0755509285
+  },
+  {
+    "id": "V7_15_Outer_Gusset_SideL",
+    "partNumber": "V7-15",
+    "brand": "Q355B",
+    "spec": "Root-drive cope relief; verify revised toe support",
+    "qty": 1,
+    "moving": false,
+    "status": "Check weld and retain support at trial assembly",
+    "bounds": [
+      -220.00000015,
+      -42.00000015,
+      35.99999985,
+      -159.99999984998692,
+      -31.99999985,
+      176.0000001500079
+    ],
+    "volume": 15302.514380953295
+  },
+  {
+    "id": "V7_15_Outer_Gusset_SideR",
+    "partNumber": "V7-15",
+    "brand": "Q355B",
+    "spec": "Root-drive cope relief; verify revised toe support",
+    "qty": 1,
+    "moving": false,
+    "status": "Check weld and retain support at trial assembly",
+    "bounds": [
+      159.99999985,
+      31.99999985,
+      95.19999984999998,
+      194.62857157858065,
+      42.00000015,
+      176.0000001500079
+    ],
+    "volume": 6177.461809526952
+  },
+  {
+    "id": "V7_27_Top_Bridge_Plate",
+    "partNumber": "V7-27",
+    "brand": "Q355B",
+    "spec": "340x180x20; grid 4x2 P80x60; D6.8 blind pilots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -170.0000001,
+      -90.0000001,
+      1319.9999999,
+      170.0000001,
+      90.0000001,
+      1340.0000001
+    ],
+    "volume": 1219932.5171595437
+  },
+  {
+    "id": "V7_05_Screw",
+    "partNumber": "R20-10 custom L1262",
+    "brand": "HIWIN candidate",
+    "spec": "Z30-1292; D12 lower pulley land; D15 bearing journals",
+    "qty": 2,
+    "moving": false,
+    "status": "End drawing and full active thread length require supplier confirmation",
+    "bounds": [
+      -10.0000001,
+      -118.0000001,
+      29.9999999,
+      10.0000001,
+      -97.9999999,
+      1292.0000001
+    ],
+    "volume": 382297.26842268836
+  },
+  {
+    "id": "V7_11_Nut",
+    "partNumber": "R20-10K4-FSCEW",
+    "brand": "HIWIN",
+    "spec": "D36/D58, shifted 2 mm",
+    "qty": 2,
+    "moving": true,
+    "status": "Supplier envelope",
+    "bounds": [
+      -29.0000001,
+      -137.0000001,
+      350.9999999,
+      29.0000001,
+      -78.9999999,
+      409.0000001
+    ],
+    "volume": 55265.861236375655
+  },
+  {
+    "id": "V7_17_Nut_Bracket",
+    "partNumber": "V7-17",
+    "brand": "Q355B",
+    "spec": "R20 centered on +/-188; carrier face preserved",
+    "qty": 2,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      -32.00000015,
+      -142.00000015,
+      360.99999985,
+      32.00000015,
+      -78.99999985,
+      408.00000015
+    ],
+    "volume": 17175.286452988206
+  },
+  {
+    "id": "V7_14_Bearing_BK15",
+    "partNumber": "BK15",
+    "brand": "Supplier TBD",
+    "spec": "70x60x30; lower fixed; Z65-95",
+    "qty": 2,
+    "moving": false,
+    "status": "Envelope / confirm thrust and preload",
+    "bounds": [
+      -35.0000001,
+      -140.0000001,
+      64.9999999,
+      35.0000001,
+      -79.9999999,
+      95.0000001
+    ],
+    "volume": 120627.64094291245
+  },
+  {
+    "id": "V7_14_Bearing_BF15",
+    "partNumber": "BF15",
+    "brand": "Supplier TBD",
+    "spec": "70x60x22; upper floating; Z1265-1287",
+    "qty": 2,
+    "moving": false,
+    "status": "Envelope / confirm float and retention",
+    "bounds": [
+      -35.0000001,
+      -140.0000001,
+      1264.9999999,
+      35.0000001,
+      -79.9999999,
+      1287.0000001
+    ],
+    "volume": 88460.27002480246
+  },
+  {
+    "id": "V7_36_Upper_Float_Seat",
+    "partNumber": "V7-36",
+    "brand": "Q355B",
+    "spec": "Upper bearing cap bracket; hollow D18",
+    "qty": 2,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -36.0000001,
+      -142.0000001,
+      1286.9999999,
+      36.0000001,
+      -79.9999999,
+      1303.0000001
+    ],
+    "volume": 67352.49592094764
+  },
+  {
+    "id": "V7_21_Poly_Buffer_Lower_Left",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI candidate",
+    "spec": "D20x20 envelope",
+    "qty": 2,
+    "moving": false,
+    "status": "Legacy placeholder / retest sizing",
+    "bounds": [
+      -34.0000001,
+      -118.0000001,
+      94.9999999,
+      -13.9999999,
+      -97.9999999,
+      115.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V7_21_Poly_Buffer_Lower_Right",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI candidate",
+    "spec": "D20x20 envelope",
+    "qty": 2,
+    "moving": false,
+    "status": "Legacy placeholder / retest sizing",
+    "bounds": [
+      13.9999999,
+      -118.0000001,
+      94.9999999,
+      34.0000001,
+      -97.9999999,
+      115.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V7_21_Poly_Buffer_Upper_Left",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI candidate",
+    "spec": "D20x20 envelope",
+    "qty": 2,
+    "moving": false,
+    "status": "Legacy placeholder / retest sizing",
+    "bounds": [
+      -34.0000001,
+      -118.0000001,
+      1244.9999999,
+      -13.9999999,
+      -97.9999999,
+      1265.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V7_21_Poly_Buffer_Upper_Right",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI candidate",
+    "spec": "D20x20 envelope",
+    "qty": 2,
+    "moving": false,
+    "status": "Legacy placeholder / retest sizing",
+    "bounds": [
+      13.9999999,
+      -118.0000001,
+      1244.9999999,
+      34.0000001,
+      -97.9999999,
+      1265.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V7_31_Root_Bearing_Pedestal_L",
+    "partNumber": "V7-31",
+    "brand": "Q355B",
+    "spec": "45 mm portal; Y belt passage under top plate",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -228.0000001,
+      -37.0000001,
+      19.9999999,
+      -159.9999999,
+      32.0000001,
+      65.0000001
+    ],
+    "volume": 70001.50468193942
+  },
+  {
+    "id": "V7_32_Root_Motor_Mount_L",
+    "partNumber": "V7-32",
+    "brand": "Q355B",
+    "spec": "Z20-65; relieved D70 pilot and 4 slotted D6.6; Y +/-3",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -234.00000015,
+      85.99999985,
+      19.99999985,
+      -141.99999985,
+      178.00000015,
+      65.00000015
+    ],
+    "volume": 118276.162231394
+  },
+  {
+    "id": "V7_19_Servo_Motor_L",
+    "partNumber": "ECM-B3M-C20807RS1",
+    "brand": "Delta",
+    "spec": "Root inverted 80 square; shaft D19; connector omitted",
+    "qty": 1,
+    "moving": false,
+    "status": "RS1 as specified; no holding brake; release pending",
+    "bounds": [
+      -228.0000001,
+      91.9999999,
+      29.9999999,
+      -147.9999999,
+      172.0000001,
+      213.3000001
+    ],
+    "volume": 959043.5057945269
+  },
+  {
+    "id": "V7_33_Timing_Pulley_Screw_L",
+    "partNumber": "30-5M-15 Screw",
+    "brand": "Supplier TBD",
+    "spec": "OD46.6 x22; bore 12.1; teeth simplified",
+    "qty": 1,
+    "moving": false,
+    "status": "Confirm fit/key/overhung load",
+    "bounds": [
+      -211.3000001,
+      -23.300000100000002,
+      31.9999999,
+      -164.6999999,
+      23.300000100000002,
+      54.0000001
+    ],
+    "volume": 34992.07999329554
+  },
+  {
+    "id": "V7_33_Timing_Pulley_Motor_L",
+    "partNumber": "30-5M-15 Motor",
+    "brand": "Supplier TBD",
+    "spec": "OD46.6 x22; bore 19.1; teeth simplified",
+    "qty": 1,
+    "moving": false,
+    "status": "Confirm fit/key/overhung load",
+    "bounds": [
+      -211.3000001,
+      108.69999990000001,
+      31.9999999,
+      -164.6999999,
+      155.3000001,
+      54.0000001
+    ],
+    "volume": 31218.39889780348
+  },
+  {
+    "id": "V7_34_Timing_Belt_L",
+    "partNumber": "415-5M-15",
+    "brand": "Gates candidate",
+    "spec": "83 teeth; fit envelope at C132; set C132.5 at ideal pitch",
+    "qty": 1,
+    "moving": false,
+    "status": "No tooth/pretension simulation",
+    "bounds": [
+      -214.00000015,
+      -26.00000015,
+      35.49999985,
+      -161.99999985,
+      158.00000015,
+      50.50000015
+    ],
+    "volume": 16656.74449882254
+  },
+  {
+    "id": "V7_35_Timing_Guard_L",
+    "partNumber": "V7-35",
+    "brand": "Sheet steel candidate",
+    "spec": "Midspan removable cover envelope",
+    "qty": 1,
+    "moving": false,
+    "status": "End shielding and fastener details open",
+    "bounds": [
+      -217.00000015,
+      38.99999985,
+      37.99999985,
+      -160.19999984999998,
+      97.00000015,
+      53.00000015
+    ],
+    "volume": 8839.200000000004
+  },
+  {
+    "id": "V7_31_Root_Bearing_Pedestal_R",
+    "partNumber": "V7-31",
+    "brand": "Q355B",
+    "spec": "45 mm portal; Y belt passage under top plate",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      159.9999999,
+      -37.0000001,
+      19.9999999,
+      228.0000001,
+      32.0000001,
+      65.0000001
+    ],
+    "volume": 70001.50468193942
+  },
+  {
+    "id": "V7_32_Root_Motor_Mount_R",
+    "partNumber": "V7-32",
+    "brand": "Q355B",
+    "spec": "Z20-65; relieved D70 pilot and 4 slotted D6.6; Y +/-3",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      141.99999985,
+      85.99999985,
+      19.99999985,
+      234.00000015,
+      178.00000015,
+      65.00000015
+    ],
+    "volume": 118276.162231394
+  },
+  {
+    "id": "V7_19_Servo_Motor_R",
+    "partNumber": "ECM-B3M-C20807RS1",
+    "brand": "Delta",
+    "spec": "Root inverted 80 square; shaft D19; connector omitted",
+    "qty": 1,
+    "moving": false,
+    "status": "RS1 as specified; no holding brake; release pending",
+    "bounds": [
+      147.9999999,
+      91.9999999,
+      29.9999999,
+      228.0000001,
+      172.0000001,
+      213.3000001
+    ],
+    "volume": 959043.5057945269
+  },
+  {
+    "id": "V7_33_Timing_Pulley_Screw_R",
+    "partNumber": "30-5M-15 Screw",
+    "brand": "Supplier TBD",
+    "spec": "OD46.6 x22; bore 12.1; teeth simplified",
+    "qty": 1,
+    "moving": false,
+    "status": "Confirm fit/key/overhung load",
+    "bounds": [
+      164.6999999,
+      -23.300000100000002,
+      31.9999999,
+      211.3000001,
+      23.300000100000002,
+      54.0000001
+    ],
+    "volume": 34992.07999329554
+  },
+  {
+    "id": "V7_33_Timing_Pulley_Motor_R",
+    "partNumber": "30-5M-15 Motor",
+    "brand": "Supplier TBD",
+    "spec": "OD46.6 x22; bore 19.1; teeth simplified",
+    "qty": 1,
+    "moving": false,
+    "status": "Confirm fit/key/overhung load",
+    "bounds": [
+      164.6999999,
+      108.69999990000001,
+      31.9999999,
+      211.3000001,
+      155.3000001,
+      54.0000001
+    ],
+    "volume": 31218.39889780348
+  },
+  {
+    "id": "V7_34_Timing_Belt_R",
+    "partNumber": "415-5M-15",
+    "brand": "Gates candidate",
+    "spec": "83 teeth; fit envelope at C132; set C132.5 at ideal pitch",
+    "qty": 1,
+    "moving": false,
+    "status": "No tooth/pretension simulation",
+    "bounds": [
+      161.99999985,
+      -26.00000015,
+      35.49999985,
+      214.00000015,
+      158.00000015,
+      50.50000015
+    ],
+    "volume": 16656.744498822547
+  },
+  {
+    "id": "V7_35_Timing_Guard_R",
+    "partNumber": "V7-35",
+    "brand": "Sheet steel candidate",
+    "spec": "Midspan removable cover envelope",
+    "qty": 1,
+    "moving": false,
+    "status": "End shielding and fastener details open",
+    "bounds": [
+      160.19999984999998,
+      38.99999985,
+      37.99999985,
+      217.00000015,
+      97.00000015,
+      53.00000015
+    ],
+    "volume": 8839.200000000008
+  }
+]

@@ -1,0 +1,188 @@
+V6 验证原始读回 · 2026-12-08
+SolidWorks 2024 SP0.1 (32.0.1)
+
+V5 native baseline: 38 matching native files
+V5 full manifest exception before V6: V5NativeRunner.swp; excluded from derivation
+V6 copied part files: 24
+Historical comparison baseline: 332 files; writable in preflight: 216
+Historical files compared: 332; differences: 0
+
+OCCT B-rep STEP 静态检查
+V6_Arms_Lowest_Panel_Mid L=0 R=0 Panel=900 LockPin=True count=0
+V6_Arms_Middle_Panel_Mid L=300 R=300 Panel=900 LockPin=True count=0
+V6_Arms_Highest_Panel_Top L=600 R=600 Panel=1150 LockPin=True count=0
+V6_Interactive_Travel L=300 R=300 Panel=900 LockPin=False count=0
+asymmetric_low_high_panel_min L=0 R=600 Panel=650 LockPin=False count=0
+asymmetric_high_low_panel_max L=600 R=0 Panel=1150 LockPin=False count=0
+
+连续行程扫掠包围盒保守下界 (mm)
+arms_front: 35.627 (V6_20_Fall_Arrestor_Left:R / V6_25_Front_Tie_Plate_380)
+arms_track: 75.000 (V6_17_Nut_Bracket:L / V6_28_Rear_Slide_Track_L)
+arms_gussets: 9.220 (V6_06_Carrier:L / V6_15_Outer_Gusset_SideL_Final)
+arms_bridge: 131.668 (V6_XI1305_Single:L / V6_27_Top_Bridge_Plate)
+panel_motor_coupling: 97.542 (V6_30_Control_Panel / V6_18_Motor_Mount:L)
+panel_rear_gussets: 383.531 (V6_30_Control_Panel / V6_15_Outer_Gusset_RearL)
+Slide block lower face Z196.25 - outer gusset top Z176 = 20.25 mm.
+XI1305 compound is read and used as supplied. OCCT aggregate isValid does not pass; source arm recurses as native multibody.
+
+SolidWorks 执行记录（含早期调试过程，最终记录从 CHECKPOINT 开始）
+REVISION 32.0.1
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V6_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Lowest_Panel_Mid
+INTERFERENCE V6_Arms_Lowest_Panel_Mid 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+POSITION V6_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Middle_Panel_Mid
+INTERFERENCE V6_Arms_Middle_Panel_Mid 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+SCREEN Front_V6
+SCREEN Side_V6
+SCREEN Top_V6
+SCREEN Isometric_V6
+POSITION V6_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V6_Arms_Highest_Panel_Top
+INTERFERENCE V6_Arms_Highest_Panel_Top 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+SCREEN Rear_Panel_V6
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V6_Interactive_Travel group=0 z_mm=300
+POSITION V6_Interactive_Travel group=1 z_mm=300
+POSITION V6_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V6_Interactive_Travel
+INTERFERENCE V6_Interactive_Travel 2
+CLASH 16501.3333333393 V6_15_Outer_Gusset_SideR-1 V6_02_Column-2
+CLASH 16501.3333333386 V6_15_Outer_Gusset_SideL-1 V6_02_Column-1
+FINAL SAVE e=0 w=0
+REPLACED V6_15_Outer_Gusset_SideL
+REPLACED V6_15_Outer_Gusset_SideR
+FINAL REBUILD V6_Arms_Lowest_Panel_Mid result=True needs=0
+POSITION V6_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Lowest_Panel_Mid
+INTERFERENCE V6_Arms_Lowest_Panel_Mid 2
+CLASH 153.948737863774 V6_15_Outer_Gusset_SideR_Coped-1 V6_21_Poly_Buffer_Lower_Right-2
+CLASH 153.948737863771 V6_15_Outer_Gusset_SideL_Coped-1 V6_21_Poly_Buffer_Lower_Right-1
+FINAL REBUILD V6_Arms_Middle_Panel_Mid result=True needs=0
+POSITION V6_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Middle_Panel_Mid
+INTERFERENCE V6_Arms_Middle_Panel_Mid 2
+CLASH 153.948737863774 V6_15_Outer_Gusset_SideR_Coped-1 V6_21_Poly_Buffer_Lower_Right-2
+CLASH 153.948737863771 V6_15_Outer_Gusset_SideL_Coped-1 V6_21_Poly_Buffer_Lower_Right-1
+SCREEN Front_V6
+SCREEN Side_V6
+SCREEN Top_V6
+SCREEN Isometric_V6
+FINAL REBUILD V6_Arms_Highest_Panel_Top result=True needs=0
+POSITION V6_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V6_Arms_Highest_Panel_Top
+INTERFERENCE V6_Arms_Highest_Panel_Top 2
+CLASH 153.948737863774 V6_15_Outer_Gusset_SideR_Coped-1 V6_21_Poly_Buffer_Lower_Right-2
+CLASH 153.948737863771 V6_15_Outer_Gusset_SideL_Coped-1 V6_21_Poly_Buffer_Lower_Right-1
+SCREEN Rear_Panel_V6
+SCREEN Rear_Slot_Detail_V6
+REPLACED V6_15_Outer_Gusset_SideL
+REPLACED V6_15_Outer_Gusset_SideR
+CHECKPOINT after replacements e=0
+FINAL REBUILD V6_Arms_Lowest_Panel_Mid result=True needs=0
+POSITION V6_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V6_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Lowest_Panel_Mid
+INTERFERENCE V6_Arms_Lowest_Panel_Mid 0
+FINAL REBUILD V6_Arms_Middle_Panel_Mid result=True needs=0
+POSITION V6_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V6_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V6_Arms_Middle_Panel_Mid
+INTERFERENCE V6_Arms_Middle_Panel_Mid 0
+SCREEN Front_V6
+SCREEN Side_V6
+SCREEN Top_V6
+SCREEN Isometric_V6
+FINAL REBUILD V6_Arms_Highest_Panel_Top result=True needs=0
+POSITION V6_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V6_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V6_Arms_Highest_Panel_Top
+INTERFERENCE V6_Arms_Highest_Panel_Top 0
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+FINAL REBUILD V6_Interactive_Travel result=True needs=0
+POSITION V6_Interactive_Travel group=0 z_mm=300
+POSITION V6_Interactive_Travel group=1 z_mm=300
+POSITION V6_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V6_Interactive_Travel
+INTERFERENCE V6_Interactive_Travel 0
+CORRECTED FINAL SAVE e=0 w=0
+SCREEN Rear_Panel_V6
+SCREEN Rear_Slot_Detail_V6
+MATERIAL V6_01_Unified_Base AISI 1020
+MATERIAL V6_13_Unified_Flange AISI 1020
+MATERIAL V6_15_Outer_Gusset_FrontL AISI 1020
+MATERIAL V6_15_Outer_Gusset_FrontR AISI 1020
+MATERIAL V6_15_Outer_Gusset_RearL AISI 1020
+MATERIAL V6_15_Outer_Gusset_RearR AISI 1020
+MATERIAL V6_15_Outer_Gusset_SideL_Final AISI 1020
+MATERIAL V6_15_Outer_Gusset_SideR_Final AISI 1020
+MATERIAL V6_25_Front_Tie_Plate_380 AISI 1020
+MATERIAL V6_25_Front_Tie_Plate_820 AISI 1020
+MATERIAL V6_26_Rear_Tie_Base AISI 1020
+MATERIAL V6_27_Top_Bridge_Plate AISI 1020
+MATERIAL V6_28_Rear_Slide_Track_L 6061-T6 (SS)
+MATERIAL V6_28_Rear_Slide_Track_R 6061-T6 (SS)
+MATERIAL V6_29_Panel_Carriage 7075-T6 (SN)
+PROBE ERROR 70 �ܾ���Ȩ��
+PROBE SOLVE group=0 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=0 target_mm=200 actual_mm=200 result=True
+PROBE SOLVE group=0 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE SOLVE group=0 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=0 target_mm=610 actual_mm=610 result=True
+PROBE SOLVE group=1 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=1 target_mm=200 actual_mm=200 result=True
+PROBE SOLVE group=1 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE SOLVE group=1 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DRAG group=1 target_mm=610 actual_mm=610 result=True
+PROBE SOLVE group=2 target_mm=800 before_mm=900 actual_mm=900 result=True
+PROBE DRAG group=2 target_mm=800 actual_mm=800 result=True
+PROBE SOLVE group=2 target_mm=640 before_mm=800 actual_mm=900 result=True
+PROBE SOLVE group=2 target_mm=1160 before_mm=900 actual_mm=900 result=True
+PROBE DRAG group=2 target_mm=1160 actual_mm=1160 result=True
+PROBE CLOSED WITHOUT SAVE
+PROBE DEFAULT SOLVE group=0 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=0 target_mm=200 actual_mm=200 result=True
+PROBE DEFAULT SOLVE group=0 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE DEFAULT SOLVE group=0 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=0 target_mm=610 actual_mm=610 result=True
+PROBE DEFAULT SOLVE group=1 target_mm=200 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=1 target_mm=200 actual_mm=200 result=True
+PROBE DEFAULT SOLVE group=1 target_mm=-10 before_mm=200 actual_mm=300 result=True
+PROBE DEFAULT SOLVE group=1 target_mm=610 before_mm=300 actual_mm=300 result=True
+PROBE DEFAULT DRAG group=1 target_mm=610 actual_mm=610 result=True
+PROBE DEFAULT SOLVE group=2 target_mm=800 before_mm=900 actual_mm=900 result=True
+PROBE DEFAULT DRAG group=2 target_mm=800 actual_mm=800 result=True
+PROBE DEFAULT SOLVE group=2 target_mm=640 before_mm=800 actual_mm=900 result=True
+PROBE DEFAULT SOLVE group=2 target_mm=1160 before_mm=900 actual_mm=900 result=True
+PROBE DEFAULT DRAG group=2 target_mm=1160 actual_mm=1160 result=True
+SCREEN Rear_Panel_V6
+SCREEN Rear_Slot_Detail_V6 selection zoom
+PROBE CLOSED WITHOUT SAVE

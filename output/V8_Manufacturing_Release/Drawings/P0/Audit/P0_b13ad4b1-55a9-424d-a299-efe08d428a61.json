@@ -1,0 +1,21 @@
+{
+  "request": {
+    "id": "b13ad4b1-55a9-424d-a299-efe08d428a61",
+    "operation": "run_macro",
+    "macro": "McpBridgeDispatcher.swp",
+    "module": "P0Bridge",
+    "procedure": "DrawParts",
+    "state": "queued",
+    "trigger_log": "parent: starting Win32 trigger\nchild: entered trigger\n0.021s SolidWorks inbox listener active, skipping keyboard input",
+    "task_file": "E:\\research\\robot_body\\mcp_server\\mcp_bridge\\inbox\\task.json",
+    "sendkeys": "^m"
+  },
+  "result": {
+    "id": "b13ad4b1-55a9-424d-a299-efe08d428a61",
+    "operation": "run_macro",
+    "state": "ok",
+    "listener": "P0Bridge",
+    "document_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\Parts_4G\\V8_27_Top_Bridge_Plate.SLDPRT",
+    "phase": "Render completed"
+  }
+}

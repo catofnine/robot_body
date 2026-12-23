@@ -1,0 +1,510 @@
+V4 MODULAR ASSEMBLY AUDIT
+Historical audit PASS. 91 file hashes, last-write timestamps and read-only flags match. CAD_V2_1 manifest 17/17.
+V4 isolation audit PASS. V3 source baseline unchanged for all 41 files, including 24 native CAD files. The xArm source STEP is unchanged.
+
+V4 MODULAR 2026/12/3 15:11:18 API 32.0.1
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Parts\V4_12_Torso_Interface.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+rebuild force=True edit=True needs=False
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+V4_TOOL_END_PLANE mm xyz=-28.8845771941973,138.523895119033,-202.047049666506 area_mm2=1786.18378312605
+All assembly references point to V4 Parts
+V4 MODULAR 2026/12/3 15:15:19 API 32.0.1
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+V4_TOOL_END_PLANE mm xyz=-28.8845771941973,138.523895119033,-202.047049666506 area_mm2=1786.18378312605
+All assembly references point to V4 Parts
+locate mother
+located mother V4_12_Torso_Interface-1
+mother Z 0.68
+V4 MODULAR 2026/12/3 15:18:42 API 32.0.1
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+V4_TOOL_END_PLANE mm xyz=-28.8845771941973,138.523895119033,-202.047049666506 area_mm2=1786.18378312605
+All assembly references point to V4 Parts
+locate mother
+located mother V4_12_Torso_Interface-1
+mother Z 0.68
+initialize mode map
+mode map ready
+create vertical transform
+install Modular_Single_Backplate
+added V4_22_Single_Arm_Adapter
+Mate Modular_Single_Backplate
+install Modular_Dual_Backplate
+added V4_23_Dual_Arm_Torso_Adapter
+Mate Modular_Dual_Backplate
+install Modular_Single_Seat
+added V4_26_Single_Arm_Shelf
+Mate Modular_Single_Seat
+install Modular_Dual_Seat
+added V4_27_Dual_Arm_Shelf
+Mate Modular_Dual_Seat
+V4 MODULAR 2026/12/3 15:22:38 API 32.0.1
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+V4_TOOL_END_PLANE mm xyz=-28.8845771941973,138.523895119033,-202.047049666506 area_mm2=1786.18378312605
+All assembly references point to V4 Parts
+locate mother
+located mother V4_12_Torso_Interface-1
+mother Z 0.68
+initialize mode map
+mode map ready
+create vertical transform
+install Modular_Single_Backplate
+added V4_22_Single_Arm_Adapter
+Mate Modular_Single_Backplate
+install Modular_Dual_Backplate
+added V4_23_Dual_Arm_Torso_Adapter
+Mate Modular_Dual_Backplate
+install Modular_Single_Seat
+added V4_26_Single_Arm_Shelf
+Mate Modular_Single_Seat
+install Modular_Dual_Seat
+added V4_27_Dual_Arm_Shelf
+Mate Modular_Dual_Seat
+install Modular_Arm_Single
+added V4_24_xArm7_XS1305
+Mate Modular_Arm_Single
+install Modular_Payload_Single
+added V4_25_End_Load_3p5kg
+Mate Modular_Payload_Single
+install Modular_Arm_DualLeft
+added V4_24_xArm7_XS1305
+Mate Modular_Arm_DualLeft
+install Modular_Payload_DualLeft
+added V4_25_End_Load_3p5kg
+Mate Modular_Payload_DualLeft
+install Modular_Arm_DualRight
+added V4_24_xArm7_XS1305
+Mate Modular_Arm_DualRight
+install Modular_Payload_DualRight
+added V4_25_End_Load_3p5kg
+Mate Modular_Payload_DualRight
+V4 MODULAR ERROR single column modes 4101 configuration state V4_Lowest V4_23_Dual_Arm_Torso_Adapter-1 code 2
+V4 MODULAR 2026/12/3 15:25:12 API 32.0.1
+XARM MOUNT DATUM mm -28.8845024635884,17.6576317446815,4.02183075413902
+V4_TOOL_END_PLANE mm xyz=-28.8845771941973,138.523895119033,-202.047049666506 area_mm2=1786.18378312605
+All assembly references point to V4 Parts
+locate mother
+located mother V4_12_Torso_Interface-1
+mother Z 0.68
+initialize mode map
+mode map ready
+create vertical transform
+install Modular_Single_Backplate
+added V4_22_Single_Arm_Adapter
+Mate Modular_Single_Backplate
+install Modular_Dual_Backplate
+added V4_23_Dual_Arm_Torso_Adapter
+Mate Modular_Dual_Backplate
+install Modular_Single_Seat
+added V4_26_Single_Arm_Shelf
+Mate Modular_Single_Seat
+install Modular_Dual_Seat
+added V4_27_Dual_Arm_Shelf
+Mate Modular_Dual_Seat
+install Modular_Arm_Single
+added V4_24_xArm7_XS1305
+Mate Modular_Arm_Single
+install Modular_Payload_Single
+added V4_25_End_Load_3p5kg
+Mate Modular_Payload_Single
+install Modular_Arm_DualLeft
+added V4_24_xArm7_XS1305
+Mate Modular_Arm_DualLeft
+install Modular_Payload_DualLeft
+added V4_25_End_Load_3p5kg
+Mate Modular_Payload_DualLeft
+install Modular_Arm_DualRight
+added V4_24_xArm7_XS1305
+Mate Modular_Arm_DualRight
+install Modular_Payload_DualRight
+added V4_25_End_Load_3p5kg
+Mate Modular_Payload_DualRight
+V4 MODE SET V4_Lowest V4_22_Single_Arm_Adapter-1 target=2 result=2
+V4 MODE SET V4_Lowest V4_23_Dual_Arm_Torso_Adapter-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_26_Single_Arm_Shelf-1 target=2 result=2
+V4 MODE SET V4_Lowest V4_27_Dual_Arm_Shelf-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-3 target=2 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-3 target=2 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-4 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-4 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-5 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-5 target=0 result=2
+V4 MODE SET V4_Lowest V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE READBACK V4_Lowest V4_22_Single_Arm_Adapter-1 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_23_Dual_Arm_Torso_Adapter-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_26_Single_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_27_Dual_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-3 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-3 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-4 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-4 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-5 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-5 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-2 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG V4_Lowest slide_mm=0.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR V4_Lowest interference_count=0
+V4 MODULAR ERROR single column modes 4101 activate DualArm_Lowest
+V4 MODULAR CONTINUE CONFIGURATION 2026/12/3 15:27:38
+All assembly references point to V4 Parts
+V4 MODE SET V4_Lowest V4_22_Single_Arm_Adapter-1 target=2 result=2
+V4 MODE SET V4_Lowest V4_23_Dual_Arm_Torso_Adapter-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_26_Single_Arm_Shelf-1 target=2 result=2
+V4 MODE SET V4_Lowest V4_27_Dual_Arm_Shelf-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-3 target=2 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-3 target=2 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-4 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-4 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-5 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-5 target=0 result=2
+V4 MODE SET V4_Lowest V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET V4_Lowest V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE READBACK V4_Lowest V4_22_Single_Arm_Adapter-1 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_23_Dual_Arm_Torso_Adapter-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_26_Single_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_27_Dual_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-3 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-3 target=2 actual=2
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-4 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-4 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-5 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-5 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK V4_Lowest V4_25_End_Load_3p5kg-2 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG V4_Lowest slide_mm=0.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR V4_Lowest interference_count=0
+V4 MODE SET DualArm_Lowest V4_22_Single_Arm_Adapter-1 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_23_Dual_Arm_Torso_Adapter-1 target=2 result=2
+V4 MODE SET DualArm_Lowest V4_26_Single_Arm_Shelf-1 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_27_Dual_Arm_Shelf-1 target=2 result=2
+V4 MODE SET DualArm_Lowest V4_24_xArm7_XS1305-3 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_25_End_Load_3p5kg-3 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_24_xArm7_XS1305-4 target=2 result=2
+V4 MODE SET DualArm_Lowest V4_25_End_Load_3p5kg-4 target=2 result=2
+V4 MODE SET DualArm_Lowest V4_24_xArm7_XS1305-5 target=2 result=2
+V4 MODE SET DualArm_Lowest V4_25_End_Load_3p5kg-5 target=2 result=2
+V4 MODE SET DualArm_Lowest V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET DualArm_Lowest V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE READBACK DualArm_Lowest V4_22_Single_Arm_Adapter-1 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_23_Dual_Arm_Torso_Adapter-1 target=2 actual=2
+V4 MODE READBACK DualArm_Lowest V4_26_Single_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_27_Dual_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK DualArm_Lowest V4_24_xArm7_XS1305-3 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_25_End_Load_3p5kg-3 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_24_xArm7_XS1305-4 target=2 actual=2
+V4 MODE READBACK DualArm_Lowest V4_25_End_Load_3p5kg-4 target=2 actual=2
+V4 MODE READBACK DualArm_Lowest V4_24_xArm7_XS1305-5 target=2 actual=2
+V4 MODE READBACK DualArm_Lowest V4_25_End_Load_3p5kg-5 target=2 actual=2
+V4 MODE READBACK DualArm_Lowest V4_25_End_Load_3p5kg-2 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK DualArm_Lowest V4_24_xArm7_XS1305-1 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG DualArm_Lowest slide_mm=0.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR DualArm_Lowest interference_count=0
+V4 MODE SET V4_Middle V4_22_Single_Arm_Adapter-1 target=2 result=2
+V4 MODE SET V4_Middle V4_23_Dual_Arm_Torso_Adapter-1 target=0 result=2
+V4 MODE SET V4_Middle V4_26_Single_Arm_Shelf-1 target=2 result=2
+V4 MODE SET V4_Middle V4_27_Dual_Arm_Shelf-1 target=0 result=2
+V4 MODE SET V4_Middle V4_24_xArm7_XS1305-3 target=2 result=2
+V4 MODE SET V4_Middle V4_25_End_Load_3p5kg-3 target=2 result=2
+V4 MODE SET V4_Middle V4_24_xArm7_XS1305-4 target=0 result=2
+V4 MODE SET V4_Middle V4_25_End_Load_3p5kg-4 target=0 result=2
+V4 MODE SET V4_Middle V4_24_xArm7_XS1305-5 target=0 result=2
+V4 MODE SET V4_Middle V4_25_End_Load_3p5kg-5 target=0 result=2
+V4 MODE SET V4_Middle V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET V4_Middle V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET V4_Middle V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET V4_Middle V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET V4_Middle V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE READBACK V4_Middle V4_22_Single_Arm_Adapter-1 target=2 actual=2
+V4 MODE READBACK V4_Middle V4_23_Dual_Arm_Torso_Adapter-1 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_26_Single_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK V4_Middle V4_27_Dual_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_24_xArm7_XS1305-3 target=2 actual=2
+V4 MODE READBACK V4_Middle V4_25_End_Load_3p5kg-3 target=2 actual=2
+V4 MODE READBACK V4_Middle V4_24_xArm7_XS1305-4 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_25_End_Load_3p5kg-4 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_24_xArm7_XS1305-5 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_25_End_Load_3p5kg-5 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK V4_Middle V4_25_End_Load_3p5kg-2 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG V4_Middle slide_mm=300.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR V4_Middle interference_count=0
+V4 MODE SET DualArm_Mode V4_22_Single_Arm_Adapter-1 target=0 result=2
+V4 MODE SET DualArm_Mode V4_23_Dual_Arm_Torso_Adapter-1 target=2 result=2
+V4 MODE SET DualArm_Mode V4_26_Single_Arm_Shelf-1 target=0 result=2
+V4 MODE SET DualArm_Mode V4_27_Dual_Arm_Shelf-1 target=2 result=2
+V4 MODE SET DualArm_Mode V4_24_xArm7_XS1305-3 target=0 result=2
+V4 MODE SET DualArm_Mode V4_25_End_Load_3p5kg-3 target=0 result=2
+V4 MODE SET DualArm_Mode V4_24_xArm7_XS1305-4 target=2 result=2
+V4 MODE SET DualArm_Mode V4_25_End_Load_3p5kg-4 target=2 result=2
+V4 MODE SET DualArm_Mode V4_24_xArm7_XS1305-5 target=2 result=2
+V4 MODE SET DualArm_Mode V4_25_End_Load_3p5kg-5 target=2 result=2
+V4 MODE SET DualArm_Mode V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET DualArm_Mode V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET DualArm_Mode V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE SET DualArm_Mode V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET DualArm_Mode V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE READBACK DualArm_Mode V4_22_Single_Arm_Adapter-1 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_23_Dual_Arm_Torso_Adapter-1 target=2 actual=2
+V4 MODE READBACK DualArm_Mode V4_26_Single_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_27_Dual_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK DualArm_Mode V4_24_xArm7_XS1305-3 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_25_End_Load_3p5kg-3 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_24_xArm7_XS1305-4 target=2 actual=2
+V4 MODE READBACK DualArm_Mode V4_25_End_Load_3p5kg-4 target=2 actual=2
+V4 MODE READBACK DualArm_Mode V4_24_xArm7_XS1305-5 target=2 actual=2
+V4 MODE READBACK DualArm_Mode V4_25_End_Load_3p5kg-5 target=2 actual=2
+V4 MODE READBACK DualArm_Mode V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_25_End_Load_3p5kg-2 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK DualArm_Mode V4_25_End_Load_3p5kg-1 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG DualArm_Mode slide_mm=300.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR DualArm_Mode interference_count=0
+V4 MODE SET V4_Highest V4_22_Single_Arm_Adapter-1 target=2 result=2
+V4 MODE SET V4_Highest V4_23_Dual_Arm_Torso_Adapter-1 target=0 result=2
+V4 MODE SET V4_Highest V4_26_Single_Arm_Shelf-1 target=2 result=2
+V4 MODE SET V4_Highest V4_27_Dual_Arm_Shelf-1 target=0 result=2
+V4 MODE SET V4_Highest V4_24_xArm7_XS1305-3 target=2 result=2
+V4 MODE SET V4_Highest V4_25_End_Load_3p5kg-3 target=2 result=2
+V4 MODE SET V4_Highest V4_24_xArm7_XS1305-4 target=0 result=2
+V4 MODE SET V4_Highest V4_25_End_Load_3p5kg-4 target=0 result=2
+V4 MODE SET V4_Highest V4_24_xArm7_XS1305-5 target=0 result=2
+V4 MODE SET V4_Highest V4_25_End_Load_3p5kg-5 target=0 result=2
+V4 MODE SET V4_Highest V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET V4_Highest V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET V4_Highest V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET V4_Highest V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET V4_Highest V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE READBACK V4_Highest V4_22_Single_Arm_Adapter-1 target=2 actual=2
+V4 MODE READBACK V4_Highest V4_23_Dual_Arm_Torso_Adapter-1 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_26_Single_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK V4_Highest V4_27_Dual_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_24_xArm7_XS1305-3 target=2 actual=2
+V4 MODE READBACK V4_Highest V4_25_End_Load_3p5kg-3 target=2 actual=2
+V4 MODE READBACK V4_Highest V4_24_xArm7_XS1305-4 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_25_End_Load_3p5kg-4 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_24_xArm7_XS1305-5 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_25_End_Load_3p5kg-5 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK V4_Highest V4_25_End_Load_3p5kg-2 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG V4_Highest slide_mm=600.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR V4_Highest interference_count=0
+V4 MODE SET DualArm_Highest V4_22_Single_Arm_Adapter-1 target=0 result=2
+V4 MODE SET DualArm_Highest V4_23_Dual_Arm_Torso_Adapter-1 target=2 result=2
+V4 MODE SET DualArm_Highest V4_26_Single_Arm_Shelf-1 target=0 result=2
+V4 MODE SET DualArm_Highest V4_27_Dual_Arm_Shelf-1 target=2 result=2
+V4 MODE SET DualArm_Highest V4_24_xArm7_XS1305-3 target=0 result=2
+V4 MODE SET DualArm_Highest V4_25_End_Load_3p5kg-3 target=0 result=2
+V4 MODE SET DualArm_Highest V4_24_xArm7_XS1305-4 target=2 result=2
+V4 MODE SET DualArm_Highest V4_25_End_Load_3p5kg-4 target=2 result=2
+V4 MODE SET DualArm_Highest V4_24_xArm7_XS1305-5 target=2 result=2
+V4 MODE SET DualArm_Highest V4_25_End_Load_3p5kg-5 target=2 result=2
+V4 MODE SET DualArm_Highest V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET DualArm_Highest V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET DualArm_Highest V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET DualArm_Highest V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE SET DualArm_Highest V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE READBACK DualArm_Highest V4_22_Single_Arm_Adapter-1 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_23_Dual_Arm_Torso_Adapter-1 target=2 actual=2
+V4 MODE READBACK DualArm_Highest V4_26_Single_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_27_Dual_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK DualArm_Highest V4_24_xArm7_XS1305-3 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_25_End_Load_3p5kg-3 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_24_xArm7_XS1305-4 target=2 actual=2
+V4 MODE READBACK DualArm_Highest V4_25_End_Load_3p5kg-4 target=2 actual=2
+V4 MODE READBACK DualArm_Highest V4_24_xArm7_XS1305-5 target=2 actual=2
+V4 MODE READBACK DualArm_Highest V4_25_End_Load_3p5kg-5 target=2 actual=2
+V4 MODE READBACK DualArm_Highest V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_25_End_Load_3p5kg-2 target=0 actual=0
+V4 MODE READBACK DualArm_Highest V4_24_xArm7_XS1305-2 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG DualArm_Highest slide_mm=600.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR DualArm_Highest interference_count=0
+V4 MODE SET V4_Travel V4_22_Single_Arm_Adapter-1 target=2 result=2
+V4 MODE SET V4_Travel V4_23_Dual_Arm_Torso_Adapter-1 target=0 result=2
+V4 MODE SET V4_Travel V4_26_Single_Arm_Shelf-1 target=2 result=2
+V4 MODE SET V4_Travel V4_27_Dual_Arm_Shelf-1 target=0 result=2
+V4 MODE SET V4_Travel V4_24_xArm7_XS1305-3 target=2 result=2
+V4 MODE SET V4_Travel V4_25_End_Load_3p5kg-3 target=2 result=2
+V4 MODE SET V4_Travel V4_24_xArm7_XS1305-4 target=0 result=2
+V4 MODE SET V4_Travel V4_25_End_Load_3p5kg-4 target=0 result=2
+V4 MODE SET V4_Travel V4_24_xArm7_XS1305-5 target=0 result=2
+V4 MODE SET V4_Travel V4_25_End_Load_3p5kg-5 target=0 result=2
+V4 MODE SET V4_Travel V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET V4_Travel V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET V4_Travel V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET V4_Travel V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET V4_Travel V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE READBACK V4_Travel V4_22_Single_Arm_Adapter-1 target=2 actual=2
+V4 MODE READBACK V4_Travel V4_23_Dual_Arm_Torso_Adapter-1 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_26_Single_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK V4_Travel V4_27_Dual_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_24_xArm7_XS1305-3 target=2 actual=2
+V4 MODE READBACK V4_Travel V4_25_End_Load_3p5kg-3 target=2 actual=2
+V4 MODE READBACK V4_Travel V4_24_xArm7_XS1305-4 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_25_End_Load_3p5kg-4 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_24_xArm7_XS1305-5 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_25_End_Load_3p5kg-5 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK V4_Travel V4_25_End_Load_3p5kg-2 target=0 actual=0
+Travel move solve=True
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG V4_Travel slide_mm=294.500 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR V4_Travel interference_count=0
+V4 MODE SET DualArm_Travel V4_22_Single_Arm_Adapter-1 target=0 result=2
+V4 MODE SET DualArm_Travel V4_23_Dual_Arm_Torso_Adapter-1 target=2 result=2
+V4 MODE SET DualArm_Travel V4_26_Single_Arm_Shelf-1 target=0 result=2
+V4 MODE SET DualArm_Travel V4_27_Dual_Arm_Shelf-1 target=2 result=2
+V4 MODE SET DualArm_Travel V4_24_xArm7_XS1305-3 target=0 result=2
+V4 MODE SET DualArm_Travel V4_25_End_Load_3p5kg-3 target=0 result=2
+V4 MODE SET DualArm_Travel V4_24_xArm7_XS1305-4 target=2 result=2
+V4 MODE SET DualArm_Travel V4_25_End_Load_3p5kg-4 target=2 result=2
+V4 MODE SET DualArm_Travel V4_24_xArm7_XS1305-5 target=2 result=2
+V4 MODE SET DualArm_Travel V4_25_End_Load_3p5kg-5 target=2 result=2
+V4 MODE SET DualArm_Travel V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET DualArm_Travel V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET DualArm_Travel V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET DualArm_Travel V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE SET DualArm_Travel V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE READBACK DualArm_Travel V4_22_Single_Arm_Adapter-1 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_23_Dual_Arm_Torso_Adapter-1 target=2 actual=2
+V4 MODE READBACK DualArm_Travel V4_26_Single_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_27_Dual_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK DualArm_Travel V4_24_xArm7_XS1305-3 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_25_End_Load_3p5kg-3 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_24_xArm7_XS1305-4 target=2 actual=2
+V4 MODE READBACK DualArm_Travel V4_25_End_Load_3p5kg-4 target=2 actual=2
+V4 MODE READBACK DualArm_Travel V4_24_xArm7_XS1305-5 target=2 actual=2
+V4 MODE READBACK DualArm_Travel V4_25_End_Load_3p5kg-5 target=2 actual=2
+V4 MODE READBACK DualArm_Travel V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_25_End_Load_3p5kg-1 target=0 actual=0
+V4 MODE READBACK DualArm_Travel V4_25_End_Load_3p5kg-2 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG DualArm_Travel slide_mm=294.500 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR DualArm_Travel interference_count=0
+V4 MODE SET SingleArm_Mode V4_22_Single_Arm_Adapter-1 target=2 result=2
+V4 MODE SET SingleArm_Mode V4_23_Dual_Arm_Torso_Adapter-1 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_26_Single_Arm_Shelf-1 target=2 result=2
+V4 MODE SET SingleArm_Mode V4_27_Dual_Arm_Shelf-1 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_24_xArm7_XS1305-3 target=2 result=2
+V4 MODE SET SingleArm_Mode V4_25_End_Load_3p5kg-3 target=2 result=2
+V4 MODE SET SingleArm_Mode V4_24_xArm7_XS1305-4 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_25_End_Load_3p5kg-4 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_24_xArm7_XS1305-5 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_25_End_Load_3p5kg-5 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_25_End_Load_3p5kg-2 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_24_xArm7_XS1305-1 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_22_Shoulder_Bracket-1 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_24_xArm7_XS1305-2 target=0 result=2
+V4 MODE SET SingleArm_Mode V4_25_End_Load_3p5kg-1 target=0 result=2
+V4 MODE READBACK SingleArm_Mode V4_22_Single_Arm_Adapter-1 target=2 actual=2
+V4 MODE READBACK SingleArm_Mode V4_23_Dual_Arm_Torso_Adapter-1 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_26_Single_Arm_Shelf-1 target=2 actual=2
+V4 MODE READBACK SingleArm_Mode V4_27_Dual_Arm_Shelf-1 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_24_xArm7_XS1305-3 target=2 actual=2
+V4 MODE READBACK SingleArm_Mode V4_25_End_Load_3p5kg-3 target=2 actual=2
+V4 MODE READBACK SingleArm_Mode V4_24_xArm7_XS1305-4 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_25_End_Load_3p5kg-4 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_24_xArm7_XS1305-5 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_25_End_Load_3p5kg-5 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_25_End_Load_3p5kg-2 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_24_xArm7_XS1305-1 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_22_Shoulder_Bracket-1 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_24_xArm7_XS1305-2 target=0 actual=0
+V4 MODE READBACK SingleArm_Mode V4_25_End_Load_3p5kg-1 target=0 actual=0
+All assembly references point to V4 Parts
+rebuild force=True edit=True needs=False
+V4 MODULAR CONFIG SingleArm_Mode slide_mm=300.000 limit_mm=-1.56252788485745E-09/599.999999998437
+V4 MODULAR SingleArm_Mode interference_count=0
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Fixed_Column_V4.SLDASM status=True error=0 warning=0
+V4 MODULAR CONTINUE ERROR 438 ����֧�ָ����Ի򷽷�
+V4 TESTBED OCCURRENCE Fixed_Column_V4-2 X=400
+V4 TESTBED OCCURRENCE Fixed_Column_V4-1 X=-400
+V4 TESTBED PLACE Fixed_Column_V4-1@װ����1
+V4 TESTBED ERROR column placement left 438 ����֧�ָ����Ի򷽷�
+V4 TESTBED OCCURRENCE Fixed_Column_V4-2 X=400
+V4 TESTBED OCCURRENCE Fixed_Column_V4-1 X=-400
+V4 TESTBED ACTUAL Fixed_Column_V4-1 X/Y/Z mm=-400/0/0
+V4 TESTBED SELECT Fixed_Column_V4-1 status=True
+V4 TESTBED ACTUAL Fixed_Column_V4-2 X/Y/Z mm=400/0/0
+V4 TESTBED SELECT Fixed_Column_V4-2 status=True
+V4 TESTBED base centres X=-400,+400 mm; 440 mm bases; X gap 360 mm.
+rebuild force=True edit=True needs=False
+V4 TESTBED Both_Middle SingleArm_Mode/SingleArm_Mode interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Both_Lowest / interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Both_Highest / interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Left_Low_Right_High / interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Left_High_Right_Low / interference_count=0
+V4 MODULAR SAVED
+rebuild force=True edit=True needs=False
+V4 TESTBED Both_Middle SingleArm_Mode/SingleArm_Mode interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Both_Lowest V4_Lowest/V4_Lowest interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Both_Highest V4_Highest/V4_Highest interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Left_Low_Right_High V4_Lowest/V4_Highest interference_count=0
+rebuild force=True edit=True needs=False
+V4 TESTBED Left_High_Right_Low V4_Highest/V4_Lowest interference_count=0
+save native E:\research\robot_body\output\solidworks_fixed_column_V4\Dual_Column_Testbed_V4.SLDASM status=True error=0 warning=0
+V4 MODULAR SAVED
+V4 TESTBED CONFIGURATION REFERENCES VERIFIED
+
+Previous V4 per-part measurements and original arm pose audit are preserved in V4_PreModular_2026-12-03/verification_V4.txt.

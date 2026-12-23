@@ -1,0 +1,885 @@
+SolidWorks revision 32.0.1
+V5 ERROR native part import 4101 Part rebuild failed V5_01_Base
+SolidWorks revision 32.0.1
+PART REBUILD V5_01_Base result=True needs=0 solids=1
+V5 ERROR native part import 4101 Native save failed V5_01_Base
+SolidWorks revision 32.0.1
+Existing native part V5_01_Base
+PART REBUILD V5_13_Column_Flange result=True needs=0 solids=1
+PART ACTIVATE V5_13_Column_Flange code=0
+PART SAVE RESULT V5_13_Column_Flange result=True err=0 warning=0
+V5 ERROR native part import 4101 Native save failed V5_13_Column_Flange code=0
+SolidWorks revision 32.0.1
+Existing native part V5_01_Base
+Existing native part V5_13_Column_Flange
+PART REBUILD V5_02_Column result=True needs=0 solids=1
+PART ACTIVATE V5_02_Column code=0
+PART SAVE RESULT V5_02_Column result=True err=0 warning=0
+PART SAVED V5_02_Column warning=0
+PART REBUILD V5_03_Rail_Left result=True needs=0 solids=1
+PART ACTIVATE V5_03_Rail_Left code=0
+PART SAVE RESULT V5_03_Rail_Left result=True err=0 warning=0
+PART SAVED V5_03_Rail_Left warning=0
+PART REBUILD V5_04_Rail_Right result=True needs=0 solids=1
+PART ACTIVATE V5_04_Rail_Right code=0
+PART SAVE RESULT V5_04_Rail_Right result=True err=0 warning=0
+PART SAVED V5_04_Rail_Right warning=0
+PART REBUILD V5_06_Carrier result=True needs=0 solids=1
+PART ACTIVATE V5_06_Carrier code=0
+PART SAVE RESULT V5_06_Carrier result=True err=0 warning=0
+PART SAVED V5_06_Carrier warning=0
+PART REBUILD V5_07_Block_Lower_Left result=True needs=0 solids=1
+PART ACTIVATE V5_07_Block_Lower_Left code=0
+PART SAVE RESULT V5_07_Block_Lower_Left result=True err=0 warning=0
+PART SAVED V5_07_Block_Lower_Left warning=0
+PART REBUILD V5_08_Block_Upper_Left result=True needs=0 solids=1
+PART ACTIVATE V5_08_Block_Upper_Left code=0
+PART SAVE RESULT V5_08_Block_Upper_Left result=True err=0 warning=0
+PART SAVED V5_08_Block_Upper_Left warning=0
+PART REBUILD V5_09_Block_Lower_Right result=True needs=0 solids=1
+PART ACTIVATE V5_09_Block_Lower_Right code=0
+PART SAVE RESULT V5_09_Block_Lower_Right result=True err=0 warning=0
+PART SAVED V5_09_Block_Lower_Right warning=0
+PART REBUILD V5_10_Block_Upper_Right result=True needs=0 solids=1
+PART ACTIVATE V5_10_Block_Upper_Right code=0
+PART SAVE RESULT V5_10_Block_Upper_Right result=True err=0 warning=0
+PART SAVED V5_10_Block_Upper_Right warning=0
+PART REBUILD V5_15_Rear_Gusset_Left result=True needs=0 solids=1
+PART ACTIVATE V5_15_Rear_Gusset_Left code=0
+PART SAVE RESULT V5_15_Rear_Gusset_Left result=True err=0 warning=0
+PART SAVED V5_15_Rear_Gusset_Left warning=0
+PART REBUILD V5_16_Front_Gusset_Left result=True needs=0 solids=1
+PART ACTIVATE V5_16_Front_Gusset_Left code=0
+PART SAVE RESULT V5_16_Front_Gusset_Left result=True err=0 warning=0
+PART SAVED V5_16_Front_Gusset_Left warning=0
+PART REBUILD V5_15_Rear_Gusset_Right result=True needs=0 solids=1
+PART ACTIVATE V5_15_Rear_Gusset_Right code=0
+PART SAVE RESULT V5_15_Rear_Gusset_Right result=True err=0 warning=0
+PART SAVED V5_15_Rear_Gusset_Right warning=0
+PART REBUILD V5_16_Front_Gusset_Right result=True needs=0 solids=1
+PART ACTIVATE V5_16_Front_Gusset_Right code=0
+PART SAVE RESULT V5_16_Front_Gusset_Right result=True err=0 warning=0
+PART SAVED V5_16_Front_Gusset_Right warning=0
+PART REBUILD V5_05_Screw result=True needs=0 solids=1
+PART ACTIVATE V5_05_Screw code=0
+PART SAVE RESULT V5_05_Screw result=True err=0 warning=0
+PART SAVED V5_05_Screw warning=0
+PART REBUILD V5_11_Nut result=True needs=0 solids=1
+PART ACTIVATE V5_11_Nut code=0
+PART SAVE RESULT V5_11_Nut result=True err=0 warning=0
+PART SAVED V5_11_Nut warning=0
+PART REBUILD V5_14_Bearing_BK15 result=True needs=0 solids=1
+PART ACTIVATE V5_14_Bearing_BK15 code=0
+PART SAVE RESULT V5_14_Bearing_BK15 result=True err=0 warning=0
+PART SAVED V5_14_Bearing_BK15 warning=0
+PART REBUILD V5_14_Bearing_BF15 result=True needs=0 solids=1
+PART ACTIVATE V5_14_Bearing_BF15 code=0
+PART SAVE RESULT V5_14_Bearing_BF15 result=True err=0 warning=0
+PART SAVED V5_14_Bearing_BF15 warning=0
+PART REBUILD V5_17_Nut_Bracket result=True needs=0 solids=1
+PART ACTIVATE V5_17_Nut_Bracket code=0
+PART SAVE RESULT V5_17_Nut_Bracket result=True err=0 warning=0
+PART SAVED V5_17_Nut_Bracket warning=0
+PART REBUILD V5_19_Servo_Motor result=True needs=0 solids=1
+PART ACTIVATE V5_19_Servo_Motor code=0
+PART SAVE RESULT V5_19_Servo_Motor result=True err=0 warning=0
+PART SAVED V5_19_Servo_Motor warning=0
+PART REBUILD V5_24_Coupling result=True needs=0 solids=1
+PART ACTIVATE V5_24_Coupling code=0
+PART SAVE RESULT V5_24_Coupling result=True err=0 warning=0
+PART SAVED V5_24_Coupling warning=0
+PART REBUILD V5_18_Motor_Mount result=True needs=0 solids=1
+PART ACTIVATE V5_18_Motor_Mount code=0
+PART SAVE RESULT V5_18_Motor_Mount result=True err=0 warning=0
+PART SAVED V5_18_Motor_Mount warning=0
+PART REBUILD V5_20_Fall_Arrestor_Left result=True needs=0 solids=1
+PART ACTIVATE V5_20_Fall_Arrestor_Left code=0
+PART SAVE RESULT V5_20_Fall_Arrestor_Left result=True err=0 warning=0
+PART SAVED V5_20_Fall_Arrestor_Left warning=0
+PART REBUILD V5_20_Fall_Arrestor_Right result=True needs=0 solids=1
+PART ACTIVATE V5_20_Fall_Arrestor_Right code=0
+PART SAVE RESULT V5_20_Fall_Arrestor_Right result=True err=0 warning=0
+PART SAVED V5_20_Fall_Arrestor_Right warning=0
+PART REBUILD V5_21_Poly_Buffer_Lower_Left result=True needs=0 solids=1
+PART ACTIVATE V5_21_Poly_Buffer_Lower_Left code=0
+PART SAVE RESULT V5_21_Poly_Buffer_Lower_Left result=True err=0 warning=0
+PART SAVED V5_21_Poly_Buffer_Lower_Left warning=0
+PART REBUILD V5_21_Poly_Buffer_Lower_Right result=True needs=0 solids=1
+PART ACTIVATE V5_21_Poly_Buffer_Lower_Right code=0
+PART SAVE RESULT V5_21_Poly_Buffer_Lower_Right result=True err=0 warning=0
+PART SAVED V5_21_Poly_Buffer_Lower_Right warning=0
+PART REBUILD V5_21_Poly_Buffer_Upper_Left result=True needs=0 solids=1
+PART ACTIVATE V5_21_Poly_Buffer_Upper_Left code=0
+PART SAVE RESULT V5_21_Poly_Buffer_Upper_Left result=True err=0 warning=0
+PART SAVED V5_21_Poly_Buffer_Upper_Left warning=0
+PART REBUILD V5_21_Poly_Buffer_Upper_Right result=True needs=0 solids=1
+PART ACTIVATE V5_21_Poly_Buffer_Upper_Right code=0
+PART SAVE RESULT V5_21_Poly_Buffer_Upper_Right result=True err=0 warning=0
+PART SAVED V5_21_Poly_Buffer_Upper_Right warning=0
+PART REBUILD V5_12_Torso_Interface result=True needs=0 solids=1
+PART ACTIVATE V5_12_Torso_Interface code=0
+PART SAVE RESULT V5_12_Torso_Interface result=True err=0 warning=0
+PART SAVED V5_12_Torso_Interface warning=0
+V5 ERROR native part import 4101 Expected part V5_XI1305_Single
+SolidWorks revision 32.0.1
+Existing native part V5_01_Base
+Existing native part V5_13_Column_Flange
+Existing native part V5_02_Column
+Existing native part V5_03_Rail_Left
+Existing native part V5_04_Rail_Right
+Existing native part V5_06_Carrier
+Existing native part V5_07_Block_Lower_Left
+Existing native part V5_08_Block_Upper_Left
+Existing native part V5_09_Block_Lower_Right
+Existing native part V5_10_Block_Upper_Right
+Existing native part V5_15_Rear_Gusset_Left
+Existing native part V5_16_Front_Gusset_Left
+Existing native part V5_15_Rear_Gusset_Right
+Existing native part V5_16_Front_Gusset_Right
+Existing native part V5_05_Screw
+Existing native part V5_11_Nut
+Existing native part V5_14_Bearing_BK15
+Existing native part V5_14_Bearing_BF15
+Existing native part V5_17_Nut_Bracket
+Existing native part V5_19_Servo_Motor
+Existing native part V5_24_Coupling
+Existing native part V5_18_Motor_Mount
+Existing native part V5_20_Fall_Arrestor_Left
+Existing native part V5_20_Fall_Arrestor_Right
+Existing native part V5_21_Poly_Buffer_Lower_Left
+Existing native part V5_21_Poly_Buffer_Lower_Right
+Existing native part V5_21_Poly_Buffer_Upper_Left
+Existing native part V5_21_Poly_Buffer_Upper_Right
+Existing native part V5_12_Torso_Interface
+ARM SAVE-AS-PART True e=0 w=0
+PART REBUILD V5_XI1305_Single result=True needs=0 solids=14
+PART ACTIVATE V5_XI1305_Single code=0
+PART SAVE RESULT V5_XI1305_Single result=True err=0 warning=0
+PART SAVED V5_XI1305_Single warning=0
+PART SAVED V5_XI1305_DualLeft copied from the audited XI1305 solid
+PART SAVED V5_XI1305_DualRight copied from the audited XI1305 solid
+SolidWorks revision 32.0.1
+Existing native part V5_01_Base
+Existing native part V5_13_Column_Flange
+Existing native part V5_02_Column
+Existing native part V5_03_Rail_Left
+Existing native part V5_04_Rail_Right
+Existing native part V5_06_Carrier
+Existing native part V5_07_Block_Lower_Left
+Existing native part V5_08_Block_Upper_Left
+Existing native part V5_09_Block_Lower_Right
+Existing native part V5_10_Block_Upper_Right
+Existing native part V5_15_Rear_Gusset_Left
+Existing native part V5_16_Front_Gusset_Left
+Existing native part V5_15_Rear_Gusset_Right
+Existing native part V5_16_Front_Gusset_Right
+Existing native part V5_05_Screw
+Existing native part V5_11_Nut
+Existing native part V5_14_Bearing_BK15
+Existing native part V5_14_Bearing_BF15
+Existing native part V5_17_Nut_Bracket
+Existing native part V5_19_Servo_Motor
+Existing native part V5_24_Coupling
+Existing native part V5_18_Motor_Mount
+Existing native part V5_20_Fall_Arrestor_Left
+Existing native part V5_20_Fall_Arrestor_Right
+Existing native part V5_21_Poly_Buffer_Lower_Left
+Existing native part V5_21_Poly_Buffer_Lower_Right
+Existing native part V5_21_Poly_Buffer_Upper_Left
+Existing native part V5_21_Poly_Buffer_Upper_Right
+Existing native part V5_12_Torso_Interface
+Existing native part V5_XI1305_Single
+Existing native part V5_XI1305_DualLeft
+Existing native part V5_XI1305_DualRight
+Creating new native assembly
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_01_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_13_Column_Flange.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_02_Column.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_07_Block_Lower_Left.SLDPRT
+MATE Lock_V5_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_08_Block_Upper_Left.SLDPRT
+MATE Lock_V5_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_09_Block_Lower_Right.SLDPRT
+MATE Lock_V5_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_10_Block_Upper_Right.SLDPRT
+MATE Lock_V5_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_15_Rear_Gusset_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_16_Front_Gusset_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_15_Rear_Gusset_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_16_Front_Gusset_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_11_Nut.SLDPRT
+MATE Lock_V5_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_17_Nut_Bracket.SLDPRT
+MATE Lock_V5_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_19_Servo_Motor.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_24_Coupling.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_18_Motor_Mount.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_20_Fall_Arrestor_Left.SLDPRT
+MATE Lock_V5_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_20_Fall_Arrestor_Right.SLDPRT
+MATE Lock_V5_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_12_Torso_Interface.SLDPRT
+MATE Lock_V5_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_XI1305_Single.SLDPRT
+MATE Lock_V5_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_XI1305_DualLeft.SLDPRT
+MATE Lock_V5_XI1305_DualLeft
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_XI1305_DualRight.SLDPRT
+MATE Lock_V5_XI1305_DualRight
+MATE Guide_X
+MATE Guide_Y
+MATE Travel_Limit_0_to_600_mm
+V5 ERROR single column assembly 4101 Missing datum plane on V5_01_Base-1
+SolidWorks revision 32.0.1
+Existing native part V5_01_Base
+Existing native part V5_13_Column_Flange
+Existing native part V5_02_Column
+Existing native part V5_03_Rail_Left
+Existing native part V5_04_Rail_Right
+Existing native part V5_06_Carrier
+Existing native part V5_07_Block_Lower_Left
+Existing native part V5_08_Block_Upper_Left
+Existing native part V5_09_Block_Lower_Right
+Existing native part V5_10_Block_Upper_Right
+Existing native part V5_15_Rear_Gusset_Left
+Existing native part V5_16_Front_Gusset_Left
+Existing native part V5_15_Rear_Gusset_Right
+Existing native part V5_16_Front_Gusset_Right
+Existing native part V5_05_Screw
+Existing native part V5_11_Nut
+Existing native part V5_14_Bearing_BK15
+Existing native part V5_14_Bearing_BF15
+Existing native part V5_17_Nut_Bracket
+Existing native part V5_19_Servo_Motor
+Existing native part V5_24_Coupling
+Existing native part V5_18_Motor_Mount
+Existing native part V5_20_Fall_Arrestor_Left
+Existing native part V5_20_Fall_Arrestor_Right
+Existing native part V5_21_Poly_Buffer_Lower_Left
+Existing native part V5_21_Poly_Buffer_Lower_Right
+Existing native part V5_21_Poly_Buffer_Upper_Left
+Existing native part V5_21_Poly_Buffer_Upper_Right
+Existing native part V5_12_Torso_Interface
+Existing native part V5_XI1305_Single
+Existing native part V5_XI1305_DualLeft
+Existing native part V5_XI1305_DualRight
+Creating new native assembly
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_01_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_13_Column_Flange.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_02_Column.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_07_Block_Lower_Left.SLDPRT
+MATE Lock_V5_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_08_Block_Upper_Left.SLDPRT
+MATE Lock_V5_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_09_Block_Lower_Right.SLDPRT
+MATE Lock_V5_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_10_Block_Upper_Right.SLDPRT
+MATE Lock_V5_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_15_Rear_Gusset_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_16_Front_Gusset_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_15_Rear_Gusset_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_16_Front_Gusset_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_11_Nut.SLDPRT
+MATE Lock_V5_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_17_Nut_Bracket.SLDPRT
+MATE Lock_V5_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_19_Servo_Motor.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_24_Coupling.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_18_Motor_Mount.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_20_Fall_Arrestor_Left.SLDPRT
+MATE Lock_V5_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_20_Fall_Arrestor_Right.SLDPRT
+MATE Lock_V5_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_12_Torso_Interface.SLDPRT
+MATE Lock_V5_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_XI1305_Single.SLDPRT
+MATE Lock_V5_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_XI1305_DualLeft.SLDPRT
+MATE Lock_V5_XI1305_DualLeft
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_XI1305_DualRight.SLDPRT
+MATE Lock_V5_XI1305_DualRight
+MATE Guide_X
+MATE Guide_Y
+MATE Travel_Limit_0_to_600_mm
+MATE Height_0
+MATE Height_300
+MATE Height_600
+REBUILD V5_Lowest result=True needs=0
+CARRIER V5_Lowest mm=0,0,0
+CONFIG V5_Lowest INTERFERENCE 0
+REBUILD V5_Middle result=True needs=0
+CARRIER V5_Middle mm=0,0,300
+CONFIG V5_Middle INTERFERENCE 0
+REBUILD V5_Highest result=True needs=0
+CARRIER V5_Highest mm=0,0,600
+CONFIG V5_Highest INTERFERENCE 0
+REBUILD V5_Travel result=True needs=0
+CARRIER V5_Travel mm=0,0,600
+CONFIG V5_Travel INTERFERENCE 0
+REBUILD SingleArm_Mode result=True needs=0
+CARRIER SingleArm_Mode mm=0,0,600
+CONFIG SingleArm_Mode INTERFERENCE 0
+REBUILD DualArm_Torso_Mode result=True needs=0
+CARRIER DualArm_Torso_Mode mm=0,0,600
+CONFIG DualArm_Torso_Mode INTERFERENCE 0
+SCREEN Single_Column_V5
+SCREEN Dual_Arm_Torso_V5
+ASSEMBLY SAVED E:\research\robot_body\output\solidworks_fixed_column_V5\Fixed_Column_V5.SLDASM
+Creating new native assembly
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Fixed_Column_V5.SLDASM
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Fixed_Column_V5.SLDASM
+REBUILD Dual testbed both middle result=True needs=0
+CARRIER Dual testbed both middle mm=350,0,600
+CONFIG Dual testbed both middle INTERFERENCE 0
+SCREEN Dual_Column_Testbed_V5
+ASSEMBLY SAVED E:\research\robot_body\output\solidworks_fixed_column_V5\Dual_Column_Testbed_V5.SLDASM
+Native build complete
+NATIVE VALIDATE V5_Lowest
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE VALIDATE V5_Middle
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE VALIDATE V5_Highest
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE VALIDATE V5_Travel
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE MODE MATE SingleArm_Mode Travel_Limit_0_to_600_mm True
+NATIVE MODE MATE SingleArm_Mode Height_0 True
+NATIVE MODE MATE SingleArm_Mode Height_600 True
+NATIVE MODE MATE SingleArm_Mode Height_300 True
+NATIVE MODE POSITION SingleArm_Mode z_mm=300
+NATIVE VALIDATE SingleArm_Mode
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE MODE MATE DualArm_Torso_Mode Travel_Limit_0_to_600_mm True
+NATIVE MODE MATE DualArm_Torso_Mode Height_0 True
+NATIVE MODE MATE DualArm_Torso_Mode Height_600 True
+NATIVE MODE MATE DualArm_Torso_Mode Height_300 True
+NATIVE MODE POSITION DualArm_Torso_Mode z_mm=300
+SCREEN Dual_Arm_Torso_V5 refreshed
+NATIVE VALIDATE DualArm_Torso_Mode
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE LIMIT mm=0/600
+NATIVE MOTION request_mm=-10 actual_mm=-10 solve=True
+NATIVE MOTION request_mm=0 actual_mm=0 solve=True
+NATIVE MOTION request_mm=300 actual_mm=300 solve=True
+NATIVE MOTION request_mm=600 actual_mm=600 solve=True
+NATIVE MOTION request_mm=610 actual_mm=610 solve=True
+NATIVE MOTION request_mm=300 actual_mm=300 solve=True
+SCREEN Single_Column_V5 refreshed
+NATIVE SAVE column result=True e=0 w=0
+NATIVE TESTBED Both_Lowest Fixed_Column_V5-2 config=V5_Lowest x_mm=350
+NATIVE TESTBED Both_Lowest Fixed_Column_V5-1 config=V5_Lowest x_mm=-350
+NATIVE PATHS V5 ONLY components=66
+NATIVE REBUILD True needs=0
+NATIVE TESTBED INTERFERENCE Both_Lowest 0
+NATIVE TESTBED Both_Middle Fixed_Column_V5-2 config=V5_Middle x_mm=350
+NATIVE TESTBED Both_Middle Fixed_Column_V5-1 config=V5_Middle x_mm=-350
+NATIVE PATHS V5 ONLY components=66
+NATIVE REBUILD True needs=0
+NATIVE TESTBED INTERFERENCE Both_Middle 0
+NATIVE TESTBED Both_Highest Fixed_Column_V5-1 config=V5_Highest x_mm=-350
+NATIVE TESTBED Both_Highest Fixed_Column_V5-2 config=V5_Highest x_mm=350
+NATIVE PATHS V5 ONLY components=66
+NATIVE REBUILD True needs=0
+NATIVE TESTBED INTERFERENCE Both_Highest 0
+SCREEN Dual_Column_Testbed_V5 refreshed
+NATIVE SAVE testbed result=True e=0 w=0
+NATIVE VALIDATE V5_Lowest
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE V5_Lowest 0
+NATIVE VALIDATE V5_Middle
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE V5_Middle 0
+NATIVE VALIDATE V5_Highest
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE V5_Highest 0
+NATIVE VALIDATE V5_Travel
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE V5_Travel 0
+NATIVE MODE MATE SingleArm_Mode Travel_Limit_0_to_600_mm True
+NATIVE MODE MATE SingleArm_Mode Height_0 True
+NATIVE MODE MATE SingleArm_Mode Height_600 True
+NATIVE MODE MATE SingleArm_Mode Height_300 True
+NATIVE MODE POSITION SingleArm_Mode z_mm=300
+NATIVE VALIDATE SingleArm_Mode
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE SingleArm_Mode 0
+NATIVE MODE MATE DualArm_Torso_Mode Travel_Limit_0_to_600_mm True
+NATIVE MODE MATE DualArm_Torso_Mode Height_0 True
+NATIVE MODE MATE DualArm_Torso_Mode Height_600 True
+NATIVE MODE MATE DualArm_Torso_Mode Height_300 True
+NATIVE MODE POSITION DualArm_Torso_Mode z_mm=300
+SCREEN Dual_Arm_Torso_V5 refreshed
+NATIVE VALIDATE DualArm_Torso_Mode
+NATIVE PATHS V5 ONLY components=32
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE DualArm_Torso_Mode 0
+NATIVE TRAVEL MATE Height_0 suppressed=True changed=True
+NATIVE TRAVEL MATE Height_300 suppressed=True changed=True
+NATIVE TRAVEL MATE Height_600 suppressed=True changed=True
+NATIVE TRAVEL MATE Travel_Limit_0_to_600_mm suppressed=False changed=True
+NATIVE LIMIT mm=0/600
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=300 actual_mm=600 solve=True
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=50 actual_mm=600 solve=True
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=-10 actual_mm=600 solve=True
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=300 actual_mm=600 solve=True
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=550 actual_mm=600 solve=True
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=610 actual_mm=600 solve=True
+NATIVE DRAG status added=True begin=True end=True
+NATIVE MOTION request_mm=300 actual_mm=600 solve=True
+SCREEN Single_Column_V5 refreshed
+NATIVE SAVE column result=True e=0 w=0
+NATIVE TESTBED Both_Lowest Fixed_Column_V5-2 config=V5_Lowest x_mm=350
+NATIVE TESTBED Both_Lowest Fixed_Column_V5-1 config=V5_Lowest x_mm=-350
+NATIVE PATHS V5 ONLY components=66
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE Both_Lowest 0
+NATIVE TESTBED Both_Middle Fixed_Column_V5-2 config=V5_Middle x_mm=350
+NATIVE TESTBED Both_Middle Fixed_Column_V5-1 config=V5_Middle x_mm=-350
+NATIVE PATHS V5 ONLY components=66
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE Both_Middle 0
+NATIVE TESTBED Both_Highest Fixed_Column_V5-1 config=V5_Highest x_mm=-350
+NATIVE TESTBED Both_Highest Fixed_Column_V5-2 config=V5_Highest x_mm=350
+NATIVE PATHS V5 ONLY components=66
+NATIVE REBUILD True needs=0
+NATIVE INTERFERENCE Both_Highest 0
+SCREEN Dual_Column_Testbed_V5 refreshed
+NATIVE SAVE testbed result=True e=0 w=0
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=300 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=50 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=-10 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=300 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=550 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=610 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=300 actual_mm=600 solve=True
+NATIVE INTERFERENCE V5_Travel_after_motion 0
+V5 RELEASE AUDIT ERROR 438 对象不支持该属性或方法
+V5 PROPERTY V5_01_Base PartNumber=Q355B 310x310x20
+V5 PROPERTY V5_01_Base Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_01_Base Spec=8xD14 + 2xD10
+V5 PROPERTY V5_01_Base Qty_Per_Column=1
+V5 PROPERTY V5_01_Base ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_01_Base rebuild=True solids=1
+V5 MATERIAL V5_01_Base AISI 1020
+V5 PROPERTY V5_13_Column_Flange PartNumber=V5-13 Q355B
+V5 PROPERTY V5_13_Column_Flange Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_13_Column_Flange Spec=280x280x16 R15 socket, D24 front counterbore
+V5 PROPERTY V5_13_Column_Flange Qty_Per_Column=1
+V5 PROPERTY V5_13_Column_Flange ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_13_Column_Flange rebuild=True solids=1
+V5 MATERIAL V5_13_Column_Flange AISI 1020
+V5 PROPERTY V5_02_Column PartNumber=S355NH SHS 160x160x10 L1300
+V5 PROPERTY V5_02_Column Brand=EN 10210
+V5 PROPERTY V5_02_Column Spec=R15 outer/R5 inner nominal; 2x Q355B rail strips 36x32x1210
+V5 PROPERTY V5_02_Column Qty_Per_Column=1
+V5 PROPERTY V5_02_Column ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_02_Column rebuild=True solids=1
+V5 MATERIAL V5_02_Column 
+V5 PART AUDIT ERROR 4101 Material readback mismatch V5_02_Column
+NATIVE TRAVEL FINAL PARK mm=600 advanced=True start=600
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=310 actual_mm=600 solve=True
+NATIVE SOLVE WITH ACTIVE LIMIT request_mm=300 actual_mm=600 solve=True
+NATIVE INTERFERENCE V5_Travel_final 0
+SCREEN V5_Lowest refreshed
+SCREEN V5_Highest refreshed
+SCREEN SingleArm_Mode refreshed
+SCREEN DualArm_Torso_Mode refreshed
+SCREEN Single_Column_V5 refreshed
+NATIVE SAVE column result=True e=0 w=0
+SCREEN Dual_Column_Testbed_V5 refreshed
+NATIVE SAVE testbed result=True e=0 w=0
+V5 PROPERTY V5_01_Base PartNumber=Q355B 310x310x20
+V5 PROPERTY V5_01_Base Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_01_Base Spec=8xD14 + 2xD10
+V5 PROPERTY V5_01_Base Qty_Per_Column=1
+V5 PROPERTY V5_01_Base ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_01_Base rebuild=True solids=1
+V5 MATERIAL V5_01_Base AISI 1020
+V5 PROPERTY V5_13_Column_Flange PartNumber=V5-13 Q355B
+V5 PROPERTY V5_13_Column_Flange Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_13_Column_Flange Spec=280x280x16 R15 socket, D24 front counterbore
+V5 PROPERTY V5_13_Column_Flange Qty_Per_Column=1
+V5 PROPERTY V5_13_Column_Flange ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_13_Column_Flange rebuild=True solids=1
+V5 MATERIAL V5_13_Column_Flange AISI 1020
+V5 PROPERTY V5_02_Column PartNumber=S355NH SHS 160x160x10 L1300
+V5 PROPERTY V5_02_Column Brand=EN 10210
+V5 PROPERTY V5_02_Column Spec=R15 outer/R5 inner nominal; 2x Q355B rail strips 36x32x1210
+V5 PROPERTY V5_02_Column Qty_Per_Column=1
+V5 PROPERTY V5_02_Column ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_02_Column rebuild=True solids=1
+V5 MATERIAL V5_02_Column 
+V5 MATERIAL V5_02_Column density surrogate=AISI 1020
+V5 PROPERTY V5_03_Rail_Left PartNumber=HGR20R-1200-H
+V5 PROPERTY V5_03_Rail_Left Brand=HIWIN
+V5 PROPERTY V5_03_Rail_Left Spec=20x17.5x1200; P60 E30 specified cut; 20x M5 fitting
+V5 PROPERTY V5_03_Rail_Left Qty_Per_Column=2
+V5 PROPERTY V5_03_Rail_Left ReleaseStatus=Catalogue envelope; E30 special cut to confirm
+V5 PART AUDIT V5_03_Rail_Left rebuild=True solids=1
+V5 PROPERTY V5_04_Rail_Right PartNumber=HGR20R-1200-H
+V5 PROPERTY V5_04_Rail_Right Brand=HIWIN
+V5 PROPERTY V5_04_Rail_Right Spec=20x17.5x1200; P60 E30 specified cut; 20x M5 fitting
+V5 PROPERTY V5_04_Rail_Right Qty_Per_Column=2
+V5 PROPERTY V5_04_Rail_Right ReleaseStatus=Catalogue envelope; E30 special cut to confirm
+V5 PART AUDIT V5_04_Rail_Right rebuild=True solids=1
+V5 PROPERTY V5_06_Carrier PartNumber=V5-06 7075-T6
+V5 PROPERTY V5_06_Carrier Brand=7075-T6
+V5 PROPERTY V5_06_Carrier Spec=166x20x390; four 32x36 block patterns; brake holes pending actual drawing
+V5 PROPERTY V5_06_Carrier Qty_Per_Column=1
+V5 PROPERTY V5_06_Carrier ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_06_Carrier rebuild=True solids=1
+V5 MATERIAL V5_06_Carrier 7075-T6 (SN)
+V5 PROPERTY V5_07_Block_Lower_Left PartNumber=HGH20CA-ZA-H-ZZ
+V5 PROPERTY V5_07_Block_Lower_Left Brand=HIWIN
+V5 PROPERTY V5_07_Block_Lower_Left Spec=44x77.5; H30; 32x36 M5
+V5 PROPERTY V5_07_Block_Lower_Left Qty_Per_Column=4
+V5 PROPERTY V5_07_Block_Lower_Left ReleaseStatus=Catalogue envelope; raceway and preload not represented
+V5 PART AUDIT V5_07_Block_Lower_Left rebuild=True solids=1
+V5 PROPERTY V5_08_Block_Upper_Left PartNumber=HGH20CA-ZA-H-ZZ
+V5 PROPERTY V5_08_Block_Upper_Left Brand=HIWIN
+V5 PROPERTY V5_08_Block_Upper_Left Spec=44x77.5; H30; 32x36 M5
+V5 PROPERTY V5_08_Block_Upper_Left Qty_Per_Column=4
+V5 PROPERTY V5_08_Block_Upper_Left ReleaseStatus=Catalogue envelope; raceway and preload not represented
+V5 PART AUDIT V5_08_Block_Upper_Left rebuild=True solids=1
+V5 PROPERTY V5_09_Block_Lower_Right PartNumber=HGH20CA-ZA-H-ZZ
+V5 PROPERTY V5_09_Block_Lower_Right Brand=HIWIN
+V5 PROPERTY V5_09_Block_Lower_Right Spec=44x77.5; H30; 32x36 M5
+V5 PROPERTY V5_09_Block_Lower_Right Qty_Per_Column=4
+V5 PROPERTY V5_09_Block_Lower_Right ReleaseStatus=Catalogue envelope; raceway and preload not represented
+V5 PART AUDIT V5_09_Block_Lower_Right rebuild=True solids=1
+V5 PROPERTY V5_10_Block_Upper_Right PartNumber=HGH20CA-ZA-H-ZZ
+V5 PROPERTY V5_10_Block_Upper_Right Brand=HIWIN
+V5 PROPERTY V5_10_Block_Upper_Right Spec=44x77.5; H30; 32x36 M5
+V5 PROPERTY V5_10_Block_Upper_Right Qty_Per_Column=4
+V5 PROPERTY V5_10_Block_Upper_Right ReleaseStatus=Catalogue envelope; raceway and preload not represented
+V5 PART AUDIT V5_10_Block_Upper_Right rebuild=True solids=1
+V5 PROPERTY V5_15_Rear_Gusset_Left PartNumber=V5-15 Q355B
+V5 PROPERTY V5_15_Rear_Gusset_Left Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_15_Rear_Gusset_Left Spec=50x140x10 triangular
+V5 PROPERTY V5_15_Rear_Gusset_Left Qty_Per_Column=2
+V5 PROPERTY V5_15_Rear_Gusset_Left ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_15_Rear_Gusset_Left rebuild=True solids=1
+V5 MATERIAL V5_15_Rear_Gusset_Left AISI 1020
+V5 PROPERTY V5_16_Front_Gusset_Left PartNumber=V5-16 Q355B
+V5 PROPERTY V5_16_Front_Gusset_Left Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_16_Front_Gusset_Left Spec=45x140x10 triangular; cope at mounting strip
+V5 PROPERTY V5_16_Front_Gusset_Left Qty_Per_Column=2
+V5 PROPERTY V5_16_Front_Gusset_Left ReleaseStatus=Cope trial; weld section and strength check pending
+V5 PART AUDIT V5_16_Front_Gusset_Left rebuild=True solids=1
+V5 MATERIAL V5_16_Front_Gusset_Left AISI 1020
+V5 PROPERTY V5_15_Rear_Gusset_Right PartNumber=V5-15 Q355B
+V5 PROPERTY V5_15_Rear_Gusset_Right Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_15_Rear_Gusset_Right Spec=50x140x10 triangular
+V5 PROPERTY V5_15_Rear_Gusset_Right Qty_Per_Column=2
+V5 PROPERTY V5_15_Rear_Gusset_Right ReleaseStatus=Geometry verified
+V5 PART AUDIT V5_15_Rear_Gusset_Right rebuild=True solids=1
+V5 MATERIAL V5_15_Rear_Gusset_Right AISI 1020
+V5 PROPERTY V5_16_Front_Gusset_Right PartNumber=V5-16 Q355B
+V5 PROPERTY V5_16_Front_Gusset_Right Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_16_Front_Gusset_Right Spec=45x140x10 triangular; cope at mounting strip
+V5 PROPERTY V5_16_Front_Gusset_Right Qty_Per_Column=2
+V5 PROPERTY V5_16_Front_Gusset_Right ReleaseStatus=Cope trial; weld section and strength check pending
+V5 PART AUDIT V5_16_Front_Gusset_Right rebuild=True solids=1
+V5 MATERIAL V5_16_Front_Gusset_Right AISI 1020
+V5 PROPERTY V5_05_Screw PartNumber=R20-10K4-FSCEW-1160-1320-C5-Z1
+V5 PROPERTY V5_05_Screw Brand=HIWIN
+V5 PROPERTY V5_05_Screw Spec=D20 lead10, overall1320; journal placeholders
+V5 PROPERTY V5_05_Screw Qty_Per_Column=1
+V5 PROPERTY V5_05_Screw ReleaseStatus=End machining drawing and exact order number required
+V5 PART AUDIT V5_05_Screw rebuild=True solids=1
+V5 PROPERTY V5_11_Nut PartNumber=R20-10K4-FSCEW-1160-1320-C5-Z1
+V5 PROPERTY V5_11_Nut Brand=HIWIN
+V5 PROPERTY V5_11_Nut Spec=D36/D58 flange10, length58, 6xD5.5 PCD47
+V5 PROPERTY V5_11_Nut Qty_Per_Column=1
+V5 PROPERTY V5_11_Nut ReleaseStatus=Included in screw-set line; working flange/grease port pending
+V5 PART AUDIT V5_11_Nut rebuild=True solids=1
+V5 PROPERTY V5_14_Bearing_BK15 PartNumber=BK15
+V5 PROPERTY V5_14_Bearing_BK15 Brand=Supplier TBD
+V5 PROPERTY V5_14_Bearing_BK15 Spec=70x60x30 nominal; D15 bore; ?12 coupling journal separate
+V5 PROPERTY V5_14_Bearing_BK15 Qty_Per_Column=1
+V5 PROPERTY V5_14_Bearing_BK15 ReleaseStatus=Envelope; mounting and axial thrust support open
+V5 PART AUDIT V5_14_Bearing_BK15 rebuild=True solids=1
+V5 PROPERTY V5_14_Bearing_BF15 PartNumber=BF15
+V5 PROPERTY V5_14_Bearing_BF15 Brand=Supplier TBD
+V5 PROPERTY V5_14_Bearing_BF15 Spec=70x60x22 nominal; 6002ZZ; trial Z36-58
+V5 PROPERTY V5_14_Bearing_BF15 Qty_Per_Column=1
+V5 PROPERTY V5_14_Bearing_BF15 ReleaseStatus=Trial above flange to clear nominal Z20-42 solid overlap
+V5 PART AUDIT V5_14_Bearing_BF15 rebuild=True solids=1
+V5 PROPERTY V5_17_Nut_Bracket PartNumber=V5-17 Q355B
+V5 PROPERTY V5_17_Nut_Bracket Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_17_Nut_Bracket Spec=5-mm axial seat with six PCD47 pilots and 3-mm front bridge
+V5 PROPERTY V5_17_Nut_Bracket Qty_Per_Column=1
+V5 PROPERTY V5_17_Nut_Bracket ReleaseStatus=Routing relief, fastener length and structural sizing pending
+V5 PART AUDIT V5_17_Nut_Bracket rebuild=True solids=1
+V5 MATERIAL V5_17_Nut_Bracket AISI 1020
+V5 PROPERTY V5_19_Servo_Motor PartNumber=ECM-B3M-C20807SS1
+V5 PROPERTY V5_19_Servo_Motor Brand=Delta
+V5 PROPERTY V5_19_Servo_Motor Spec=750W brake candidate, 80 square, 148.3 nominal, D19x35 shaft
+V5 PROPERTY V5_19_Servo_Motor Qty_Per_Column=1
+V5 PROPERTY V5_19_Servo_Motor ReleaseStatus=OEM dimensional release pending
+V5 PART AUDIT V5_19_Servo_Motor rebuild=True solids=1
+V5 PROPERTY V5_24_Coupling PartNumber=TBD D40 L50 bores 19/12
+V5 PROPERTY V5_24_Coupling Brand=Supplier TBD
+V5 PROPERTY V5_24_Coupling Spec=Disc coupling nominal; key/hub selection open
+V5 PROPERTY V5_24_Coupling Qty_Per_Column=1
+V5 PROPERTY V5_24_Coupling ReleaseStatus=Requires manufacturer grip length/axial gap drawing
+V5 PART AUDIT V5_24_Coupling rebuild=True solids=1
+V5 PROPERTY V5_18_Motor_Mount PartNumber=V5-18 Q355B
+V5 PROPERTY V5_18_Motor_Mount Brand=Q355B / GB/T 1591
+V5 PROPERTY V5_18_Motor_Mount Spec=Z1320-1400, trial D70 pilot/D90 PCD mount
+V5 PROPERTY V5_18_Motor_Mount Qty_Per_Column=1
+V5 PROPERTY V5_18_Motor_Mount ReleaseStatus=Confirm dimensions against corrected motor flange
+V5 PART AUDIT V5_18_Motor_Mount rebuild=True solids=1
+V5 MATERIAL V5_18_Motor_Mount AISI 1020
+V5 PROPERTY V5_20_Fall_Arrestor_Left PartNumber=MKS2001A + PM20-6
+V5 PROPERTY V5_20_Fall_Arrestor_Left Brand=Zimmer
+V5 PROPERTY V5_20_Fall_Arrestor_Left Spec=44x55 trial with 3.5-mm rail-seat stand-off assumption
+V5 PROPERTY V5_20_Fall_Arrestor_Left Qty_Per_Column=2
+V5 PROPERTY V5_20_Fall_Arrestor_Left ReleaseStatus=Assumed clearance, not verified vendor geometry; static-only candidate
+V5 PART AUDIT V5_20_Fall_Arrestor_Left rebuild=True solids=1
+V5 PROPERTY V5_20_Fall_Arrestor_Right PartNumber=MKS2001A + PM20-6
+V5 PROPERTY V5_20_Fall_Arrestor_Right Brand=Zimmer
+V5 PROPERTY V5_20_Fall_Arrestor_Right Spec=44x55 trial with 3.5-mm rail-seat stand-off assumption
+V5 PROPERTY V5_20_Fall_Arrestor_Right Qty_Per_Column=2
+V5 PROPERTY V5_20_Fall_Arrestor_Right ReleaseStatus=Assumed clearance, not verified vendor geometry; static-only candidate
+V5 PART AUDIT V5_20_Fall_Arrestor_Right rebuild=True solids=1
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Left PartNumber=GELSMR20
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Left Brand=MISUMI
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Left Spec=D20x20 nominal placeholder only
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Left Qty_Per_Column=4
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Left ReleaseStatus=Selected historical item discontinued / interface unverified
+V5 PART AUDIT V5_21_Poly_Buffer_Lower_Left rebuild=True solids=1
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Right PartNumber=GELSMR20
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Right Brand=MISUMI
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Right Spec=D20x20 nominal placeholder only
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Right Qty_Per_Column=4
+V5 PROPERTY V5_21_Poly_Buffer_Lower_Right ReleaseStatus=Selected historical item discontinued / interface unverified
+V5 PART AUDIT V5_21_Poly_Buffer_Lower_Right rebuild=True solids=1
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Left PartNumber=GELSMR20
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Left Brand=MISUMI
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Left Spec=D20x20 nominal placeholder only
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Left Qty_Per_Column=4
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Left ReleaseStatus=Selected historical item discontinued / interface unverified
+V5 PART AUDIT V5_21_Poly_Buffer_Upper_Left rebuild=True solids=1
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Right PartNumber=GELSMR20
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Right Brand=MISUMI
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Right Spec=D20x20 nominal placeholder only
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Right Qty_Per_Column=4
+V5 PROPERTY V5_21_Poly_Buffer_Upper_Right ReleaseStatus=Selected historical item discontinued / interface unverified
+V5 PART AUDIT V5_21_Poly_Buffer_Upper_Right rebuild=True solids=1
+V5 PROPERTY V5_12_Torso_Interface PartNumber=V5-12 7075-T6
+V5 PROPERTY V5_12_Torso_Interface Brand=7075-T6
+V5 PROPERTY V5_12_Torso_Interface Spec=166x20x200; XI1305 PCD110 pilot and 6xM6 shell provision
+V5 PROPERTY V5_12_Torso_Interface Qty_Per_Column=1
+V5 PROPERTY V5_12_Torso_Interface ReleaseStatus=Locator, clocking and plug clearance subject to STEP audit
+V5 PART AUDIT V5_12_Torso_Interface rebuild=True solids=1
+V5 MATERIAL V5_12_Torso_Interface 7075-T6 (SN)
+V5 PROPERTY V5_XI1305_Single PartNumber=XI1305
+V5 PROPERTY V5_XI1305_Single Brand=UFactory
+V5 PROPERTY V5_XI1305_Single Spec=xArm 6; official STEP; five D5.5 mounting bores PCD110
+V5 PROPERTY V5_XI1305_Single Qty_Per_Column=1
+V5 PROPERTY V5_XI1305_Single ReleaseStatus=Vendor 3D reference
+V5 PART AUDIT V5_XI1305_Single rebuild=True solids=14
+V5 PROPERTY V5_XI1305_DualLeft PartNumber=XI1305
+V5 PROPERTY V5_XI1305_DualLeft Brand=UFactory
+V5 PROPERTY V5_XI1305_DualLeft Spec=xArm 6; official STEP; five D5.5 mounting bores PCD110
+V5 PROPERTY V5_XI1305_DualLeft Qty_Per_Column=1
+V5 PROPERTY V5_XI1305_DualLeft ReleaseStatus=Vendor 3D reference
+V5 PART AUDIT V5_XI1305_DualLeft rebuild=True solids=14
+V5 PROPERTY V5_XI1305_DualRight PartNumber=XI1305
+V5 PROPERTY V5_XI1305_DualRight Brand=UFactory
+V5 PROPERTY V5_XI1305_DualRight Spec=xArm 6; official STEP; five D5.5 mounting bores PCD110
+V5 PROPERTY V5_XI1305_DualRight Qty_Per_Column=1
+V5 PROPERTY V5_XI1305_DualRight ReleaseStatus=Vendor 3D reference
+V5 PART AUDIT V5_XI1305_DualRight rebuild=True solids=14
+V5 PART PROPERTY AUDIT PASSED
+NATIVE TRAVEL set nominal 300 result=True
+NATIVE TRAVEL readback start=300 position=300 min/max=0/600
+NATIVE TRAVEL immediate solve target 320 actual=300 result=True
+NATIVE TRAVEL rebuilt after target 320 actual=300
+NATIVE TRAVEL save result=True e=0 w=0
+POSE V5_Lowest V5_06_Carrier state=2 xyz=0,0,0
+POSE LOCK V5_Lowest V5_07_Block_Lower_Left suppressed=False
+POSE V5_Lowest V5_07_Block_Lower_Left state=2 xyz=0,0,2100
+POSE LOCK V5_Lowest V5_12_Torso_Interface suppressed=False
+POSE V5_Lowest V5_12_Torso_Interface state=2 xyz=0,0,2100
+POSE LOCK V5_Lowest V5_XI1305_Single suppressed=False
+POSE V5_Lowest V5_XI1305_Single state=2 xyz=24.44023436,-164.34236825532,2464.08885454
+POSE LOCK V5_Lowest V5_XI1305_DualLeft suppressed=False
+POSE V5_Lowest V5_XI1305_DualLeft state=0 xyz=-234.44023436,-287.08885454,1024.34236825532
+POSE V5_Middle V5_06_Carrier state=2 xyz=0,0,300
+POSE LOCK V5_Middle V5_07_Block_Lower_Left suppressed=False
+POSE V5_Middle V5_07_Block_Lower_Left state=2 xyz=0,0,2400
+POSE LOCK V5_Middle V5_12_Torso_Interface suppressed=False
+POSE V5_Middle V5_12_Torso_Interface state=2 xyz=0,0,2400
+POSE LOCK V5_Middle V5_XI1305_Single suppressed=False
+POSE V5_Middle V5_XI1305_Single state=2 xyz=24.44023436,-164.34236825532,2764.08885454
+POSE LOCK V5_Middle V5_XI1305_DualLeft suppressed=False
+POSE V5_Middle V5_XI1305_DualLeft state=0 xyz=-234.44023436,-287.08885454,1024.34236825532
+POSE V5_Highest V5_06_Carrier state=2 xyz=0,0,600
+POSE LOCK V5_Highest V5_07_Block_Lower_Left suppressed=False
+POSE V5_Highest V5_07_Block_Lower_Left state=2 xyz=0,0,2700
+POSE LOCK V5_Highest V5_12_Torso_Interface suppressed=False
+POSE V5_Highest V5_12_Torso_Interface state=2 xyz=0,0,2700
+POSE LOCK V5_Highest V5_XI1305_Single suppressed=False
+POSE V5_Highest V5_XI1305_Single state=2 xyz=24.44023436,-164.34236825532,3064.08885454
+POSE LOCK V5_Highest V5_XI1305_DualLeft suppressed=False
+POSE V5_Highest V5_XI1305_DualLeft state=0 xyz=-234.44023436,-287.08885454,1024.34236825532
+POSE V5_Travel V5_06_Carrier state=2 xyz=0,0,300
+POSE LOCK V5_Travel V5_07_Block_Lower_Left suppressed=False
+POSE V5_Travel V5_07_Block_Lower_Left state=2 xyz=0,0,2400
+POSE LOCK V5_Travel V5_12_Torso_Interface suppressed=False
+POSE V5_Travel V5_12_Torso_Interface state=2 xyz=0,0,2400
+POSE LOCK V5_Travel V5_XI1305_Single suppressed=False
+POSE V5_Travel V5_XI1305_Single state=2 xyz=24.44023436,-164.34236825532,2764.08885454
+POSE LOCK V5_Travel V5_XI1305_DualLeft suppressed=False
+POSE V5_Travel V5_XI1305_DualLeft state=0 xyz=-234.44023436,-287.08885454,1024.34236825532
+POSE SingleArm_Mode V5_06_Carrier state=2 xyz=0,0,300
+POSE LOCK SingleArm_Mode V5_07_Block_Lower_Left suppressed=False
+POSE SingleArm_Mode V5_07_Block_Lower_Left state=2 xyz=0,0,2400
+POSE LOCK SingleArm_Mode V5_12_Torso_Interface suppressed=False
+POSE SingleArm_Mode V5_12_Torso_Interface state=2 xyz=0,0,2400
+POSE LOCK SingleArm_Mode V5_XI1305_Single suppressed=False
+POSE SingleArm_Mode V5_XI1305_Single state=2 xyz=24.44023436,-164.34236825532,2764.08885454
+POSE LOCK SingleArm_Mode V5_XI1305_DualLeft suppressed=False
+POSE SingleArm_Mode V5_XI1305_DualLeft state=0 xyz=-234.44023436,-287.08885454,1024.34236825532
+POSE DualArm_Torso_Mode V5_06_Carrier state=2 xyz=0,0,300
+POSE LOCK DualArm_Torso_Mode V5_07_Block_Lower_Left suppressed=False
+POSE DualArm_Torso_Mode V5_07_Block_Lower_Left state=2 xyz=0,0,2400
+POSE LOCK DualArm_Torso_Mode V5_12_Torso_Interface suppressed=False
+POSE DualArm_Torso_Mode V5_12_Torso_Interface state=2 xyz=0,0,2400
+POSE LOCK DualArm_Torso_Mode V5_XI1305_Single suppressed=False
+POSE DualArm_Torso_Mode V5_XI1305_Single state=0 xyz=24.44023436,-164.34236825532,2764.08885454
+POSE LOCK DualArm_Torso_Mode V5_XI1305_DualLeft suppressed=False
+POSE DualArm_Torso_Mode V5_XI1305_DualLeft state=2 xyz=-234.44023436,-287.08885454,724.34236825532
+MATE Rigid_V5_07_Block_Lower_Left
+MATE Rigid_V5_08_Block_Upper_Left
+MATE Rigid_V5_09_Block_Lower_Right
+MATE Rigid_V5_10_Block_Upper_Right
+MATE Rigid_V5_11_Nut
+MATE Rigid_V5_17_Nut_Bracket
+MATE Rigid_V5_20_Fall_Arrestor_Left
+MATE Rigid_V5_20_Fall_Arrestor_Right
+MATE Rigid_V5_12_Torso_Interface
+MATE Rigid_V5_XI1305_Single
+MATE Rigid_V5_XI1305_DualLeft
+MATE Rigid_V5_XI1305_DualRight
+RIGID VALIDATED ALL ACTIVE PARTS V5_Lowest mm=0
+REBUILD V5_Lowest result=True needs=0
+CARRIER V5_Lowest mm=0,0,0
+CONFIG V5_Lowest INTERFERENCE 0
+SCREEN V5_Lowest refreshed
+RIGID VALIDATED ALL ACTIVE PARTS V5_Middle mm=300
+REBUILD V5_Middle result=True needs=0
+CARRIER V5_Middle mm=0,0,300
+CONFIG V5_Middle INTERFERENCE 0
+RIGID VALIDATED ALL ACTIVE PARTS V5_Highest mm=600
+REBUILD V5_Highest result=True needs=0
+CARRIER V5_Highest mm=0,0,600
+CONFIG V5_Highest INTERFERENCE 0
+SCREEN V5_Highest refreshed
+RIGID ERROR validate rigid offsets and collisions 4101 Wrong carrier positions V5_Travel actual 600
+PART REBUILD V5_22_Torso_Tray result=True needs=0 solids=1
+PART ACTIVATE V5_22_Torso_Tray code=0
+PART SAVE RESULT V5_22_Torso_Tray result=True err=0 warning=0
+PART SAVED V5_22_Torso_Tray warning=0
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_22_Torso_Tray.SLDPRT
+MATE Rigid_V5_22_Torso_Tray
+RIGID shell imported V5_22_Torso_Tray
+PART REBUILD V5_23_Torso_Shoulder_Shelf result=True needs=0 solids=1
+PART ACTIVATE V5_23_Torso_Shoulder_Shelf code=0
+PART SAVE RESULT V5_23_Torso_Shoulder_Shelf result=True err=0 warning=0
+PART SAVED V5_23_Torso_Shoulder_Shelf warning=0
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_23_Torso_Shoulder_Shelf.SLDPRT
+MATE Rigid_V5_23_Torso_Shoulder_Shelf
+RIGID shell imported V5_23_Torso_Shoulder_Shelf
+PART REBUILD V5_25_Torso_Cover result=True needs=0 solids=1
+PART ACTIVATE V5_25_Torso_Cover code=0
+PART SAVE RESULT V5_25_Torso_Cover result=True err=0 warning=0
+PART SAVED V5_25_Torso_Cover warning=0
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V5\Parts\V5_25_Torso_Cover.SLDPRT
+MATE Rigid_V5_25_Torso_Cover
+RIGID shell imported V5_25_Torso_Cover
+RIGID VALIDATED ALL ACTIVE PARTS V5_Lowest mm=0
+REBUILD V5_Lowest result=True needs=0
+CARRIER V5_Lowest mm=0,0,0
+CONFIG V5_Lowest INTERFERENCE 0
+SCREEN V5_Lowest refreshed
+RIGID VALIDATED ALL ACTIVE PARTS V5_Middle mm=300
+REBUILD V5_Middle result=True needs=0
+CARRIER V5_Middle mm=0,0,300
+CONFIG V5_Middle INTERFERENCE 0
+RIGID VALIDATED ALL ACTIVE PARTS V5_Highest mm=600
+REBUILD V5_Highest result=True needs=0
+CARRIER V5_Highest mm=0,0,600
+CONFIG V5_Highest INTERFERENCE 0
+SCREEN V5_Highest refreshed
+RIGID VALIDATED ALL ACTIVE PARTS V5_Travel mm=300
+REBUILD V5_Travel result=True needs=0
+CARRIER V5_Travel mm=0,0,300
+CONFIG V5_Travel INTERFERENCE 0
+RIGID VALIDATED ALL ACTIVE PARTS SingleArm_Mode mm=300
+REBUILD SingleArm_Mode result=True needs=0
+CARRIER SingleArm_Mode mm=0,0,300
+CONFIG SingleArm_Mode INTERFERENCE 0
+SCREEN Single_Column_V5 refreshed
+RIGID VALIDATED ALL ACTIVE PARTS DualArm_Torso_Mode mm=300
+REBUILD DualArm_Torso_Mode result=True needs=0
+CARRIER DualArm_Torso_Mode mm=0,0,300
+CONFIG DualArm_Torso_Mode INTERFERENCE 0
+SCREEN DualArm_Torso_Mode refreshed
+RIGID COLUMN SAVED e=0 w=0
+REBUILD RIGID Both_Lowest result=True needs=0
+CARRIER RIGID Both_Lowest mm=350,0,0
+CONFIG RIGID Both_Lowest INTERFERENCE 0
+REBUILD RIGID Both_Middle result=True needs=0
+CARRIER RIGID Both_Middle mm=350,0,300
+CONFIG RIGID Both_Middle INTERFERENCE 0
+REBUILD RIGID Both_Highest result=True needs=0
+CARRIER RIGID Both_Highest mm=-350,0,600
+CONFIG RIGID Both_Highest INTERFERENCE 0
+SCREEN Dual_Column_Testbed_V5 refreshed
+RIGID TESTBED SAVED e=0 w=0
+TRAVEL PROBE target=310 carrier=300 block_delta=-1.66533453693773E-13 result=True
+TRAVEL PROBE target=100 carrier=300 block_delta=-1.66533453693773E-13 result=True
+TRAVEL PROBE target=-10 carrier=300 block_delta=-1.66533453693773E-13 result=True
+TRAVEL PROBE target=300 carrier=300 block_delta=-1.66533453693773E-13 result=True
+TRAVEL PROBE target=550 carrier=300 block_delta=-2.22044604925031E-13 result=True
+TRAVEL PROBE target=610 carrier=300 block_delta=-2.22044604925031E-13 result=True

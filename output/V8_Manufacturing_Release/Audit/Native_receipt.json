@@ -1,0 +1,17 @@
+{
+  "id": "8ceb0968-905a-4ce0-991b-e3eacc73774a",
+  "operation": "run_macro",
+  "state": "ok",
+  "solidworks_revision": "32.0.1",
+  "document_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\Dual_Column_BackToBack_V8.SLDASM",
+  "configuration": "V8_Arms_Middle_Panel_Mid",
+  "configurations": [
+    "V8_Arms_Lowest_Panel_Mid",
+    "V8_Arms_Middle_Panel_Mid",
+    "V8_Arms_Highest_Panel_Top",
+    "V8_Interactive_Travel"
+  ],
+  "component_count": 83,
+  "needs_rebuild": 0,
+  "dirty": true
+}

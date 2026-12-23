@@ -1,0 +1,17 @@
+{
+  "request": {
+    "id": "7387a801-7b77-4c5b-9bac-c38c48b48724",
+    "operation": "assembly_status",
+    "state": "queued",
+    "trigger_log": "parent: starting Win32 trigger\nchild: entered trigger\n0.031s SolidWorks inbox listener active, skipping keyboard input",
+    "task_file": "E:\\research\\robot_body\\mcp_server\\mcp_bridge\\inbox\\task.json",
+    "sendkeys": "^m"
+  },
+  "result": {
+    "id": "7387a801-7b77-4c5b-9bac-c38c48b48724",
+    "operation": "assembly_status",
+    "state": "ok",
+    "listener": "FGRelease",
+    "document_path": ""
+  }
+}

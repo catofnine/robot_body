@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1010" viewBox="0 0 1620 1010">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="12" y="12" width="1596" height="986" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="40" y="52" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="28" fill="#111">CalculiX 三维实体有限元振型 —— 150×150×5 铝方管 L=1130，顶端 40 kg</text>
+<text x="40" y="86" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="17" fill="#666">C3D8I 六面体 7,340 单元 / 13,124 节点 / 底端 120 节点全固定　振型按顶端位移归一化，放大显示　｜　2026-10-28</text>
+<line x1="220.0" y1="700.0" x2="220.0" y2="180.0" stroke="#c9ced6" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polygon points="207.0,700.0 206.2,687.5 206.8,675.0 207.7,662.5 208.7,650.0 209.7,637.5 210.7,625.0 211.9,612.5 213.2,600.0 214.5,587.5 216.0,575.0 217.6,562.5 219.3,550.0 221.2,537.5 223.1,525.0 225.1,512.5 227.2,500.0 229.4,487.5 231.7,475.0 234.1,462.5 236.6,450.0 239.1,437.5 241.7,425.0 244.4,412.5 247.1,399.9 249.9,387.4 252.8,374.9 255.7,362.4 258.7,349.9 261.7,337.4 264.8,324.9 267.9,312.4 271.0,299.9 274.2,287.4 277.4,274.9 280.6,262.4 283.8,249.9 287.1,237.4 290.4,224.9 293.6,212.4 296.9,199.9 297.5,197.7 299.7,188.9 302.0,180.0 328.0,180.0 325.7,188.9 323.5,197.7 322.9,199.9 319.6,212.4 316.4,224.9 313.1,237.4 309.8,249.9 306.6,262.4 303.4,274.9 300.2,287.4 297.0,299.9 293.9,312.4 290.8,324.9 287.7,337.4 284.7,349.9 281.7,362.4 278.8,374.9 275.9,387.4 273.1,399.9 270.4,412.5 267.7,425.0 265.1,437.5 262.6,450.0 260.1,462.5 257.7,475.0 255.4,487.5 253.2,500.0 251.1,512.5 249.1,525.0 247.2,537.5 245.3,550.0 243.6,562.5 242.0,575.0 240.5,587.5 239.2,600.0 237.9,612.5 236.7,625.0 235.7,637.5 234.7,650.0 233.7,662.5 232.8,675.0 232.2,687.5 233.0,700.0" fill="#cfe0ea" stroke="#3d6b86" stroke-width="1.8" fill-opacity="0.9"/>
+<polygon points="272.0,128.0 332.0,128.0 358.0,176.0 298.0,176.0" fill="#f0d9b8" stroke="#b8874a" stroke-width="1.6"/>
+<line x1="160.0" y1="700.0" x2="280.0" y2="700.0" stroke="#c8641a" stroke-width="3"/>
+<rect x="40.0" y="108.0" width="360.0" height="640.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="58.0" y="142.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">A · 第 1 阶  一阶弯曲  27.49 Hz</text>
+<text x="58.0" y="166.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">X 向与 Y 向同频简并（第 2 阶）</text>
+<text x="58.0" y="660.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">顶端 40 kg 质量块主导，</text>
+<text x="58.0" y="684.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">柱身基本为直线弯曲</text>
+<rect x="420.0" y="108.0" width="380.0" height="640.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="438.0" y="142.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">B · 第 3 阶  扭转  230.31 Hz</text>
+<text x="438.0" y="166.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">截面绕竖轴逐层旋转</text>
+<line x1="610.0" y1="700.0" x2="610.0" y2="180.0" stroke="#c9ced6" stroke-width="1.2" stroke-dasharray="5 5"/>
+<polygon points="568.0,742.0 652.0,742.0 652.0,658.0 568.0,658.0" fill="#e6eef4" stroke="#3d6b86" stroke-width="1.6"/>
+<polygon points="564.5,675.7 648.2,683.0 655.5,599.3 571.8,592.0" fill="#e6eef4" stroke="#3d6b86" stroke-width="1.6"/>
+<polygon points="561.3,609.0 644.1,623.6 658.7,540.9 575.9,526.3" fill="#e6eef4" stroke="#3d6b86" stroke-width="1.6"/>
+<polygon points="551.0,187.2 617.2,239.0 669.0,172.8 602.8,121.0" fill="#e6eef4" stroke="#3d6b86" stroke-width="1.6"/>
+<text x="438.0" y="660.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">质量块极转动惯量 Jp=150</text>
+<text x="438.0" y="684.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">kg·mm²，把扭转压到 230 Hz</text>
+<rect x="820.0" y="108.0" width="250.0" height="640.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="838.0" y="142.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">C · 第 4 阶  轴向</text>
+<text x="838.0" y="166.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">316.39 Hz</text>
+<line x1="945.0" y1="700.0" x2="945.0" y2="180.0" stroke="#c9ced6" stroke-width="1.2" stroke-dasharray="5 5"/>
+<rect x="930.0" y="231.9" width="30.0" height="468.1" rx="0" fill="#cfe0ea" stroke="#3d6b86" stroke-width="1.6"/>
+<rect x="911.0" y="181.9" width="68.0" height="48.0" rx="0" fill="#f0d9b8" stroke="#b8874a" stroke-width="1.6"/>
+<line x1="997.0" y1="207.9" x2="997.0" y2="240.0" stroke="#2e7d32" stroke-width="2.4"/>
+<polygon points="997.0,232.0 991.0,246.0 1003.0,246.0" fill="#2e7d32"/>
+<text x="838.0" y="660.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">整体上下伸缩，</text>
+<text x="838.0" y="684.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">与梁模型 325 Hz 吻合 3%</text>
+<line x1="1270.0" y1="700.0" x2="1270.0" y2="180.0" stroke="#c9ced6" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polygon points="1257.0,700.0 1254.9,687.5 1259.1,675.0 1264.5,662.5 1270.2,650.0 1275.9,637.5 1281.6,625.0 1287.4,612.5 1293.2,600.0 1299.1,587.5 1305.0,575.0 1310.7,562.5 1316.4,550.0 1321.8,537.5 1327.0,525.0 1331.8,512.5 1336.2,500.0 1340.1,487.5 1343.6,475.0 1346.5,462.5 1348.9,450.0 1350.6,437.5 1351.6,425.0 1352.0,412.5 1351.7,399.9 1350.7,387.4 1348.9,374.9 1346.5,362.4 1343.4,349.9 1339.5,337.4 1335.0,324.9 1329.9,312.4 1324.1,299.9 1317.6,287.4 1310.7,274.9 1303.1,262.4 1295.0,249.9 1286.5,237.4 1277.5,224.9 1268.3,212.4 1259.6,199.9 1258.2,197.7 1252.7,188.9 1247.1,180.0 1273.1,180.0 1278.7,188.9 1284.2,197.7 1285.6,199.9 1294.3,212.4 1303.5,224.9 1312.5,237.4 1321.0,249.9 1329.1,262.4 1336.7,274.9 1343.6,287.4 1350.1,299.9 1355.9,312.4 1361.0,324.9 1365.5,337.4 1369.4,349.9 1372.5,362.4 1374.9,374.9 1376.7,387.4 1377.7,399.9 1378.0,412.5 1377.6,425.0 1376.6,437.5 1374.9,450.0 1372.5,462.5 1369.6,475.0 1366.1,487.5 1362.2,500.0 1357.8,512.5 1353.0,525.0 1347.8,537.5 1342.4,550.0 1336.7,562.5 1331.0,575.0 1325.1,587.5 1319.2,600.0 1313.4,612.5 1307.6,625.0 1301.9,637.5 1296.2,650.0 1290.5,662.5 1285.1,675.0 1280.9,687.5 1283.0,700.0" fill="#cfe0ea" stroke="#3d6b86" stroke-width="1.8" fill-opacity="0.9"/>
+<polygon points="1217.1,128.0 1277.1,128.0 1303.1,176.0 1243.1,176.0" fill="#f0d9b8" stroke="#b8874a" stroke-width="1.6"/>
+<line x1="1210.0" y1="700.0" x2="1330.0" y2="700.0" stroke="#c8641a" stroke-width="3"/>
+<rect x="1090.0" y="108.0" width="360.0" height="640.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="1108.0" y="142.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">D · 第 5 阶  二阶弯曲  413.16 Hz</text>
+<text x="1108.0" y="166.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">S 形，中间一个反弯点</text>
+<text x="1108.0" y="660.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c8641a">梁模型给 569 Hz，偏高 27%</text>
+<text x="1108.0" y="684.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c8641a">因为漏了质量块转动惯量</text>
+<rect x="40.0" y="762.0" width="800.0" height="218.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.6"/>
+<text x="58.0" y="792.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="17" fill="#111" font-weight="bold">E · 前 6 阶（CalculiX 三维实体结果）</text>
+<text x="58.0" y="828.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">阶</text>
+<text x="108.0" y="828.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">频率 Hz</text>
+<text x="218.0" y="828.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">振型</text>
+<text x="348.0" y="828.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">说明</text>
+<line x1="58.0" y1="836.0" x2="828.0" y2="836.0" stroke="#333" stroke-width="1.4"/>
+<text x="58.0" y="862.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">1</text>
+<text x="108.0" y="862.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">27.49</text>
+<text x="218.0" y="862.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">弯曲</text>
+<text x="348.0" y="862.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">一阶弯曲（X/Y 简并）</text>
+<text x="58.0" y="881.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">2</text>
+<text x="108.0" y="881.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">27.49</text>
+<text x="218.0" y="881.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">弯曲</text>
+<text x="348.0" y="881.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">一阶弯曲（X/Y 简并）</text>
+<text x="58.0" y="900.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">3</text>
+<text x="108.0" y="900.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">230.31</text>
+<text x="218.0" y="900.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">扭转</text>
+<text x="348.0" y="900.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">扭转（质量块 Jp 主导）</text>
+<text x="58.0" y="919.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">4</text>
+<text x="108.0" y="919.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">316.39</text>
+<text x="218.0" y="919.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">轴向</text>
+<text x="348.0" y="919.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">轴向伸缩</text>
+<text x="58.0" y="938.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">5</text>
+<text x="108.0" y="938.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">413.16</text>
+<text x="218.0" y="938.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">弯曲</text>
+<text x="348.0" y="938.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">二阶弯曲</text>
+<text x="58.0" y="957.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">6</text>
+<text x="108.0" y="957.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">413.16</text>
+<text x="218.0" y="957.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">弯曲</text>
+<text x="348.0" y="957.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">二阶弯曲</text>
+<text x="870.0" y="792.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="17" fill="#111" font-weight="bold">关键结论</text>
+<text x="870.0" y="820.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">· 一阶 27.49 Hz（梁模型 29.83 / 解析 29.84）</text>
+<text x="870.0" y="844.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">  三者夹逼，工程取值 28~29 Hz</text>
+<text x="870.0" y="868.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">· 扭转 230 Hz，梁模型给 598 Hz 是错的</text>
+<text x="870.0" y="892.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">  原因：梁模型把 40 kg 当无转动惯量质点</text>
+<text x="870.0" y="916.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">· 前 6 阶顺序：弯曲(2)→扭转→轴向→弯曲(2)</text>
+<text x="870.0" y="940.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">· 一阶与丝杠 25 Hz 基频仅差 3 Hz，须加斜撑</text>
+</svg>

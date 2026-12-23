@@ -1,0 +1,36 @@
+R2 NATIVE｜原生检查待执行，严禁下料
+MCP 分发源码已更新，尚须将新版模块导入 SWP。原版 83 引用、62 种；方案 A 通过临时压缩左右侧筋核查，预期定高 81、Travel 80 个有效实例。原版 Travel 预期 82 个有效实例。核查过程中不保存压缩变更。原生运行日志将追加在本文末尾，revision=0 表示原版，revision=1 表示方案 A。若仅有旧版独立扫描记录，不得判为原生通过。
+下列为上轮含两侧筋的独立 OCCT 检查归档，仅供追溯。旧版白名单描述及右筋停发意见已由 R2 替代。
+
+V8 制造包｜仅限框架询价，严禁下料
+
+原生检查未执行。McpBridgeDispatcher.bas 的 AssertWorkFile 和 run_macro 仅允许 FEA。未打开原生总装，未改写引用。_staging 的 1 个 SLDASM 和 62 个 SLDPRT 与制造原件逐字节一致，仅证明副本齐全。原始验证日志在三个定高配置各记录 83 个引用，不能证明副本引用已重定向。ColumnV8.bas 对 Travel 明确执行锁销 SetSuppression2(0)，禁止宣称四态均无压缩。
+
+独立 OCCT 检查｜使用制造版 STEP 副本，按原 audit-v8.mjs 变换重构，按实例代号和数量与 INSERT 清单逐项匹配。仅检查所列离散姿态。原脚本对机械臂略过 isValid 检查。包围盒各轴重叠超过 0.0002 mm 才求交，报告交集体积超过 0.01 mm³ 的配对。未额外豁免任何配对，未建模紧固件不在检查范围。
+V8_Arms_Lowest_Panel_Mid   83 实例   0 对
+V8_Arms_Middle_Panel_Mid   83 实例   0 对
+V8_Arms_Highest_Panel_Top   83 实例   0 对
+V8_Interactive_Travel   82 实例   0 对
+asymmetric_low_high_panel_min   82 实例   0 对
+asymmetric_high_low_panel_max   82 实例   0 对
+
+侧筋溯源｜全局 mm
+V6 左右均为 60×10×140，左 Y −42…−32，右 Y 32…42，Z 36…176。V7 build-v7.mjs 第 89–96 行从 V6 导入。首刀 |X| 159.95…220.2，Y 31.8…42.2，Z 35.8…95.2。未镜像 Y，左侧去除 0，右侧去除 18083.429 mm³。左侧另切 Y −38.2…−31.8 和 −35.2…−31.8 的两级局部让位，两侧最后对缓冲区局部切除。V8 的 Extra_Global.tsv 沿用 V7-15，ColumnV8.bas 读入 STEP。重放后两侧与 V8 对称差体积绝对值均 < 1e-6 mm³。设计注释明确为根部传动避让，几何可复现，不能据此确认右侧切掉整个筋脚已获批准。
+左 X −220…−160，右 X 160…194.629。右筋底面 Z95.2 距法兰顶面 Z36 达 59.2，需复核根部焊接传力和 BK15 让位。坐标与各刀证据见 MCP.json、geometry.json。
+
+倒置电机｜V7 build-v7.mjs 第 141–142 行及 V8_19 STEP
+双侧轴心 X ±188，Y132。轴端 Z30，安装面 Z65，尾面 Z213.3。相对底座底面 Z0 尾面高度 213.3，轴端距底座上表面 10。加长方向 +Z，35/45 mm 后尾面 Z248.3/258.3。以 80×80 截面扩展，对全部其他组件扫掠包围盒检查。Y129/132/135 时，离承载板横向至少约 6/9/12 mm。Y132 时尾部投影与后跨板 Y92 齐边，按后板 Z520 保守计轴向余量 306.7，加长后 271.7/261.7 mm。Y129 时投影重叠，Y135 时上方未见同投影障碍。仅机身加长包络通过，不含接头、尾盖变化、制动线缆和拆装工具。
+
+维护可达性
+V8_11 为供应商包络，V7 build-v7.mjs 第107–114行的 V8_17 前身只建法兰、过孔和安装孔。最低位螺母 X 绝对值最大 217，承载板内面 222，外侧名义余量 5 mm，不能视为注油通道。需油嘴实物方向、伸出量、油枪与软管模型。未验证注油。
+V8_12 每侧 5×M5，PCD110。按 XI1305 既有姿态从局部 Y−182.005 沿 −Y 探入 60 mm。Ø4.7、5.4 直杆五孔均通过，Ø6 五孔各与臂座相交约 20.30 mm³，Ø8、10 亦受阻。该试验检查贯穿孔直杆，未验证真实扳手转角、螺帽、接杆和装配顺序。见 XI1305_Axial_Access_V8.json。
+NATIVE RUN 8ceb0968-905a-4ce0-991b-e3eacc73774a 2026/12/22 12:52:21 details E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Audit\Native_8ceb0968-905a-4ce0-991b-e3eacc73774a.txt
+V8_Arms_Lowest_Panel_Mid revision=0 active=83 hits=0
+V8_Arms_Lowest_Panel_Mid revision=1 active=81 hits=0
+V8_Arms_Middle_Panel_Mid revision=0 active=83 hits=0
+V8_Arms_Middle_Panel_Mid revision=1 active=81 hits=0
+V8_Arms_Highest_Panel_Top revision=0 active=83 hits=0
+V8_Arms_Highest_Panel_Top revision=1 active=81 hits=0
+V8_Interactive_Travel revision=0 active=82 hits=0
+V8_Interactive_Travel revision=1 active=80 hits=0
+TOTAL hits=0 openWarnings=0

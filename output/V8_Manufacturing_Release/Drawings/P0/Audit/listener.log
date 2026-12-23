@@ -1,0 +1,239 @@
+2026/12/22 20:59:41 READY P0Bridge
+2026/12/22 20:59:45 READY P0Bridge
+2026/12/22 20:59:47 Scan V8_01_Unified_Base
+2026/12/22 20:59:49 V8_01_Unified_Base derived STEP True e=0 w=0 
+2026/12/22 20:59:49 Scan V8_02_Column_L
+2026/12/22 20:59:51 V8_02_Column_L derived STEP True e=0 w=0 
+2026/12/22 20:59:51 Scan V8_02_Column_R
+2026/12/22 20:59:54 V8_02_Column_R derived STEP True e=0 w=0 
+2026/12/22 20:59:54 Scan V8_13_Unified_Flange_RevA
+2026/12/22 20:59:56 V8_13_Unified_Flange_RevA derived STEP True e=0 w=0 
+2026/12/22 20:59:56 Scan V8_15_Outer_Gusset_FrontL
+2026/12/22 20:59:58 V8_15_Outer_Gusset_FrontL derived STEP True e=0 w=0 
+2026/12/22 20:59:58 Scan V8_15_Outer_Gusset_FrontR
+2026/12/22 21:00:00 V8_15_Outer_Gusset_FrontR derived STEP True e=0 w=0 
+2026/12/22 21:00:00 Scan V8_15_Outer_Gusset_RearL
+2026/12/22 21:00:03 V8_15_Outer_Gusset_RearL derived STEP True e=0 w=0 
+2026/12/22 21:00:03 Scan V8_15_Outer_Gusset_RearR
+2026/12/22 21:00:05 V8_15_Outer_Gusset_RearR derived STEP True e=0 w=0 
+2026/12/22 21:00:05 Scan V8_27_Top_Bridge_Plate
+2026/12/22 21:00:08 V8_27_Top_Bridge_Plate derived STEP True e=0 w=0 
+2026/12/22 21:00:35 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:00:37 sheet True 
+2026/12/22 21:00:37 props 1 0.42 0.297
+2026/12/22 21:00:37 Error 1 4202 No view *Right
+2026/12/22 21:00:37 Error 2 4202 No view *Bottom
+2026/12/22 21:00:37 Error 3 4202 No view *Isometric
+2026/12/22 21:00:41 errors 3
+2026/12/22 21:00:42 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:00:44 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:00:50 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=False e=1 w=0
+2026/12/22 21:00:50 FATAL V8_15_Outer_Gusset_FrontL 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf
+2026/12/22 21:01:11 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:01:12 sheet True 
+2026/12/22 21:01:12 props 1 0.42 0.297
+2026/12/22 21:01:13 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:01:13 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:01:13 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:01:13 *前视 scale 0.1 box |.05156|.07106|.06444|.08894
+2026/12/22 21:01:14 *上视 scale 0.1 box |.09356|6.70599999999998E-02|.10644|9.29400000000002E-02
+2026/12/22 21:01:14 *左视 scale 0.1 box |.12106|.07106|.14694|.08894
+2026/12/22 21:01:14 Error 7 4202 No view *等轴测图
+2026/12/22 21:01:14 Error 8 4202 No view *右视图
+2026/12/22 21:01:14 Error 9 4202 No view *底视
+2026/12/22 21:01:16 errors 3
+2026/12/22 21:01:17 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:01:18 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:01:20 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=False e=1 w=0
+2026/12/22 21:01:20 FATAL V8_15_Outer_Gusset_FrontL 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf
+2026/12/22 21:01:54 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:01:56 sheet True 
+2026/12/22 21:01:56 props 1 0.42 0.297
+2026/12/22 21:01:56 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:01:56 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:01:57 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:01:57 errors 0
+2026/12/22 21:01:58 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:01:59 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:02:00 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=False e=1 w=0
+2026/12/22 21:02:00 FATAL V8_15_Outer_Gusset_FrontL 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf
+2026/12/22 21:02:30 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:02:31 FATAL V8_15_Outer_Gusset_FrontL 4202 A1-A3 only
+2026/12/22 21:02:45 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:02:46 sheet True 
+2026/12/22 21:02:46 props 1 0.42 0.297
+2026/12/22 21:02:46 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:02:46 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:02:47 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:02:47 errors 0
+2026/12/22 21:02:47 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:02:49 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:02:49 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=True e=0 w=0
+2026/12/22 21:03:10 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:03:11 sheet True 
+2026/12/22 21:03:11 props 1 0.42 0.297
+2026/12/22 21:03:12 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:03:12 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:03:13 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:03:13 errors 0
+2026/12/22 21:03:13 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:03:14 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:03:15 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=True e=0 w=0
+2026/12/22 21:03:42 Drawing V8_01_Unified_Base
+2026/12/22 21:03:44 sheet True 
+2026/12/22 21:03:44 props 1 0.594 0.42
+2026/12/22 21:03:44 *前视 scale 0.5 box |.0426|.1696|.3194|.3664
+2026/12/22 21:03:45 *左视 scale 0.5 box |.3216|.1696|.3484|.3664
+2026/12/22 21:03:45 *上视 scale 0.5 box |.0426|.1416|.3194|.1684
+2026/12/22 21:03:45 errors 0
+2026/12/22 21:03:46 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_01_Unified_Base_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:03:47 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_01_Unified_Base_SW.dwg saved=True e=0 w=0
+2026/12/22 21:03:49 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_01_Unified_Base_SW.pdf saved=False e=1 w=0
+2026/12/22 21:03:49 FATAL V8_01_Unified_Base 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_01_Unified_Base_SW.pdf
+2026/12/22 21:03:49 Drawing V8_02_Column_L
+2026/12/22 21:03:50 sheet True 
+2026/12/22 21:03:50 props 1 0.841 0.594
+2026/12/22 21:03:51 *下视 scale 0.25 box |.05712|.17861999375|.12088|.52738000625
+2026/12/22 21:03:51 *左视 scale 0.25 box |.163744987115295|.17861999375|.236255012884705|.52738000625
+2026/12/22 21:03:51 *前视 scale 0.25 box |.05712|8.07449871152949E-02|.12088|.153255012884705
+2026/12/22 21:03:52 *等轴测 scale 0.25 box |.174073008014037|.2387195644343|.455926991985963|.4512804355657
+2026/12/22 21:03:52 errors 0
+2026/12/22 21:03:53 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_02_Column_L_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:03:54 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_02_Column_L_SW.dwg saved=True e=0 w=0
+2026/12/22 21:03:56 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_02_Column_L_SW.pdf saved=False e=1 w=0
+2026/12/22 21:03:56 FATAL V8_02_Column_L 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_02_Column_L_SW.pdf
+2026/12/22 21:03:56 Drawing V8_13_Unified_Flange_RevA
+2026/12/22 21:03:57 sheet True 
+2026/12/22 21:03:57 props 1 0.594 0.42
+2026/12/22 21:03:58 *前视 scale 0.5 box |.0526|.1796|.3094|.3564
+2026/12/22 21:03:58 *左视 scale 0.5 box |.31259999375|.1796|.33740000625|.3564
+2026/12/22 21:03:58 *上视 scale 0.5 box |.0526|.15259999375|.3094|.17740000625
+2026/12/22 21:03:58 errors 0
+2026/12/22 21:03:59 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_13_Unified_Flange_RevA_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:00 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_13_Unified_Flange_RevA_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:01 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_13_Unified_Flange_RevA_SW.pdf saved=False e=1 w=0
+2026/12/22 21:04:01 FATAL V8_13_Unified_Flange_RevA 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_13_Unified_Flange_RevA_SW.pdf
+2026/12/22 21:04:01 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:04:03 sheet True 
+2026/12/22 21:04:03 props 1 0.42 0.297
+2026/12/22 21:04:03 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:04:03 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:04:04 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:04:04 errors 0
+2026/12/22 21:04:05 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:06 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:07 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=False e=1 w=0
+2026/12/22 21:04:07 FATAL V8_15_Outer_Gusset_FrontL 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf
+2026/12/22 21:04:07 Drawing V8_27_Top_Bridge_Plate
+2026/12/22 21:04:08 sheet True 
+2026/12/22 21:04:08 props 1 0.42 0.297
+2026/12/22 21:04:09 *前视 scale 0.5 box |.04006|.14506|.22194|.24694
+2026/12/22 21:04:09 *左视 scale 0.5 box |.229059999999978|.14506|.250940000000022|.24694
+2026/12/22 21:04:09 *上视 scale 0.5 box |.04006|.117059999999978|.22194|.138940000000022
+2026/12/22 21:04:09 errors 0
+2026/12/22 21:04:10 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_27_Top_Bridge_Plate_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:11 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_27_Top_Bridge_Plate_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:12 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_27_Top_Bridge_Plate_SW.pdf saved=False e=1 w=0
+2026/12/22 21:04:12 FATAL V8_27_Top_Bridge_Plate 4202 Save failed 1 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_27_Top_Bridge_Plate_SW.pdf
+2026/12/22 21:04:21 Drawing V8_01_Unified_Base
+2026/12/22 21:04:22 sheet True 
+2026/12/22 21:04:22 props 1 0.594 0.42
+2026/12/22 21:04:22 *前视 scale 0.5 box |.0426|.1696|.3194|.3664
+2026/12/22 21:04:23 *左视 scale 0.5 box |.3216|.1696|.3484|.3664
+2026/12/22 21:04:23 *上视 scale 0.5 box |.0426|.1416|.3194|.1684
+2026/12/22 21:04:23 errors 0
+2026/12/22 21:04:24 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_01_Unified_Base_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:25 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_01_Unified_Base_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:26 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_01_Unified_Base_SW.pdf saved=True e=0 w=0
+2026/12/22 21:04:26 Drawing V8_02_Column_L
+2026/12/22 21:04:27 sheet True 
+2026/12/22 21:04:27 props 1 0.841 0.594
+2026/12/22 21:04:28 *下视 scale 0.25 box |.05712|.17861999375|.12088|.52738000625
+2026/12/22 21:04:28 *左视 scale 0.25 box |.163744987115295|.17861999375|.236255012884705|.52738000625
+2026/12/22 21:04:29 *前视 scale 0.25 box |.05712|8.07449871152949E-02|.12088|.153255012884705
+2026/12/22 21:04:29 *等轴测 scale 0.25 box |.174073008014037|.2387195644343|.455926991985963|.4512804355657
+2026/12/22 21:04:29 errors 0
+2026/12/22 21:04:30 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_02_Column_L_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:32 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_02_Column_L_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:32 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_02_Column_L_SW.pdf saved=True e=0 w=0
+2026/12/22 21:04:33 Drawing V8_13_Unified_Flange_RevA
+2026/12/22 21:04:34 sheet True 
+2026/12/22 21:04:34 props 1 0.594 0.42
+2026/12/22 21:04:35 *前视 scale 0.5 box |.0526|.1796|.3094|.3564
+2026/12/22 21:04:35 *左视 scale 0.5 box |.31259999375|.1796|.33740000625|.3564
+2026/12/22 21:04:36 *上视 scale 0.5 box |.0526|.15259999375|.3094|.17740000625
+2026/12/22 21:04:36 errors 0
+2026/12/22 21:04:37 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_13_Unified_Flange_RevA_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:38 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_13_Unified_Flange_RevA_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:39 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_13_Unified_Flange_RevA_SW.pdf saved=True e=0 w=0
+2026/12/22 21:04:39 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:04:40 sheet True 
+2026/12/22 21:04:40 props 1 0.42 0.297
+2026/12/22 21:04:41 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:04:41 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:04:42 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:04:42 errors 0
+2026/12/22 21:04:42 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:44 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:44 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=True e=0 w=0
+2026/12/22 21:04:45 Drawing V8_27_Top_Bridge_Plate
+2026/12/22 21:04:46 sheet True 
+2026/12/22 21:04:46 props 1 0.42 0.297
+2026/12/22 21:04:47 *前视 scale 0.5 box |.04006|.14506|.22194|.24694
+2026/12/22 21:04:47 *左视 scale 0.5 box |.229059999999978|.14506|.250940000000022|.24694
+2026/12/22 21:04:47 *上视 scale 0.5 box |.04006|.117059999999978|.22194|.138940000000022
+2026/12/22 21:04:48 errors 0
+2026/12/22 21:04:48 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_27_Top_Bridge_Plate_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:04:49 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_27_Top_Bridge_Plate_SW.dwg saved=True e=0 w=0
+2026/12/22 21:04:50 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_27_Top_Bridge_Plate_SW.pdf saved=True e=0 w=0
+2026/12/22 21:06:00 Drawing V8_01_Unified_Base
+2026/12/22 21:06:01 sheet True 
+2026/12/22 21:06:01 props 1 0.594 0.42
+2026/12/22 21:06:02 *前视 scale 0.5 box |.0426|.1696|.3194|.3664
+2026/12/22 21:06:03 *左视 scale 0.5 box |.3216|.1696|.3484|.3664
+2026/12/22 21:06:03 *上视 scale 0.5 box |.0426|.1416|.3194|.1684
+2026/12/22 21:06:03 errors 0
+2026/12/22 21:06:04 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_01_Unified_Base_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:06:05 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_01_Unified_Base_SW.dwg saved=True e=0 w=0
+2026/12/22 21:06:06 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_01_Unified_Base_SW.pdf saved=True e=0 w=0
+2026/12/22 21:06:07 Drawing V8_02_Column_L
+2026/12/22 21:06:08 sheet True 
+2026/12/22 21:06:08 props 1 0.841 0.594
+2026/12/22 21:06:09 *下视 scale 0.25 box |.05712|.17861999375|.12088|.52738000625
+2026/12/22 21:06:09 *左视 scale 0.25 box |.163744987115295|.17861999375|.236255012884705|.52738000625
+2026/12/22 21:06:09 *前视 scale 0.25 box |.05712|8.07449871152949E-02|.12088|.153255012884705
+2026/12/22 21:06:10 *等轴测 scale 0.25 box |.271735734860545|.182325889993567|.358264265139455|.507674110006433
+2026/12/22 21:06:10 errors 0
+2026/12/22 21:06:11 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_02_Column_L_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:06:12 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_02_Column_L_SW.dwg saved=True e=0 w=0
+2026/12/22 21:06:13 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_02_Column_L_SW.pdf saved=True e=0 w=0
+2026/12/22 21:06:13 Drawing V8_13_Unified_Flange_RevA
+2026/12/22 21:06:15 sheet True 
+2026/12/22 21:06:15 props 1 0.594 0.42
+2026/12/22 21:06:15 *前视 scale 0.5 box |.0526|.1796|.3094|.3564
+2026/12/22 21:06:16 *左视 scale 0.5 box |.31259999375|.1796|.33740000625|.3564
+2026/12/22 21:06:16 *上视 scale 0.5 box |.0526|.15259999375|.3094|.17740000625
+2026/12/22 21:06:16 errors 0
+2026/12/22 21:06:17 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_13_Unified_Flange_RevA_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:06:18 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_13_Unified_Flange_RevA_SW.dwg saved=True e=0 w=0
+2026/12/22 21:06:19 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_13_Unified_Flange_RevA_SW.pdf saved=True e=0 w=0
+2026/12/22 21:06:19 Drawing V8_15_Outer_Gusset_FrontL
+2026/12/22 21:06:20 sheet True 
+2026/12/22 21:06:20 props 1 0.42 0.297
+2026/12/22 21:06:21 *右视 scale 1 box |.05906|.093059999999998|.13094|.244940000000002
+2026/12/22 21:06:21 *下视 scale 1 box |.16806|.093059999999998|.18994|.244940000000002
+2026/12/22 21:06:21 *等轴测 scale 0.7143 box |.260178521964883|.157693835156789|.347821478035117|.248306164843211
+2026/12/22 21:06:22 errors 0
+2026/12/22 21:06:22 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_15_Outer_Gusset_FrontL_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:06:23 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_15_Outer_Gusset_FrontL_SW.dwg saved=True e=0 w=0
+2026/12/22 21:06:24 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_15_Outer_Gusset_FrontL_SW.pdf saved=True e=0 w=0
+2026/12/22 21:06:24 Drawing V8_27_Top_Bridge_Plate
+2026/12/22 21:06:26 sheet True 
+2026/12/22 21:06:26 props 1 0.42 0.297
+2026/12/22 21:06:26 *前视 scale 0.5 box |.04006|.14506|.22194|.24694
+2026/12/22 21:06:26 *左视 scale 0.5 box |.229059999999978|.14506|.250940000000022|.24694
+2026/12/22 21:06:26 *上视 scale 0.5 box |.04006|.117059999999978|.22194|.138940000000022
+2026/12/22 21:06:27 errors 0
+2026/12/22 21:06:28 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\SLDDRW\V8_27_Top_Bridge_Plate_SW.SLDDRW saved=True e=0 w=0
+2026/12/22 21:06:29 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\DWG\V8_27_Top_Bridge_Plate_SW.dwg saved=True e=0 w=0
+2026/12/22 21:06:29 E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Audit\V8_27_Top_Bridge_Plate_SW.pdf saved=True e=0 w=0

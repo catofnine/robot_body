@@ -1,0 +1,348 @@
+REVISION 32.0.1
+PART REBUILD V8_01_Unified_Base result=True needs=0 solids=1
+PART ACTIVATE V8_01_Unified_Base code=0
+PART SAVE RESULT V8_01_Unified_Base result=True err=0 warning=0
+PART SAVED V8_01_Unified_Base warning=0
+PART REBUILD V8_13_Unified_Flange result=True needs=0 solids=1
+PART ACTIVATE V8_13_Unified_Flange code=0
+PART SAVE RESULT V8_13_Unified_Flange result=True err=0 warning=0
+PART SAVED V8_13_Unified_Flange warning=0
+PART REBUILD V8_27_Top_Bridge_Plate result=True needs=0 solids=1
+PART ACTIVATE V8_27_Top_Bridge_Plate code=0
+PART SAVE RESULT V8_27_Top_Bridge_Plate result=True err=0 warning=0
+PART SAVED V8_27_Top_Bridge_Plate warning=0
+PART REBUILD V8_25_Front_Tie_Plate_380 result=True needs=0 solids=1
+PART ACTIVATE V8_25_Front_Tie_Plate_380 code=0
+PART SAVE RESULT V8_25_Front_Tie_Plate_380 result=True err=0 warning=0
+PART SAVED V8_25_Front_Tie_Plate_380 warning=0
+PART REBUILD V8_25_Front_Tie_Plate_820 result=True needs=0 solids=1
+PART ACTIVATE V8_25_Front_Tie_Plate_820 code=0
+PART SAVE RESULT V8_25_Front_Tie_Plate_820 result=True err=0 warning=0
+PART SAVED V8_25_Front_Tie_Plate_820 warning=0
+PART REBUILD V8_26_Rear_Tie_Base result=True needs=0 solids=1
+PART ACTIVATE V8_26_Rear_Tie_Base code=0
+PART SAVE RESULT V8_26_Rear_Tie_Base result=True err=0 warning=0
+PART SAVED V8_26_Rear_Tie_Base warning=0
+PART REBUILD V8_02_Column_L result=True needs=0 solids=1
+PART ACTIVATE V8_02_Column_L code=0
+PART SAVE RESULT V8_02_Column_L result=True err=0 warning=0
+PART SAVED V8_02_Column_L warning=0
+PART REBUILD V8_02_Column_R result=True needs=0 solids=1
+PART ACTIVATE V8_02_Column_R code=0
+PART SAVE RESULT V8_02_Column_R result=True err=0 warning=0
+PART SAVED V8_02_Column_R warning=0
+PART REBUILD V8_06_Carrier result=True needs=0 solids=1
+PART ACTIVATE V8_06_Carrier code=0
+PART SAVE RESULT V8_06_Carrier result=True err=0 warning=0
+PART SAVED V8_06_Carrier warning=0
+PART REBUILD V8_12_Torso_Interface result=True needs=0 solids=1
+PART ACTIVATE V8_12_Torso_Interface code=0
+PART SAVE RESULT V8_12_Torso_Interface result=True err=0 warning=0
+PART SAVED V8_12_Torso_Interface warning=0
+PART REBUILD V8_28_Rear_Slide_Track_L result=True needs=0 solids=1
+PART ACTIVATE V8_28_Rear_Slide_Track_L code=0
+PART SAVE RESULT V8_28_Rear_Slide_Track_L result=True err=0 warning=0
+PART SAVED V8_28_Rear_Slide_Track_L warning=0
+PART REBUILD V8_36_POM_Wear_Strip_L1 result=True needs=0 solids=1
+PART ACTIVATE V8_36_POM_Wear_Strip_L1 code=0
+PART SAVE RESULT V8_36_POM_Wear_Strip_L1 result=True err=0 warning=0
+PART SAVED V8_36_POM_Wear_Strip_L1 warning=0
+PART REBUILD V8_36_POM_Wear_Strip_L2 result=True needs=0 solids=1
+PART ACTIVATE V8_36_POM_Wear_Strip_L2 code=0
+PART SAVE RESULT V8_36_POM_Wear_Strip_L2 result=True err=0 warning=0
+PART SAVED V8_36_POM_Wear_Strip_L2 warning=0
+PART REBUILD V8_28_Rear_Slide_Track_R result=True needs=0 solids=1
+PART ACTIVATE V8_28_Rear_Slide_Track_R code=0
+PART SAVE RESULT V8_28_Rear_Slide_Track_R result=True err=0 warning=0
+PART SAVED V8_28_Rear_Slide_Track_R warning=0
+PART REBUILD V8_36_POM_Wear_Strip_R1 result=True needs=0 solids=1
+PART ACTIVATE V8_36_POM_Wear_Strip_R1 code=0
+PART SAVE RESULT V8_36_POM_Wear_Strip_R1 result=True err=0 warning=0
+PART SAVED V8_36_POM_Wear_Strip_R1 warning=0
+PART REBUILD V8_36_POM_Wear_Strip_R2 result=True needs=0 solids=1
+PART ACTIVATE V8_36_POM_Wear_Strip_R2 code=0
+PART SAVE RESULT V8_36_POM_Wear_Strip_R2 result=True err=0 warning=0
+PART SAVED V8_36_POM_Wear_Strip_R2 warning=0
+PART REBUILD V8_29_Panel_Carriage result=True needs=0 solids=1
+PART ACTIVATE V8_29_Panel_Carriage code=0
+PART SAVE RESULT V8_29_Panel_Carriage result=True err=0 warning=0
+PART SAVED V8_29_Panel_Carriage warning=0
+PART REBUILD V8_32_Root_Motor_Mount_L result=True needs=0 solids=1
+PART ACTIVATE V8_32_Root_Motor_Mount_L code=0
+PART SAVE RESULT V8_32_Root_Motor_Mount_L result=True err=0 warning=0
+PART SAVED V8_32_Root_Motor_Mount_L warning=0
+PART REBUILD V8_35_Tensioner_Block_L result=True needs=0 solids=1
+PART ACTIVATE V8_35_Tensioner_Block_L code=0
+PART SAVE RESULT V8_35_Tensioner_Block_L result=True err=0 warning=0
+PART SAVED V8_35_Tensioner_Block_L warning=0
+PART REBUILD V8_38_Adjusting_Screw_L result=True needs=0 solids=1
+PART ACTIVATE V8_38_Adjusting_Screw_L code=0
+PART SAVE RESULT V8_38_Adjusting_Screw_L result=True err=0 warning=0
+PART SAVED V8_38_Adjusting_Screw_L warning=0
+PART REBUILD V8_32_Root_Motor_Mount_R result=True needs=0 solids=1
+PART ACTIVATE V8_32_Root_Motor_Mount_R code=0
+PART SAVE RESULT V8_32_Root_Motor_Mount_R result=True err=0 warning=0
+PART SAVED V8_32_Root_Motor_Mount_R warning=0
+PART REBUILD V8_35_Tensioner_Block_R result=True needs=0 solids=1
+PART ACTIVATE V8_35_Tensioner_Block_R code=0
+PART SAVE RESULT V8_35_Tensioner_Block_R result=True err=0 warning=0
+PART SAVED V8_35_Tensioner_Block_R warning=0
+PART REBUILD V8_38_Adjusting_Screw_R result=True needs=0 solids=1
+PART ACTIVATE V8_38_Adjusting_Screw_R code=0
+PART SAVE RESULT V8_38_Adjusting_Screw_R result=True err=0 warning=0
+PART SAVED V8_38_Adjusting_Screw_R warning=0
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_FrontL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_FrontR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_RearL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_RearR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_SideL.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_15_Outer_Gusset_SideR.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_31_Root_Bearing_Pedestal_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_19_Servo_Motor_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_33_Timing_Pulley_Screw_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_33_Timing_Pulley_Motor_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_34_Timing_Belt_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_35_Timing_Guard_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_31_Root_Bearing_Pedestal_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_19_Servo_Motor_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_33_Timing_Pulley_Screw_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_33_Timing_Pulley_Motor_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_34_Timing_Belt_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_35_Timing_Guard_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_01_Unified_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_13_Unified_Flange.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_27_Top_Bridge_Plate.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_25_Front_Tie_Plate_380.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_25_Front_Tie_Plate_820.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_26_Rear_Tie_Base.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_28_Rear_Slide_Track_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_36_POM_Wear_Strip_L1.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_36_POM_Wear_Strip_L2.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_28_Rear_Slide_Track_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_36_POM_Wear_Strip_R1.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_36_POM_Wear_Strip_R2.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_32_Root_Motor_Mount_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_35_Tensioner_Block_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_38_Adjusting_Screw_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_32_Root_Motor_Mount_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_35_Tensioner_Block_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_38_Adjusting_Screw_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_36_Upper_Float_Seat.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_02_Column_L.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_07_Block_Lower_Left.SLDPRT
+MATE V8_Rigid_L_V8_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_08_Block_Upper_Left.SLDPRT
+MATE V8_Rigid_L_V8_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_09_Block_Lower_Right.SLDPRT
+MATE V8_Rigid_L_V8_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_10_Block_Upper_Right.SLDPRT
+MATE V8_Rigid_L_V8_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_20_Fall_Arrestor_Left.SLDPRT
+MATE V8_Rigid_L_V8_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_20_Fall_Arrestor_Right.SLDPRT
+MATE V8_Rigid_L_V8_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_XI1305_Single.SLDPRT
+MATE V8_Rigid_L_V8_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_11_Nut.SLDPRT
+MATE V8_Rigid_L_V8_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_17_Nut_Bracket.SLDPRT
+MATE V8_Rigid_L_V8_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_12_Torso_Interface.SLDPRT
+MATE V8_Rigid_L_V8_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_03_Rail_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_04_Rail_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_05_Screw.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_14_Bearing_BK15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_14_Bearing_BF15.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_36_Upper_Float_Seat.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Lower_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Lower_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Upper_Left.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_21_Poly_Buffer_Upper_Right.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_02_Column_R.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_06_Carrier.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_07_Block_Lower_Left.SLDPRT
+MATE V8_Rigid_R_V8_07_Block_Lower_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_08_Block_Upper_Left.SLDPRT
+MATE V8_Rigid_R_V8_08_Block_Upper_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_09_Block_Lower_Right.SLDPRT
+MATE V8_Rigid_R_V8_09_Block_Lower_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_10_Block_Upper_Right.SLDPRT
+MATE V8_Rigid_R_V8_10_Block_Upper_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_20_Fall_Arrestor_Left.SLDPRT
+MATE V8_Rigid_R_V8_20_Fall_Arrestor_Left
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_20_Fall_Arrestor_Right.SLDPRT
+MATE V8_Rigid_R_V8_20_Fall_Arrestor_Right
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_XI1305_Single.SLDPRT
+MATE V8_Rigid_R_V8_XI1305_Single
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_11_Nut.SLDPRT
+MATE V8_Rigid_R_V8_11_Nut
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_17_Nut_Bracket.SLDPRT
+MATE V8_Rigid_R_V8_17_Nut_Bracket
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_12_Torso_Interface.SLDPRT
+MATE V8_Rigid_R_V8_12_Torso_Interface
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_29_Panel_Carriage.SLDPRT
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_30_Control_Panel.SLDPRT
+MATE V8_Rigid_Screen
+INSERT E:\research\robot_body\output\solidworks_fixed_column_V8\Parts\V8_31_Panel_Lock_Pin.SLDPRT
+MATE V8_Rigid_Pin
+MATE V8_Guide0_0
+MATE V8_Guide1_0
+MATE V8_Travel_Limit_0
+MATE V8_Guide0_1
+MATE V8_Guide1_1
+MATE V8_Travel_Limit_1
+MATE V8_Guide0_2
+MATE V8_Guide1_2
+MATE V8_Travel_Limit_2
+MATE V8_Height_0_0
+MATE V8_Height_1_0
+MATE V8_Height_2_0
+MATE V8_Height_0_1
+MATE V8_Height_1_1
+MATE V8_Height_2_1
+MATE V8_Height_0_2
+MATE V8_Height_1_2
+MATE V8_Height_2_2
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+ASSEMBLY SAVED E:\research\robot_body\output\solidworks_fixed_column_V8\Dual_Column_BackToBack_V8.SLDASM
+POSITION V8_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V8_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V8_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V8_Arms_Lowest_Panel_Mid
+INTERFERENCE V8_Arms_Lowest_Panel_Mid 0
+SCREEN Rear_Root_Full_V8
+SCREEN Rear_Tensioner_V8
+POSITION V8_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V8_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V8_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V8_Arms_Middle_Panel_Mid
+INTERFERENCE V8_Arms_Middle_Panel_Mid 0
+SCREEN Front_V8
+SCREEN Side_V8
+SCREEN Top_Optics_V8
+SCREEN Isometric_V8
+POSITION V8_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V8_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V8_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V8_Arms_Highest_Panel_Top
+INTERFERENCE V8_Arms_Highest_Panel_Top 0
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V8_Interactive_Travel group=0 z_mm=300
+POSITION V8_Interactive_Travel group=1 z_mm=300
+POSITION V8_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V8_Interactive_Travel
+INTERFERENCE V8_Interactive_Travel 0
+FINAL SAVE e=0 w=0
+COMPLETE
+PART CHECK V8_01_Unified_Base.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_02_Column_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_02_Column_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_03_Rail_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_04_Rail_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_05_Screw.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_06_Carrier.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_07_Block_Lower_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_08_Block_Upper_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_09_Block_Lower_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_10_Block_Upper_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_11_Nut.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_12_Torso_Interface.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_13_Unified_Flange.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_14_Bearing_BF15.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_14_Bearing_BK15.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_15_Outer_Gusset_FrontL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_15_Outer_Gusset_FrontR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_15_Outer_Gusset_RearL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_15_Outer_Gusset_RearR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_15_Outer_Gusset_SideL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_15_Outer_Gusset_SideR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_17_Nut_Bracket.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_19_Servo_Motor_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_19_Servo_Motor_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_20_Fall_Arrestor_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_20_Fall_Arrestor_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_21_Poly_Buffer_Lower_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_21_Poly_Buffer_Lower_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_21_Poly_Buffer_Upper_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_21_Poly_Buffer_Upper_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_25_Front_Tie_Plate_380.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_25_Front_Tie_Plate_820.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_26_Rear_Tie_Base.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_27_Top_Bridge_Plate.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_28_Rear_Slide_Track_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_28_Rear_Slide_Track_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_29_Panel_Carriage.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_30_Control_Panel.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_31_Panel_Lock_Pin.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_31_Root_Bearing_Pedestal_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_31_Root_Bearing_Pedestal_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_32_Root_Motor_Mount_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_32_Root_Motor_Mount_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_33_Timing_Pulley_Motor_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_33_Timing_Pulley_Motor_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_33_Timing_Pulley_Screw_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_33_Timing_Pulley_Screw_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_34_Timing_Belt_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_34_Timing_Belt_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_35_Tensioner_Block_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_35_Tensioner_Block_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_35_Timing_Guard_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_35_Timing_Guard_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_36_POM_Wear_Strip_L1.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_36_POM_Wear_Strip_L2.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_36_POM_Wear_Strip_R1.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_36_POM_Wear_Strip_R2.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_36_Upper_Float_Seat.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_38_Adjusting_Screw_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_38_Adjusting_Screw_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V8_XI1305_Single.SLDPRT rebuilt=True solids=14 needs=0
+PART CHECK COMPLETE files=62
+SCREEN Top_Optics_V8 local
+SCREEN Rear_Tensioner_Oblique_V8
+SCREEN Carrier_Stack_V8
+PART REBUILD V8_13_Unified_Flange_RevA result=True needs=0 solids=1
+PART ACTIVATE V8_13_Unified_Flange_RevA code=0
+PART SAVE RESULT V8_13_Unified_Flange_RevA result=True err=0 warning=0
+PART SAVED V8_13_Unified_Flange_RevA warning=0
+REVISED FLANGE SAVED e=0 w=0
+REVISED POSITION V8_Arms_Lowest_Panel_Mid V8_06_Carrier-1 z_mm=0
+REVISED POSITION V8_Arms_Lowest_Panel_Mid V8_06_Carrier-2 z_mm=0
+REVISED POSITION V8_Arms_Lowest_Panel_Mid V8_29_Panel_Carriage-1 z_mm=900
+REVISED REFERENCES V8_Arms_Lowest_Panel_Mid count=83 all V8
+INTERFERENCE V8_Arms_Lowest_Panel_Mid 0
+REVISED POSITION V8_Arms_Middle_Panel_Mid V8_06_Carrier-1 z_mm=300
+REVISED POSITION V8_Arms_Middle_Panel_Mid V8_06_Carrier-2 z_mm=300
+REVISED POSITION V8_Arms_Middle_Panel_Mid V8_29_Panel_Carriage-1 z_mm=900
+REVISED REFERENCES V8_Arms_Middle_Panel_Mid count=83 all V8
+INTERFERENCE V8_Arms_Middle_Panel_Mid 0
+REVISED POSITION V8_Arms_Highest_Panel_Top V8_06_Carrier-1 z_mm=600
+REVISED POSITION V8_Arms_Highest_Panel_Top V8_06_Carrier-2 z_mm=600
+REVISED POSITION V8_Arms_Highest_Panel_Top V8_29_Panel_Carriage-1 z_mm=1150
+REVISED REFERENCES V8_Arms_Highest_Panel_Top count=83 all V8
+INTERFERENCE V8_Arms_Highest_Panel_Top 0
+REVISED LIMIT 0 min/max=0/600
+REVISED LIMIT 1 min/max=0/600
+REVISED LIMIT 2 min/max=650/1150
+REVISED POSITION V8_Interactive_Travel V8_06_Carrier-1 z_mm=300
+REVISED POSITION V8_Interactive_Travel V8_29_Panel_Carriage-1 z_mm=900
+REVISED POSITION V8_Interactive_Travel V8_06_Carrier-2 z_mm=300
+INTERFERENCE V8_Interactive_Travel 0
+REVISED TRAVEL READ PASS
+SCREEN Top_Optics_V8 local
+SCREEN Rear_Tensioner_Oblique_V8
+SCREEN Carrier_Stack_V8

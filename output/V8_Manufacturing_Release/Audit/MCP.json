@@ -1,0 +1,162 @@
+{
+  "V6_15_Outer_Gusset_SideL_Final": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V6_15_Outer_Gusset_SideL_Final.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -220.0000001,
+      -42.0000001,
+      35.9999998999801
+    ],
+    "max_mm": [
+      -159.99999989998693,
+      -31.9999999,
+      176.0000001000079
+    ],
+    "size_mm": [
+      60.00000020001306,
+      10.000000200000002,
+      140.00000020002778
+    ],
+    "volume_mm3": 24812.77609523799
+  },
+  "V6_15_Outer_Gusset_SideR_Final": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V6_15_Outer_Gusset_SideR_Final.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      159.9999999,
+      31.9999999,
+      35.99999989999697
+    ],
+    "max_mm": [
+      220.0000001,
+      42.0000001,
+      176.0000001000079
+    ],
+    "size_mm": [
+      60.00000019999999,
+      10.000000200000002,
+      140.00000020001093
+    ],
+    "volume_mm3": 24812.776095241174
+  },
+  "V8_15_Outer_Gusset_SideL": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_15_Outer_Gusset_SideL.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -220.0000001,
+      -42.0000001,
+      35.9999998999901
+    ],
+    "max_mm": [
+      -159.99999989998693,
+      -31.9999999,
+      176.0000001000079
+    ],
+    "size_mm": [
+      60.00000020001306,
+      10.000000200000002,
+      140.00000020001778
+    ],
+    "volume_mm3": 15302.514380953755
+  },
+  "V8_15_Outer_Gusset_SideR": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_15_Outer_Gusset_SideR.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      159.9999999,
+      31.9999999,
+      95.19999989999899
+    ],
+    "max_mm": [
+      194.62857152858052,
+      42.0000001,
+      176.0000001000079
+    ],
+    "size_mm": [
+      34.62857162858052,
+      10.000000200000002,
+      80.80000020000891
+    ],
+    "volume_mm3": 6177.461809526557
+  },
+  "V8_19_Servo_Motor_L": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_19_Servo_Motor_L.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -228.0000001,
+      91.9999999,
+      29.9999999
+    ],
+    "max_mm": [
+      -147.9999999,
+      172.0000001,
+      213.3000001
+    ],
+    "size_mm": [
+      80.00000019999999,
+      80.00000019999999,
+      183.3000002
+    ],
+    "volume_mm3": 959043.5057945272
+  },
+  "V8_19_Servo_Motor_R": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_19_Servo_Motor_R.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      147.9999999,
+      91.9999999,
+      29.9999999
+    ],
+    "max_mm": [
+      228.0000001,
+      172.0000001,
+      213.3000001
+    ],
+    "size_mm": [
+      80.00000019999999,
+      80.00000019999999,
+      183.3000002
+    ],
+    "volume_mm3": 959043.5057945272
+  },
+  "V8_06_Carrier": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_06_Carrier.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -83.0000001,
+      -162.0000001,
+      184.9999999
+    ],
+    "max_mm": [
+      83.0000001,
+      -141.9999999,
+      575.0000001
+    ],
+    "size_mm": [
+      166.0000002,
+      20.000000199999988,
+      390.00000019999993
+    ],
+    "volume_mm3": 1280357.79809446
+  },
+  "V8_17_Nut_Bracket": {
+    "file_path": "E:\\research\\robot_body\\output\\V8_Manufacturing_Release\\_staging\\STEP\\V8_17_Nut_Bracket.step",
+    "kernel": "occt.ts",
+    "min_mm": [
+      -32.0000001,
+      -142.0000001,
+      360.9999999
+    ],
+    "max_mm": [
+      32.0000001,
+      -78.9999999,
+      408.0000001
+    ],
+    "size_mm": [
+      64.0000002,
+      63.00000019999999,
+      47.000000200000045
+    ],
+    "volume_mm3": 17175.28645299545
+  }
+}

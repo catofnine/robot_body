@@ -1,0 +1,85 @@
+{
+  "scope": "Xi1305 as supplied, fixed joint pose; simple axial access cylinders, no hex-key swing, cable, connector or actual tool envelope; equivalent under the two column rigid transforms",
+  "results": [
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    }
+  ]
+}

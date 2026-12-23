@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1000" viewBox="0 0 1620 1000">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="12" y="12" width="1596" height="976" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="40" y="52" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="27" fill="#111">整机框架模态 —— 双臂 20 kg 重心位置参数化扫描（CalculiX B32R）</text>
+<text x="40" y="86" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="16" fill="#666">双立柱 150×150×5 + 过渡板 + 顶部横梁 + 2×20 kg 有效载荷 + 2×20 kg 机械臂　｜　10 工况　｜　2026-10-28</text>
+<rect x="40.0" y="108.0" width="740.0" height="560.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="58.0" y="142.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">A · 各工况一阶频率（含 25 Hz 丝杠激励线）</text>
+<line x1="535.0" y1="176.0" x2="535.0" y2="736.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="535.0" y="168.0" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="13" fill="#c0392b">25 Hz 丝杠基频</text>
+<line x1="740.0" y1="176.0" x2="740.0" y2="736.0" stroke="#e08e0b" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="740.0" y="168.0" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="13" fill="#e08e0b">50 Hz 二次谐波</text>
+<text x="58.0" y="208.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">无机械臂（基准）</text>
+<rect x="330.0" y="194.0" width="262.7" height="22" fill="#3d6b86" fill-opacity="0.85"/>
+<text x="600.7" y="210.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">32.04</text>
+<text x="58.0" y="248.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=100  θ=0  z=1228</text>
+<rect x="330.0" y="234.0" width="210.7" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="548.7" y="250.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">25.70</text>
+<text x="58.0" y="288.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=300  θ=0  z=1228</text>
+<rect x="330.0" y="274.0" width="210.0" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="548.0" y="290.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">25.62</text>
+<text x="58.0" y="328.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500  θ=0  z=1228</text>
+<rect x="330.0" y="314.0" width="208.0" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="546.0" y="330.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">25.37</text>
+<text x="58.0" y="368.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=700  θ=0  z=1228</text>
+<rect x="330.0" y="354.0" width="204.3" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="542.3" y="370.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">24.91</text>
+<text x="58.0" y="408.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500  θ=45  z=1228</text>
+<rect x="330.0" y="394.0" width="201.6" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="539.6" y="410.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">24.58</text>
+<text x="58.0" y="448.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500  θ=90  z=1228</text>
+<rect x="330.0" y="434.0" width="195.2" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="533.2" y="450.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">23.81</text>
+<text x="58.0" y="488.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500  θ=0  z=1100</text>
+<rect x="330.0" y="474.0" width="220.8" height="22" fill="#4a8f7a" fill-opacity="0.85"/>
+<text x="558.8" y="490.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">26.93</text>
+<text x="58.0" y="528.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500  θ=0  z=1350</text>
+<rect x="330.0" y="514.0" width="195.8" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="533.8" y="530.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">23.88</text>
+<text x="58.0" y="568.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500  θ=0  z=1500</text>
+<rect x="330.0" y="554.0" width="181.2" height="22" fill="#c0392b" fill-opacity="0.85"/>
+<text x="519.2" y="570.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">22.10</text>
+<text x="58.0" y="608.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 无臂</text>
+<rect x="330.0" y="594.0" width="297.0" height="22" fill="#2e7d32" fill-opacity="0.85"/>
+<text x="635.0" y="610.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">36.22</text>
+<text x="58.0" y="648.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 r=500</text>
+<rect x="330.0" y="634.0" width="235.3" height="22" fill="#2e7d32" fill-opacity="0.85"/>
+<text x="573.3" y="650.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">28.69</text>
+<text x="58.0" y="688.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 r=700</text>
+<rect x="330.0" y="674.0" width="229.7" height="22" fill="#2e7d32" fill-opacity="0.85"/>
+<text x="567.7" y="690.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">28.02</text>
+<text x="58.0" y="728.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 z=1500</text>
+<rect x="330.0" y="714.0" width="203.3" height="22" fill="#2e7d32" fill-opacity="0.85"/>
+<text x="541.3" y="730.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#111">24.80</text>
+<text x="58.0" y="636.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="13" fill="#666">蓝＝基准　红＝低于 26 Hz（与 25 Hz 激励重叠风险）</text>
+<rect x="800.0" y="108.0" width="780.0" height="560.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="818.0" y="142.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">B · 前 4 阶频率 (Hz)</text>
+<text x="818.0" y="178.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">工况</text>
+<text x="1068.0" y="178.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">f1</text>
+<text x="1178.0" y="178.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">f2</text>
+<text x="1288.0" y="178.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">f3</text>
+<text x="1398.0" y="178.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">f4</text>
+<line x1="818.0" y1="186.0" x2="1538.0" y2="186.0" stroke="#333" stroke-width="1.4"/>
+<text x="818.0" y="212.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">无机械臂（基准）</text>
+<text x="1068.0" y="212.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">32.04</text>
+<text x="1178.0" y="212.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">49.26</text>
+<text x="1288.0" y="212.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">93.13</text>
+<text x="1398.0" y="212.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">305.46</text>
+<text x="818.0" y="252.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=100</text>
+<text x="1068.0" y="252.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">25.70</text>
+<text x="1178.0" y="252.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">39.12</text>
+<text x="1288.0" y="252.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">60.45</text>
+<text x="1398.0" y="252.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">275.58</text>
+<text x="818.0" y="292.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=300</text>
+<text x="1068.0" y="292.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">25.62</text>
+<text x="1178.0" y="292.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">38.73</text>
+<text x="1288.0" y="292.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">44.88</text>
+<text x="1398.0" y="292.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">154.56</text>
+<text x="818.0" y="332.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500</text>
+<text x="1068.0" y="332.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">25.37</text>
+<text x="1178.0" y="332.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">34.61</text>
+<text x="1288.0" y="332.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">37.97</text>
+<text x="1398.0" y="332.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">98.65</text>
+<text x="818.0" y="372.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=700</text>
+<text x="1068.0" y="372.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">24.91</text>
+<text x="1178.0" y="372.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">27.76</text>
+<text x="1288.0" y="372.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">36.72</text>
+<text x="1398.0" y="372.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">71.89</text>
+<text x="818.0" y="412.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500</text>
+<text x="1068.0" y="412.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">24.58</text>
+<text x="1178.0" y="412.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">33.35</text>
+<text x="1288.0" y="412.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">43.36</text>
+<text x="1398.0" y="412.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">87.39</text>
+<text x="818.0" y="452.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500</text>
+<text x="1068.0" y="452.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">23.81</text>
+<text x="1178.0" y="452.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">33.75</text>
+<text x="1288.0" y="452.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">56.04</text>
+<text x="1398.0" y="452.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">83.95</text>
+<text x="818.0" y="492.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500</text>
+<text x="1068.0" y="492.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">26.93</text>
+<text x="1178.0" y="492.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">35.80</text>
+<text x="1288.0" y="492.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">39.28</text>
+<text x="1398.0" y="492.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">91.38</text>
+<text x="818.0" y="532.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500</text>
+<text x="1068.0" y="532.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">23.88</text>
+<text x="1178.0" y="532.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">33.34</text>
+<text x="1288.0" y="532.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">36.65</text>
+<text x="1398.0" y="532.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">102.31</text>
+<text x="818.0" y="572.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">r=500</text>
+<text x="1068.0" y="572.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">22.10</text>
+<text x="1178.0" y="572.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">31.66</text>
+<text x="1288.0" y="572.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">34.95</text>
+<text x="1398.0" y="572.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">92.06</text>
+<text x="818.0" y="612.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 无臂</text>
+<text x="1068.0" y="612.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">36.22</text>
+<text x="1178.0" y="612.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">89.63</text>
+<text x="1288.0" y="612.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">96.35</text>
+<text x="1398.0" y="612.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">308.46</text>
+<text x="818.0" y="652.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 r=500</text>
+<text x="1068.0" y="652.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">28.69</text>
+<text x="1178.0" y="652.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">35.92</text>
+<text x="1288.0" y="652.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">65.31</text>
+<text x="1398.0" y="652.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">98.99</text>
+<text x="818.0" y="692.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 r=700</text>
+<text x="1068.0" y="692.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">28.02</text>
+<text x="1178.0" y="692.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">28.78</text>
+<text x="1288.0" y="692.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">58.04</text>
+<text x="1398.0" y="692.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">72.53</text>
+<text x="818.0" y="732.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">★斜撑 z=1500</text>
+<text x="1068.0" y="732.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c0392b">24.80</text>
+<text x="1178.0" y="732.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">32.68</text>
+<text x="1288.0" y="732.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">57.17</text>
+<text x="1398.0" y="732.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">97.51</text>
+<text x="818.0" y="640.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="13" fill="#666">θ 为机械臂相对"向外"方向的水平夹角；z 为质心高度</text>
+<rect x="40.0" y="690.0" width="1540.0" height="260.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.6"/>
+<text x="58.0" y="722.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">C · 结论</text>
+<text x="58.0" y="758.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">· 无机械臂基准 32.09 Hz → 装上双臂后降到 22.13~26.97 Hz，降幅 16~31%</text>
+<text x="58.0" y="794.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">· 一阶主要由"质量"决定：r 从 100 增到 700 mm，f1 只从 25.74 降到 24.95（−3%）</text>
+<text x="58.0" y="830.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8642b">· 但高阶模态对 r 极敏感：f4 从 305.58（无臂）降到 71.90 Hz（r=700），降幅 76%</text>
+<text x="58.0" y="866.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c0392b">· 质心高度是最强影响因子：z 从 1100 升到 1500 mm，f1 从 26.97 降到 22.13 Hz（−18%）</text>
+<text x="58.0" y="902.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c0392b">· ★ 全部带臂工况 f1 均低于 26 Hz，与丝杠 25 Hz 基频重叠 —— 共振风险成立，必须加斜撑或降质心</text>
+</svg>

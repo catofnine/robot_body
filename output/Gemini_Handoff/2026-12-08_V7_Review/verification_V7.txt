@@ -1,0 +1,147 @@
+V7 验证原始读回 · 2026-12-08
+SolidWorks 2024 SP0.1 (32.0.1)
+
+V6 formal CAD manifest: 42 matches
+Historical comparison baseline: 468 files; writable in preflight: 352
+Historical files compared: 468; differences: 0
+
+OCCT B-rep STEP 静态检查
+V7_Arms_Lowest_Panel_Mid L=0 R=0 Panel=900 LockPin=True count=0
+V7_Arms_Middle_Panel_Mid L=300 R=300 Panel=900 LockPin=True count=0
+V7_Arms_Highest_Panel_Top L=600 R=600 Panel=1150 LockPin=True count=0
+V7_Interactive_Travel L=300 R=300 Panel=900 LockPin=False count=0
+asymmetric_low_high_panel_min L=0 R=600 Panel=650 LockPin=False count=0
+asymmetric_high_low_panel_max L=600 R=0 Panel=1150 LockPin=False count=0
+
+连续行程扫掠包围盒保守下界 (mm)
+motor_carrier: 9.000 (V7_06_Carrier:L / V7_19_Servo_Motor_L)
+motor_rear_gusset: 33.000 (V7_19_Servo_Motor_L / V7_15_Outer_Gusset_RearL)
+arms_gussets: 9.220 (V7_06_Carrier:L / V7_15_Outer_Gusset_SideL)
+arms_bridge: 131.668 (V7_XI1305_Single:L / V7_27_Top_Bridge_Plate)
+panel_motor_coupling: 346.324 (V7_30_Control_Panel / V7_19_Servo_Motor_L)
+panel_rear_gussets: 383.531 (V7_30_Control_Panel / V7_15_Outer_Gusset_RearL)
+Screw tip to bridge underside: 28 mm; lowest carrier to BK15: 90 mm; lowest carrier to lower buffer: 70 mm.
+XI1305 compound is read and used as supplied. OCCT aggregate isValid does not pass; source arm recurses as native multibody.
+
+SolidWorks 执行记录（含早期导入调试过程）
+REVISION 32.0.1
+PART REBUILD V7_02_Column result=True needs=0 solids=1
+ERROR import STEP into V7 (4101) Expected part V7_13_Unified_Flange
+REVISION 32.0.1
+PART REBUILD V7_13_Unified_Flange result=True needs=0 solids=1
+PART REBUILD V7_15_Outer_Gusset_SideL result=True needs=0 solids=1
+PART REBUILD V7_15_Outer_Gusset_SideR result=True needs=0 solids=1
+PART REBUILD V7_27_Top_Bridge_Plate result=True needs=0 solids=1
+PART REBUILD V7_05_Screw result=True needs=0 solids=1
+PART REBUILD V7_11_Nut result=True needs=0 solids=1
+PART REBUILD V7_17_Nut_Bracket result=True needs=0 solids=1
+PART REBUILD V7_14_Bearing_BK15 result=True needs=0 solids=1
+PART REBUILD V7_14_Bearing_BF15 result=True needs=0 solids=1
+PART REBUILD V7_36_Upper_Float_Seat result=True needs=0 solids=1
+PART REBUILD V7_21_Poly_Buffer_Lower_Left result=True needs=0 solids=1
+PART REBUILD V7_21_Poly_Buffer_Lower_Right result=True needs=0 solids=1
+PART REBUILD V7_21_Poly_Buffer_Upper_Left result=True needs=0 solids=1
+PART REBUILD V7_21_Poly_Buffer_Upper_Right result=True needs=0 solids=1
+PART REBUILD V7_31_Root_Bearing_Pedestal_L result=True needs=0 solids=1
+PART REBUILD V7_32_Root_Motor_Mount_L result=True needs=0 solids=1
+PART REBUILD V7_19_Servo_Motor_L result=True needs=0 solids=1
+PART REBUILD V7_33_Timing_Pulley_Screw_L result=True needs=0 solids=1
+PART REBUILD V7_33_Timing_Pulley_Motor_L result=True needs=0 solids=1
+PART REBUILD V7_34_Timing_Belt_L result=True needs=0 solids=1
+PART REBUILD V7_35_Timing_Guard_L result=True needs=0 solids=1
+PART REBUILD V7_31_Root_Bearing_Pedestal_R result=True needs=0 solids=1
+PART REBUILD V7_32_Root_Motor_Mount_R result=True needs=0 solids=1
+PART REBUILD V7_19_Servo_Motor_R result=True needs=0 solids=1
+PART REBUILD V7_33_Timing_Pulley_Screw_R result=True needs=0 solids=1
+PART REBUILD V7_33_Timing_Pulley_Motor_R result=True needs=0 solids=1
+PART REBUILD V7_34_Timing_Belt_R result=True needs=0 solids=1
+PART REBUILD V7_35_Timing_Guard_R result=True needs=0 solids=1
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V7_Arms_Lowest_Panel_Mid group=0 z_mm=0
+POSITION V7_Arms_Lowest_Panel_Mid group=1 z_mm=0
+POSITION V7_Arms_Lowest_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V7_Arms_Lowest_Panel_Mid
+INTERFERENCE V7_Arms_Lowest_Panel_Mid 0
+SCREEN Rear_Root_Full_V7
+SCREEN Rear_Root_Drive_V7
+POSITION V7_Arms_Middle_Panel_Mid group=0 z_mm=300
+POSITION V7_Arms_Middle_Panel_Mid group=1 z_mm=300
+POSITION V7_Arms_Middle_Panel_Mid group=2 z_mm=900
+POSE VERIFIED V7_Arms_Middle_Panel_Mid
+INTERFERENCE V7_Arms_Middle_Panel_Mid 0
+SCREEN Front_V7
+SCREEN Side_V7
+SCREEN Top_Optics_V7
+SCREEN Isometric_V7
+POSITION V7_Arms_Highest_Panel_Top group=0 z_mm=600
+POSITION V7_Arms_Highest_Panel_Top group=1 z_mm=600
+POSITION V7_Arms_Highest_Panel_Top group=2 z_mm=1150
+POSE VERIFIED V7_Arms_Highest_Panel_Top
+INTERFERENCE V7_Arms_Highest_Panel_Top 0
+LIMIT 0 start/min/max_mm=300/0/600
+LIMIT 1 start/min/max_mm=300/0/600
+LIMIT 2 start/min/max_mm=900/650/1150
+POSITION V7_Interactive_Travel group=0 z_mm=300
+POSITION V7_Interactive_Travel group=1 z_mm=300
+POSITION V7_Interactive_Travel group=2 z_mm=900
+POSE VERIFIED V7_Interactive_Travel
+INTERFERENCE V7_Interactive_Travel 0
+FINAL SAVE e=0 w=0
+PART CHECK V7_01_Unified_Base.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_02_Column.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_03_Rail_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_04_Rail_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_05_Screw.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_06_Carrier.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_07_Block_Lower_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_08_Block_Upper_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_09_Block_Lower_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_10_Block_Upper_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_11_Nut.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_12_Torso_Interface.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_13_Unified_Flange.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_14_Bearing_BF15.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_14_Bearing_BK15.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_FrontL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_FrontR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_RearL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_RearR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_SideL.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_15_Outer_Gusset_SideR.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_17_Nut_Bracket.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_19_Servo_Motor_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_19_Servo_Motor_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_20_Fall_Arrestor_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_20_Fall_Arrestor_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Lower_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Lower_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Upper_Left.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_21_Poly_Buffer_Upper_Right.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_25_Front_Tie_Plate_380.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_25_Front_Tie_Plate_820.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_26_Rear_Tie_Base.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_27_Top_Bridge_Plate.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_28_Rear_Slide_Track_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_28_Rear_Slide_Track_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_29_Panel_Carriage.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_30_Control_Panel.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_31_Panel_Lock_Pin.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_31_Root_Bearing_Pedestal_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_31_Root_Bearing_Pedestal_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_32_Root_Motor_Mount_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_32_Root_Motor_Mount_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Motor_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Motor_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Screw_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_33_Timing_Pulley_Screw_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_34_Timing_Belt_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_34_Timing_Belt_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_35_Timing_Guard_L.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_35_Timing_Guard_R.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_36_Upper_Float_Seat.SLDPRT rebuilt=True solids=1 needs=0
+PART CHECK V7_XI1305_Single.SLDPRT rebuilt=True solids=14 needs=0
+PART CHECK COMPLETE files=53
+SCREEN Top_Optics_V7 local
+SCREEN Rear_Root_Oblique_V7

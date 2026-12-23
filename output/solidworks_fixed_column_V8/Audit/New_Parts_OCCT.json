@@ -1,0 +1,416 @@
+[
+  {
+    "id": "V8_01_Unified_Base",
+    "partNumber": "V8-01",
+    "brand": "Q355B",
+    "spec": "12x M12 pilot D10.2 depth16; four D10 H7; eight motor M8 pilots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -260.0000001,
+      -180.0000001,
+      -1e-7,
+      260.0000001,
+      180.0000001,
+      20.0000001
+    ],
+    "volume": 3719656.9295006874
+  },
+  {
+    "id": "V8_13_Unified_Flange_RevA",
+    "partNumber": "V8-13",
+    "brand": "Q355B",
+    "spec": "12x D13.5 CSK D27.2; four D10 H7; access and striker end relief",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -240.00000015,
+      -160.00000015,
+      19.99999985,
+      240.00000015,
+      160.00000015,
+      36.00000015000001
+    ],
+    "volume": 1378368.429914792
+  },
+  {
+    "id": "V8_27_Top_Bridge_Plate",
+    "partNumber": "V8-27",
+    "brand": "Q355B",
+    "spec": "Original 8x M8 optical grid plus 8x D9 CSK and 2x D8 H7",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -170.0000001,
+      -90.0000001,
+      1319.9999999,
+      170.0000001,
+      90.0000001,
+      1340.0000001
+    ],
+    "volume": 1204535.4322453388
+  },
+  {
+    "id": "V8_25_Front_Tie_Plate_380",
+    "partNumber": "V8-25",
+    "brand": "Q355B",
+    "spec": "12x D9 CSK, two D8 H7, four M8 expansion",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -160.0000001,
+      -96.00000010000001,
+      379.9999999,
+      160.0000001,
+      -79.9999999,
+      520.0000001
+    ],
+    "volume": 695837.7530429892
+  },
+  {
+    "id": "V8_25_Front_Tie_Plate_820",
+    "partNumber": "V8-25",
+    "brand": "Q355B",
+    "spec": "12x D9 CSK, two D8 H7, four M8 expansion",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -160.0000001,
+      -96.00000010000002,
+      819.9999999,
+      160.0000001,
+      -79.9999999,
+      960.0000001
+    ],
+    "volume": 695837.7530429892
+  },
+  {
+    "id": "V8_26_Rear_Tie_Base",
+    "partNumber": "V8-26",
+    "brand": "Q355B",
+    "spec": "16x D9 CSK; two D8 H7; 12 M6 pilots",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -160.0000001,
+      79.9999999,
+      519.9999999,
+      160.0000001,
+      92.00000010000008,
+      1270.0000001
+    ],
+    "volume": 2857956.858305039
+  },
+  {
+    "id": "V8_02_Column_L",
+    "partNumber": "S355NH SHS 160x160x10 L1300",
+    "brand": "EN 10210",
+    "spec": "Thread and dowel bores; internal machined top seat weld envelope",
+    "qty": 1,
+    "moving": false,
+    "status": "Local native transform: use V7 side-specific rotation",
+    "bounds": [
+      -80.0000001,
+      -115.0000001,
+      19.99999989999993,
+      80.0000001,
+      80.0000001,
+      1320.0000001
+    ],
+    "volume": 10589219.629407238
+  },
+  {
+    "id": "V8_02_Column_R",
+    "partNumber": "S355NH SHS 160x160x10 L1300",
+    "brand": "EN 10210",
+    "spec": "Thread and dowel bores; internal machined top seat weld envelope",
+    "qty": 1,
+    "moving": false,
+    "status": "Local native transform: use V7 side-specific rotation",
+    "bounds": [
+      -80.0000001,
+      -115.0000001,
+      19.99999989999993,
+      80.0000001,
+      80.0000001,
+      1320.0000001
+    ],
+    "volume": 10589219.629407238
+  },
+  {
+    "id": "V8_06_Carrier",
+    "partNumber": "V8-06",
+    "brand": "7075-T6",
+    "spec": "8x M8 pilots; two D8 dowel bores",
+    "qty": 2,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      -83.0000001,
+      -162.0000001,
+      184.9999999,
+      83.0000001,
+      -141.9999999,
+      575.0000001
+    ],
+    "volume": 1280357.798094462
+  },
+  {
+    "id": "V8_12_Torso_Interface",
+    "partNumber": "V8-12",
+    "brand": "7075-T6",
+    "spec": "8x D9 CSK; 2x D8 H7; XI1305 5x M5 depth12",
+    "qty": 2,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      -83.0000001,
+      -182.0000001,
+      279.9999999,
+      83.0000001,
+      -161.9999999,
+      480.0000001
+    ],
+    "volume": 645847.735476526
+  },
+  {
+    "id": "V8_28_Rear_Slide_Track_L",
+    "partNumber": "V8-28L",
+    "brand": "6061-T6",
+    "spec": "M6 CSK, removable POM liners",
+    "qty": 1,
+    "moving": false,
+    "status": "Backer floor relief around CSK transition",
+    "bounds": [
+      -116.00000015,
+      91.99999984999995,
+      579.99999985,
+      -83.99999985,
+      112.00000015,
+      1230.00000015
+    ],
+    "volume": 146598.49849911645
+  },
+  {
+    "id": "V8_36_POM_Wear_Strip_L1",
+    "partNumber": "V8-36",
+    "brand": "POM",
+    "spec": "12.8x3x650; N83; positive Y clearance 0.15",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -112.80000009999999,
+      94.9999999,
+      579.9999999,
+      -99.9999999,
+      98.0000001,
+      1230.0000001
+    ],
+    "volume": 24960
+  },
+  {
+    "id": "V8_36_POM_Wear_Strip_L2",
+    "partNumber": "V8-36",
+    "brand": "POM",
+    "spec": "12.8x3x650; N83; positive Y clearance 0.15",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -100.0000001,
+      94.9999999,
+      579.9999999,
+      -87.19999990000001,
+      98.0000001,
+      1230.0000001
+    ],
+    "volume": 24960
+  },
+  {
+    "id": "V8_28_Rear_Slide_Track_R",
+    "partNumber": "V8-28R",
+    "brand": "6061-T6",
+    "spec": "M6 CSK, removable POM liners",
+    "qty": 1,
+    "moving": false,
+    "status": "Backer floor relief around CSK transition",
+    "bounds": [
+      83.99999985,
+      91.99999984999995,
+      579.99999985,
+      116.00000015,
+      112.00000015,
+      1230.00000015
+    ],
+    "volume": 142390.99849911642
+  },
+  {
+    "id": "V8_36_POM_Wear_Strip_R1",
+    "partNumber": "V8-36",
+    "brand": "POM",
+    "spec": "12.8x3x650; N83; positive Y clearance 0.15",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      87.19999990000001,
+      94.9999999,
+      579.9999999,
+      100.0000001,
+      98.0000001,
+      1230.0000001
+    ],
+    "volume": 24960
+  },
+  {
+    "id": "V8_36_POM_Wear_Strip_R2",
+    "partNumber": "V8-36",
+    "brand": "POM",
+    "spec": "12.8x3x650; N83; positive Y clearance 0.15",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      99.9999999,
+      94.9999999,
+      579.9999999,
+      112.80000009999999,
+      98.0000001,
+      1230.0000001
+    ],
+    "volume": 24960
+  },
+  {
+    "id": "V8_29_Panel_Carriage",
+    "partNumber": "V8-29",
+    "brand": "7075-T6",
+    "spec": "Shoes relieved to Y98.15; liner outer plane Y98",
+    "qty": 1,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      -112.00000015,
+      98.14999984999999,
+      -62.78517885878,
+      112.00000015,
+      159.6528672131,
+      64.07927408430511
+    ],
+    "volume": 331183.643621772
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_L",
+    "partNumber": "V8-32",
+    "brand": "Q355B",
+    "spec": "4x D9x15 slots at foot; reinforced striker face Y166.5",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -250.00000015,
+      85.99999985,
+      19.99999985,
+      -125.99999985,
+      178.00000015,
+      65.00000015
+    ],
+    "volume": 131344.41019186
+  },
+  {
+    "id": "V8_35_Tensioner_Block_L",
+    "partNumber": "V8-35",
+    "brand": "Q355B",
+    "spec": "40x16x25; M8 horizontal pilot; dual M6 anchor",
+    "qty": 1,
+    "moving": false,
+    "status": "Rear overhang 6 mm; mounting footprint retained",
+    "bounds": [
+      -208.00000015,
+      169.9999998499989,
+      19.99999985,
+      -167.99999985,
+      186.00000015,
+      45.00000015
+    ],
+    "volume": 12961.11518542481
+  },
+  {
+    "id": "V8_38_Adjusting_Screw_L",
+    "partNumber": "M8x22",
+    "brand": "ISO 4026 candidate",
+    "spec": "Minor geometry envelope; adjust at locking torque",
+    "qty": 1,
+    "moving": false,
+    "status": "Manufacturing length and tip style pending",
+    "bounds": [
+      -191.3500001,
+      166.4999999,
+      29.149999899999997,
+      -184.6499999,
+      188.5000001,
+      35.8500001
+    ],
+    "volume": 775.6435182080519
+  },
+  {
+    "id": "V8_32_Root_Motor_Mount_R",
+    "partNumber": "V8-32",
+    "brand": "Q355B",
+    "spec": "4x D9x15 slots at foot; reinforced striker face Y166.5",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      125.99999985,
+      85.99999985,
+      19.99999985,
+      250.00000015,
+      178.00000015,
+      65.00000015
+    ],
+    "volume": 131344.41019187018
+  },
+  {
+    "id": "V8_35_Tensioner_Block_R",
+    "partNumber": "V8-35",
+    "brand": "Q355B",
+    "spec": "40x16x25; M8 horizontal pilot; dual M6 anchor",
+    "qty": 1,
+    "moving": false,
+    "status": "Rear overhang 6 mm; mounting footprint retained",
+    "bounds": [
+      167.99999985,
+      169.99999985,
+      19.99999985,
+      208.00000015,
+      186.00000015,
+      45.00000015
+    ],
+    "volume": 12961.115185424398
+  },
+  {
+    "id": "V8_38_Adjusting_Screw_R",
+    "partNumber": "M8x22",
+    "brand": "ISO 4026 candidate",
+    "spec": "Minor geometry envelope; adjust at locking torque",
+    "qty": 1,
+    "moving": false,
+    "status": "Manufacturing length and tip style pending",
+    "bounds": [
+      184.6499999,
+      166.4999999,
+      29.149999899999997,
+      191.3500001,
+      188.5000001,
+      35.8500001
+    ],
+    "volume": 775.6435182080519
+  }
+]

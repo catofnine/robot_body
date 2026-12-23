@@ -1,0 +1,205 @@
+{
+  "scope": "Xi1305 as supplied, fixed joint pose; simple axial access cylinders, no hex-key swing, cable, connector or actual tool envelope; equivalent under the two column rigid transforms",
+  "results": [
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 6,
+      "straightApproachMm": 60,
+      "obstructionMm3": 20.29959728071706,
+      "pass": false
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 8,
+      "straightApproachMm": 60,
+      "obstructionMm3": 119.14981012595352,
+      "pass": false
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 352.5,
+      "diameterMm": 10,
+      "straightApproachMm": 60,
+      "obstructionMm3": 324.48511386345007,
+      "pass": false
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 6,
+      "straightApproachMm": 60,
+      "obstructionMm3": 20.299597280717308,
+      "pass": false
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 8,
+      "straightApproachMm": 60,
+      "obstructionMm3": 119.1498101259537,
+      "pass": false
+    },
+    {
+      "xMm": -47.631397,
+      "zMm": 407.5,
+      "diameterMm": 10,
+      "straightApproachMm": 60,
+      "obstructionMm3": 324.4851138691437,
+      "pass": false
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 6,
+      "straightApproachMm": 60,
+      "obstructionMm3": 20.299597280717144,
+      "pass": false
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 8,
+      "straightApproachMm": 60,
+      "obstructionMm3": 119.14981012595365,
+      "pass": false
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 352.5,
+      "diameterMm": 10,
+      "straightApproachMm": 60,
+      "obstructionMm3": 324.48511380635273,
+      "pass": false
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 6,
+      "straightApproachMm": 60,
+      "obstructionMm3": 20.29959728071676,
+      "pass": false
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 8,
+      "straightApproachMm": 60,
+      "obstructionMm3": 119.14981012595322,
+      "pass": false
+    },
+    {
+      "xMm": 47.631397,
+      "zMm": 407.5,
+      "diameterMm": 10,
+      "straightApproachMm": 60,
+      "obstructionMm3": 324.48511381203787,
+      "pass": false
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 4.7,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 5.4,
+      "straightApproachMm": 60,
+      "obstructionMm3": 0,
+      "pass": true
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 6,
+      "straightApproachMm": 60,
+      "obstructionMm3": 20.29959728071735,
+      "pass": false
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 8,
+      "straightApproachMm": 60,
+      "obstructionMm3": 119.14981012595314,
+      "pass": false
+    },
+    {
+      "xMm": 0,
+      "zMm": 435,
+      "diameterMm": 10,
+      "straightApproachMm": 60,
+      "obstructionMm3": 324.4851152066689,
+      "pass": false
+    }
+  ]
+}

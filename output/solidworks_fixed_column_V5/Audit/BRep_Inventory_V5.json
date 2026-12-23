@@ -1,0 +1,578 @@
+[
+  {
+    "id": "V5_01_Base",
+    "partNumber": "Q355B 310x310x20",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "8xD14 + 2xD10",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -155.0000001,
+      -155.0000001,
+      -1e-7,
+      155.0000001,
+      155.0000001,
+      20.0000001
+    ],
+    "volume": 1894228.3209422652
+  },
+  {
+    "id": "V5_13_Column_Flange",
+    "partNumber": "V5-13 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "280x280x16 R15 socket, D24 front counterbore",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -140.00000015,
+      -140.00000015,
+      19.99999985,
+      140.00000015,
+      140.00000015,
+      36.00000015
+    ],
+    "volume": 822688.4101799792
+  },
+  {
+    "id": "V5_02_Column",
+    "partNumber": "S355NH SHS 160x160x10 L1300",
+    "brand": "EN 10210",
+    "spec": "R15 outer/R5 inner nominal; 2x Q355B rail strips 36x32x1210",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -80.00000015,
+      -115.00000015,
+      19.99999985,
+      80.00000015,
+      80.00000015,
+      1320.00000015
+    ],
+    "volume": 10379783.966604274
+  },
+  {
+    "id": "V5_03_Rail_Left",
+    "partNumber": "HGR20R-1200-H",
+    "brand": "HIWIN",
+    "spec": "20x17.5x1200; P60 E30 specified cut; 20x M5 fitting",
+    "qty": 1,
+    "moving": false,
+    "status": "Catalogue envelope; E30 special cut to confirm",
+    "bounds": [
+      -65.0000001,
+      -129.5000001,
+      69.9999999,
+      -44.9999999,
+      -111.9999999,
+      1270.0000001
+    ],
+    "volume": 402860.64857925987
+  },
+  {
+    "id": "V5_04_Rail_Right",
+    "partNumber": "HGR20R-1200-H",
+    "brand": "HIWIN",
+    "spec": "20x17.5x1200; P60 E30 specified cut; 20x M5 fitting",
+    "qty": 1,
+    "moving": false,
+    "status": "Catalogue envelope; E30 special cut to confirm",
+    "bounds": [
+      44.9999999,
+      -129.5000001,
+      69.9999999,
+      65.0000001,
+      -111.9999999,
+      1270.0000001
+    ],
+    "volume": 402860.64857925987
+  },
+  {
+    "id": "V5_06_Carrier",
+    "partNumber": "V5-06 7075-T6",
+    "brand": "7075-T6",
+    "spec": "166x20x390; four 32x36 block patterns; brake holes pending actual drawing",
+    "qty": 1,
+    "moving": true,
+    "status": "Geometry verified",
+    "bounds": [
+      -83.0000001,
+      -162.00000010000002,
+      184.9999999,
+      83.0000001,
+      -141.9999999,
+      575.0000001
+    ],
+    "volume": 1286021.7126577678
+  },
+  {
+    "id": "V5_07_Block_Lower_Left",
+    "partNumber": "HGH20CA-ZA-H-ZZ",
+    "brand": "HIWIN",
+    "spec": "44x77.5; H30; 32x36 M5",
+    "qty": 1,
+    "moving": true,
+    "status": "Catalogue envelope; raceway and preload not represented",
+    "bounds": [
+      -77.00000015,
+      -142.00000015,
+      196.24999985,
+      -32.99999985,
+      -116.59999984999999,
+      273.75000015
+    ],
+    "volume": 66108.63133354402
+  },
+  {
+    "id": "V5_08_Block_Upper_Left",
+    "partNumber": "HGH20CA-ZA-H-ZZ",
+    "brand": "HIWIN",
+    "spec": "44x77.5; H30; 32x36 M5",
+    "qty": 1,
+    "moving": true,
+    "status": "Catalogue envelope; raceway and preload not represented",
+    "bounds": [
+      -77.00000015,
+      -142.00000015,
+      496.24999985,
+      -32.99999985,
+      -116.59999984999999,
+      573.75000015
+    ],
+    "volume": 66108.63133354404
+  },
+  {
+    "id": "V5_09_Block_Lower_Right",
+    "partNumber": "HGH20CA-ZA-H-ZZ",
+    "brand": "HIWIN",
+    "spec": "44x77.5; H30; 32x36 M5",
+    "qty": 1,
+    "moving": true,
+    "status": "Catalogue envelope; raceway and preload not represented",
+    "bounds": [
+      32.99999985,
+      -142.00000015,
+      196.24999985,
+      77.00000015,
+      -116.59999984999999,
+      273.75000015
+    ],
+    "volume": 66108.63133354402
+  },
+  {
+    "id": "V5_10_Block_Upper_Right",
+    "partNumber": "HGH20CA-ZA-H-ZZ",
+    "brand": "HIWIN",
+    "spec": "44x77.5; H30; 32x36 M5",
+    "qty": 1,
+    "moving": true,
+    "status": "Catalogue envelope; raceway and preload not represented",
+    "bounds": [
+      32.99999985,
+      -142.00000015,
+      496.24999985,
+      77.00000015,
+      -116.59999984999999,
+      573.75000015
+    ],
+    "volume": 66108.63133354402
+  },
+  {
+    "id": "V5_15_Rear_Gusset_Left",
+    "partNumber": "V5-15 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "50x140x10 triangular",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      -70.0000001,
+      79.9999999,
+      35.9999999,
+      -59.9999999,
+      130.0000001,
+      176.0000001
+    ],
+    "volume": 35000
+  },
+  {
+    "id": "V5_16_Front_Gusset_Left",
+    "partNumber": "V5-16 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "45x140x10 triangular; cope at mounting strip",
+    "qty": 1,
+    "moving": false,
+    "status": "Cope trial; weld section and strength check pending",
+    "bounds": [
+      -80.00000015,
+      -125.00000015,
+      35.99999985,
+      -69.99999985,
+      -79.99999985,
+      176.00000015000003
+    ],
+    "volume": 24567.569444444445
+  },
+  {
+    "id": "V5_15_Rear_Gusset_Right",
+    "partNumber": "V5-15 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "50x140x10 triangular",
+    "qty": 1,
+    "moving": false,
+    "status": "Geometry verified",
+    "bounds": [
+      59.9999999,
+      79.9999999,
+      35.9999999,
+      70.0000001,
+      130.0000001,
+      176.0000001
+    ],
+    "volume": 34999.99999999999
+  },
+  {
+    "id": "V5_16_Front_Gusset_Right",
+    "partNumber": "V5-16 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "45x140x10 triangular; cope at mounting strip",
+    "qty": 1,
+    "moving": false,
+    "status": "Cope trial; weld section and strength check pending",
+    "bounds": [
+      69.99999985,
+      -125.00000015,
+      35.99999985,
+      80.00000015,
+      -79.99999985,
+      176.00000015000003
+    ],
+    "volume": 24567.56944444445
+  },
+  {
+    "id": "V5_05_Screw",
+    "partNumber": "R20-10K4-FSCEW-1160-1320-C5-Z1",
+    "brand": "HIWIN",
+    "spec": "D20 lead10, overall1320; journal placeholders",
+    "qty": 1,
+    "moving": false,
+    "status": "End machining drawing and exact order number required",
+    "bounds": [
+      -10.0000001,
+      -120.0000001,
+      35.9999999,
+      10.0000001,
+      -99.9999999,
+      1356.0000001
+    ],
+    "volume": 397293.66095459915
+  },
+  {
+    "id": "V5_11_Nut",
+    "partNumber": "R20-10K4-FSCEW-1160-1320-C5-Z1",
+    "brand": "HIWIN",
+    "spec": "D36/D58 flange10, length58, 6xD5.5 PCD47",
+    "qty": 0,
+    "moving": true,
+    "status": "Included in screw-set line; working flange/grease port pending",
+    "bounds": [
+      -29.0000001,
+      -139.0000001,
+      350.9999999,
+      29.0000001,
+      -80.9999999,
+      409.0000001
+    ],
+    "volume": 55265.86123637596
+  },
+  {
+    "id": "V5_14_Bearing_BK15",
+    "partNumber": "BK15",
+    "brand": "Supplier TBD",
+    "spec": "70x60x30 nominal; D15 bore; Ø12 coupling journal separate",
+    "qty": 1,
+    "moving": false,
+    "status": "Envelope; mounting and axial thrust support open",
+    "bounds": [
+      -35.0000001,
+      -142.0000001,
+      1264.9999999,
+      35.0000001,
+      -81.9999999,
+      1295.0000001
+    ],
+    "volume": 120556.24824985962
+  },
+  {
+    "id": "V5_14_Bearing_BF15",
+    "partNumber": "BF15",
+    "brand": "Supplier TBD",
+    "spec": "70x60x22 nominal; 6002ZZ; trial Z36-58",
+    "qty": 1,
+    "moving": false,
+    "status": "Trial above flange to clear nominal Z20-42 solid overlap",
+    "bounds": [
+      -35.0000001,
+      -142.0000001,
+      35.9999999,
+      35.0000001,
+      -81.9999999,
+      58.0000001
+    ],
+    "volume": 88407.91538323037
+  },
+  {
+    "id": "V5_17_Nut_Bracket",
+    "partNumber": "V5-17 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "5-mm axial seat with six PCD47 pilots and 3-mm front bridge",
+    "qty": 1,
+    "moving": true,
+    "status": "Routing relief, fastener length and structural sizing pending",
+    "bounds": [
+      -32.00000015,
+      -142.00000015,
+      360.99999985,
+      32.00000015,
+      -80.99999985,
+      408.00000015
+    ],
+    "volume": 16875.286452988206
+  },
+  {
+    "id": "V5_19_Servo_Motor",
+    "partNumber": "ECM-B3M-C20807SS1",
+    "brand": "Delta",
+    "spec": "750W brake candidate, 80 square, 148.3 nominal, D19x35 shaft",
+    "qty": 1,
+    "moving": false,
+    "status": "OEM dimensional release pending",
+    "bounds": [
+      -40.0000001,
+      -150.0000001,
+      1364.9999999,
+      40.0000001,
+      -69.9999999,
+      1548.3000001
+    ],
+    "volume": 959043.5057945269
+  },
+  {
+    "id": "V5_24_Coupling",
+    "partNumber": "TBD D40 L50 bores 19/12",
+    "brand": "Supplier TBD",
+    "spec": "Disc coupling nominal; key/hub selection open",
+    "qty": 1,
+    "moving": false,
+    "status": "Requires manufacturer grip length/axial gap drawing",
+    "bounds": [
+      -20.0000001,
+      -130.0000001,
+      1334.9999999,
+      20.0000001,
+      -89.9999999,
+      1385.0000001
+    ],
+    "volume": 54542.99568935006
+  },
+  {
+    "id": "V5_18_Motor_Mount",
+    "partNumber": "V5-18 Q355B",
+    "brand": "Q355B / GB/T 1591",
+    "spec": "Z1320-1400, trial D70 pilot/D90 PCD mount",
+    "qty": 1,
+    "moving": false,
+    "status": "Confirm dimensions against corrected motor flange",
+    "bounds": [
+      -50.0000001,
+      -160.0000001,
+      1319.9999999,
+      50.0000001,
+      -59.9999999,
+      1400.0000001
+    ],
+    "volume": 216110.90420786175
+  },
+  {
+    "id": "V5_20_Fall_Arrestor_Left",
+    "partNumber": "MKS2001A + PM20-6",
+    "brand": "Zimmer",
+    "spec": "44x55 trial with 3.5-mm rail-seat stand-off assumption",
+    "qty": 1,
+    "moving": true,
+    "status": "Assumed clearance, not verified vendor geometry; static-only candidate",
+    "bounds": [
+      -77.00000015,
+      -142.00000015,
+      357.49999985,
+      -32.99999985,
+      -115.49999985,
+      412.50000015
+    ],
+    "volume": 48597.725
+  },
+  {
+    "id": "V5_20_Fall_Arrestor_Right",
+    "partNumber": "MKS2001A + PM20-6",
+    "brand": "Zimmer",
+    "spec": "44x55 trial with 3.5-mm rail-seat stand-off assumption",
+    "qty": 1,
+    "moving": true,
+    "status": "Assumed clearance, not verified vendor geometry; static-only candidate",
+    "bounds": [
+      32.99999985,
+      -142.00000015,
+      357.49999985,
+      77.00000015,
+      -115.49999985,
+      412.50000015
+    ],
+    "volume": 48597.72499999998
+  },
+  {
+    "id": "V5_21_Poly_Buffer_Lower_Left",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI",
+    "spec": "D20x20 nominal placeholder only",
+    "qty": 1,
+    "moving": false,
+    "status": "Selected historical item discontinued / interface unverified",
+    "bounds": [
+      -34.0000001,
+      -120.0000001,
+      57.9999999,
+      -13.9999999,
+      -99.9999999,
+      78.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V5_21_Poly_Buffer_Lower_Right",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI",
+    "spec": "D20x20 nominal placeholder only",
+    "qty": 1,
+    "moving": false,
+    "status": "Selected historical item discontinued / interface unverified",
+    "bounds": [
+      13.9999999,
+      -120.0000001,
+      57.9999999,
+      34.0000001,
+      -99.9999999,
+      78.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V5_21_Poly_Buffer_Upper_Left",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI",
+    "spec": "D20x20 nominal placeholder only",
+    "qty": 1,
+    "moving": false,
+    "status": "Selected historical item discontinued / interface unverified",
+    "bounds": [
+      -34.0000001,
+      -120.0000001,
+      1244.9999999,
+      -13.9999999,
+      -99.9999999,
+      1265.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V5_21_Poly_Buffer_Upper_Right",
+    "partNumber": "GELSMR20",
+    "brand": "MISUMI",
+    "spec": "D20x20 nominal placeholder only",
+    "qty": 1,
+    "moving": false,
+    "status": "Selected historical item discontinued / interface unverified",
+    "bounds": [
+      13.9999999,
+      -120.0000001,
+      1244.9999999,
+      34.0000001,
+      -99.9999999,
+      1265.0000001
+    ],
+    "volume": 6283.185307179586
+  },
+  {
+    "id": "V5_12_Torso_Interface",
+    "partNumber": "V5-12 7075-T6",
+    "brand": "7075-T6",
+    "spec": "166x20x200; XI1305 PCD110 pilot and 6xM6 shell provision",
+    "qty": 1,
+    "moving": true,
+    "status": "Locator, clocking and plug clearance subject to STEP audit",
+    "bounds": [
+      -83.0000001,
+      -182.0000001,
+      279.9999999,
+      83.0000001,
+      -161.9999999,
+      480.0000001
+    ],
+    "volume": 661036.6927295019
+  },
+  {
+    "id": "V5_22_Torso_Tray",
+    "partNumber": "V5-22 7075-T6",
+    "brand": "7075-T6",
+    "spec": "166x18x200; dual mode mounting tray",
+    "qty": 1,
+    "moving": true,
+    "status": "Prototype; reinforcement and fasteners pending",
+    "bounds": [
+      -83.0000001,
+      -200.0000001,
+      279.9999999,
+      83.0000001,
+      -181.9999999,
+      480.0000001
+    ],
+    "volume": 593905.1100482598
+  },
+  {
+    "id": "V5_23_Torso_Shoulder_Shelf",
+    "partNumber": "V5-23 7075-T6",
+    "brand": "7075-T6",
+    "spec": "Shoulder spacing 420; two XI1305 patterns",
+    "qty": 1,
+    "moving": true,
+    "status": "Prototype; shoulder load path and bracket strength open",
+    "bounds": [
+      -282.0000001,
+      -408.0000001,
+      419.9999999,
+      282.0000001,
+      -199.9999999,
+      442.0000001
+    ],
+    "volume": 2577258.394111476
+  },
+  {
+    "id": "V5_25_Torso_Cover",
+    "partNumber": "V5-25 DEMO",
+    "brand": "Custom PA12 concept",
+    "spec": "Non-load-bearing prototype shell",
+    "qty": 1,
+    "moving": true,
+    "status": "Prototype; mounting fasteners and cover material pending",
+    "bounds": [
+      -140.00000015,
+      -390.00000015,
+      441.99999985,
+      140.00000015,
+      -199.99999985,
+      812.00000015
+    ],
+    "volume": 865776.0000000009
+  }
+]

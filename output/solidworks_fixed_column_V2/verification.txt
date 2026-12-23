@@ -1,0 +1,1208 @@
+SOLIDWORKS API 32.0.1
+V1_Lowest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V1_Lowest interference_count=0
+V1_Lowest all 12 inherited component positions verified
+V1_Middle resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V1_Middle interference_count=0
+V1_Middle all 12 inherited component positions verified
+V1_Highest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V1_Highest interference_count=0
+V1_Highest all 12 inherited component positions verified
+V1_Travel resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V1_Travel interference_count=0
+V1_Travel all 12 inherited component positions verified
+V1 Travel limit True min=0 max=0.6
+V1_COMPONENT 02_Column-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\02_Column.SLDPRT
+rebuild force=True edit=True needs=False
+02_Column.SLDPRT bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=113750000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@02_Column.Part system=1.3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+V1_COMPONENT 07_Block_Lower_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\07_Block_Lower_Left.SLDPRT
+rebuild force=True edit=True needs=False
+07_Block_Lower_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@07_Block_Lower_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+V1_COMPONENT 03_Rail_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\03_Rail_Left.SLDPRT
+rebuild force=True edit=True needs=False
+03_Rail_Left.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@03_Rail_Left.Part system=1.16
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+V1_COMPONENT 10_Block_Upper_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\10_Block_Upper_Right.SLDPRT
+rebuild force=True edit=True needs=False
+10_Block_Upper_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@10_Block_Upper_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+V1_COMPONENT 11_Nut-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\11_Nut.SLDPRT
+rebuild force=True edit=True needs=False
+11_Nut.SLDPRT bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 volume_mm3=143104.250
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@11_Nut.Part system=0.06
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+V1_COMPONENT 12_Torso_Interface-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\12_Torso_Interface.SLDPRT
+rebuild force=True edit=True needs=False
+12_Torso_Interface.SLDPRT bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 volume_mm3=1440000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@12_Torso_Interface.Part system=0.2
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+V1_COMPONENT 06_Carrier-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\06_Carrier.SLDPRT
+rebuild force=True edit=True needs=False
+06_Carrier.SLDPRT bbox_mm= -169.000 -12.000 170.000 169.000 12.000 590.000 volume_mm3=3407040.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@06_Carrier.Part system=0.42
+  DIM D19@Envelope@06_Carrier.Part system=0.17
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+V1_COMPONENT 04_Rail_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\04_Rail_Right.SLDPRT
+rebuild force=True edit=True needs=False
+04_Rail_Right.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@04_Rail_Right.Part system=1.16
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+V1_COMPONENT 08_Block_Upper_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\08_Block_Upper_Left.SLDPRT
+rebuild force=True edit=True needs=False
+08_Block_Upper_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@08_Block_Upper_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+V1_COMPONENT 09_Block_Lower_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\09_Block_Lower_Right.SLDPRT
+rebuild force=True edit=True needs=False
+09_Block_Lower_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@09_Block_Lower_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+V1_COMPONENT 05_Screw-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\05_Screw.SLDPRT
+rebuild force=True edit=True needs=False
+05_Screw.SLDPRT bbox_mm= -12.000 -12.000 0.000 12.000 12.000 1170.000 volume_mm3=529295.530
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@05_Screw.Part system=1.17
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+V1_COMPONENT 01_Base-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\01_Base.SLDPRT
+rebuild force=True edit=True needs=False
+01_Base.SLDPRT bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3784000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@01_Base.Part system=0.02
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+ASSEMBLY FEATURE ÅäºÏ type=MateGroup
+ASSEMBLY FEATURE Base_Origin_0 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_1 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_2 type=MateCoincident
+ASSEMBLY FEATURE Fixed_02_Column type=MateLock
+ASSEMBLY FEATURE Fixed_03_Rail_Left type=MateLock
+ASSEMBLY FEATURE Fixed_04_Rail_Right type=MateLock
+ASSEMBLY FEATURE Fixed_05_Screw type=MateLock
+ASSEMBLY FEATURE Rigid_07_Block_Lower_Left type=MateLock
+ASSEMBLY FEATURE Rigid_08_Block_Upper_Left type=MateLock
+ASSEMBLY FEATURE Rigid_09_Block_Lower_Right type=MateLock
+ASSEMBLY FEATURE Rigid_10_Block_Upper_Right type=MateLock
+ASSEMBLY FEATURE Rigid_11_Nut type=MateLock
+ASSEMBLY FEATURE Rigid_12_Torso_Interface type=MateLock
+ASSEMBLY FEATURE Guide_Centre_X type=MateCoincident
+ASSEMBLY FEATURE Guide_Offset_Y type=MateDistanceDim
+ASSEMBLY DIM D1@Guide_Offset_Y@Fixed_Column.Assembly system=0.2
+ASSEMBLY FEATURE Inspection_Lowest type=MateCoincident
+ASSEMBLY FEATURE Inspection_Middle type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Middle@Fixed_Column.Assembly system=0.3
+ASSEMBLY FEATURE Inspection_Highest type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Highest@Fixed_Column.Assembly system=0.6
+ASSEMBLY FEATURE Travel_Limit_0_to_600_mm type=MateLimitDistanceDim
+ASSEMBLY DIM D1@Travel_Limit_0_to_600_mm@Fixed_Column.Assembly system=0.3
+ERROR stage=pack and go number=4101 description=read pack references
+SOLIDWORKS API 32.0.1
+V1_Lowest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V1_Lowest interference_count=0
+V1_Lowest all 12 inherited component positions verified
+V1_Middle resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V1_Middle interference_count=0
+V1_Middle all 12 inherited component positions verified
+V1_Highest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V1_Highest interference_count=0
+V1_Highest all 12 inherited component positions verified
+V1_Travel resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V1_Travel interference_count=0
+V1_Travel all 12 inherited component positions verified
+V1 Travel limit True min=0 max=0.6
+V1_COMPONENT 02_Column-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\02_Column.SLDPRT
+rebuild force=True edit=True needs=False
+02_Column.SLDPRT bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=113750000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@02_Column.Part system=1.3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+V1_COMPONENT 07_Block_Lower_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\07_Block_Lower_Left.SLDPRT
+rebuild force=True edit=True needs=False
+07_Block_Lower_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@07_Block_Lower_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+V1_COMPONENT 03_Rail_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\03_Rail_Left.SLDPRT
+rebuild force=True edit=True needs=False
+03_Rail_Left.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@03_Rail_Left.Part system=1.16
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+V1_COMPONENT 10_Block_Upper_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\10_Block_Upper_Right.SLDPRT
+rebuild force=True edit=True needs=False
+10_Block_Upper_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@10_Block_Upper_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+V1_COMPONENT 11_Nut-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\11_Nut.SLDPRT
+rebuild force=True edit=True needs=False
+11_Nut.SLDPRT bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 volume_mm3=143104.250
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@11_Nut.Part system=0.06
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+V1_COMPONENT 12_Torso_Interface-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\12_Torso_Interface.SLDPRT
+rebuild force=True edit=True needs=False
+12_Torso_Interface.SLDPRT bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 volume_mm3=1440000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@12_Torso_Interface.Part system=0.2
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+V1_COMPONENT 06_Carrier-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\06_Carrier.SLDPRT
+rebuild force=True edit=True needs=False
+06_Carrier.SLDPRT bbox_mm= -169.000 -12.000 170.000 169.000 12.000 590.000 volume_mm3=3407040.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@06_Carrier.Part system=0.42
+  DIM D19@Envelope@06_Carrier.Part system=0.17
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+V1_COMPONENT 04_Rail_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\04_Rail_Right.SLDPRT
+rebuild force=True edit=True needs=False
+04_Rail_Right.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@04_Rail_Right.Part system=1.16
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+V1_COMPONENT 08_Block_Upper_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\08_Block_Upper_Left.SLDPRT
+rebuild force=True edit=True needs=False
+08_Block_Upper_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@08_Block_Upper_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+V1_COMPONENT 09_Block_Lower_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\09_Block_Lower_Right.SLDPRT
+rebuild force=True edit=True needs=False
+09_Block_Lower_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@09_Block_Lower_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+V1_COMPONENT 05_Screw-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\05_Screw.SLDPRT
+rebuild force=True edit=True needs=False
+05_Screw.SLDPRT bbox_mm= -12.000 -12.000 0.000 12.000 12.000 1170.000 volume_mm3=529295.530
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@05_Screw.Part system=1.17
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+V1_COMPONENT 01_Base-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\01_Base.SLDPRT
+rebuild force=True edit=True needs=False
+01_Base.SLDPRT bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3784000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@01_Base.Part system=0.02
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+ASSEMBLY FEATURE ÅäºÏ type=MateGroup
+ASSEMBLY FEATURE Base_Origin_0 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_1 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_2 type=MateCoincident
+ASSEMBLY FEATURE Fixed_02_Column type=MateLock
+ASSEMBLY FEATURE Fixed_03_Rail_Left type=MateLock
+ASSEMBLY FEATURE Fixed_04_Rail_Right type=MateLock
+ASSEMBLY FEATURE Fixed_05_Screw type=MateLock
+ASSEMBLY FEATURE Rigid_07_Block_Lower_Left type=MateLock
+ASSEMBLY FEATURE Rigid_08_Block_Upper_Left type=MateLock
+ASSEMBLY FEATURE Rigid_09_Block_Lower_Right type=MateLock
+ASSEMBLY FEATURE Rigid_10_Block_Upper_Right type=MateLock
+ASSEMBLY FEATURE Rigid_11_Nut type=MateLock
+ASSEMBLY FEATURE Rigid_12_Torso_Interface type=MateLock
+ASSEMBLY FEATURE Guide_Centre_X type=MateCoincident
+ASSEMBLY FEATURE Guide_Offset_Y type=MateDistanceDim
+ASSEMBLY DIM D1@Guide_Offset_Y@Fixed_Column.Assembly system=0.2
+ASSEMBLY FEATURE Inspection_Lowest type=MateCoincident
+ASSEMBLY FEATURE Inspection_Middle type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Middle@Fixed_Column.Assembly system=0.3
+ASSEMBLY FEATURE Inspection_Highest type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Highest@Fixed_Column.Assembly system=0.6
+ASSEMBLY FEATURE Travel_Limit_0_to_600_mm type=MateLimitDistanceDim
+ASSEMBLY DIM D1@Travel_Limit_0_to_600_mm@Fixed_Column.Assembly system=0.3
+PackAndGo GetDocumentNames result=True array=True
+ERROR stage=pack and go number=4101 description=set pack destination names
+SOLIDWORKS API 32.0.1
+V1_Lowest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V1_Lowest interference_count=0
+V1_Lowest all 12 inherited component positions verified
+V1_Middle resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V1_Middle interference_count=0
+V1_Middle all 12 inherited component positions verified
+V1_Highest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V1_Highest interference_count=0
+V1_Highest all 12 inherited component positions verified
+V1_Travel resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V1_Travel interference_count=0
+V1_Travel all 12 inherited component positions verified
+V1 Travel limit True min=0 max=0.6
+V1_COMPONENT 02_Column-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\02_Column.SLDPRT
+rebuild force=True edit=True needs=False
+02_Column.SLDPRT bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=113750000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@02_Column.Part system=1.3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+V1_COMPONENT 07_Block_Lower_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\07_Block_Lower_Left.SLDPRT
+rebuild force=True edit=True needs=False
+07_Block_Lower_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@07_Block_Lower_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+V1_COMPONENT 03_Rail_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\03_Rail_Left.SLDPRT
+rebuild force=True edit=True needs=False
+03_Rail_Left.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@03_Rail_Left.Part system=1.16
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+V1_COMPONENT 10_Block_Upper_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\10_Block_Upper_Right.SLDPRT
+rebuild force=True edit=True needs=False
+10_Block_Upper_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@10_Block_Upper_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+V1_COMPONENT 11_Nut-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\11_Nut.SLDPRT
+rebuild force=True edit=True needs=False
+11_Nut.SLDPRT bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 volume_mm3=143104.250
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@11_Nut.Part system=0.06
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+V1_COMPONENT 12_Torso_Interface-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\12_Torso_Interface.SLDPRT
+rebuild force=True edit=True needs=False
+12_Torso_Interface.SLDPRT bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 volume_mm3=1440000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@12_Torso_Interface.Part system=0.2
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+V1_COMPONENT 06_Carrier-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\06_Carrier.SLDPRT
+rebuild force=True edit=True needs=False
+06_Carrier.SLDPRT bbox_mm= -169.000 -12.000 170.000 169.000 12.000 590.000 volume_mm3=3407040.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@06_Carrier.Part system=0.42
+  DIM D19@Envelope@06_Carrier.Part system=0.17
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+V1_COMPONENT 04_Rail_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\04_Rail_Right.SLDPRT
+rebuild force=True edit=True needs=False
+04_Rail_Right.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@04_Rail_Right.Part system=1.16
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+V1_COMPONENT 08_Block_Upper_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\08_Block_Upper_Left.SLDPRT
+rebuild force=True edit=True needs=False
+08_Block_Upper_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@08_Block_Upper_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+V1_COMPONENT 09_Block_Lower_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\09_Block_Lower_Right.SLDPRT
+rebuild force=True edit=True needs=False
+09_Block_Lower_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@09_Block_Lower_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+V1_COMPONENT 05_Screw-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\05_Screw.SLDPRT
+rebuild force=True edit=True needs=False
+05_Screw.SLDPRT bbox_mm= -12.000 -12.000 0.000 12.000 12.000 1170.000 volume_mm3=529295.530
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@05_Screw.Part system=1.17
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+V1_COMPONENT 01_Base-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\01_Base.SLDPRT
+rebuild force=True edit=True needs=False
+01_Base.SLDPRT bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3784000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@01_Base.Part system=0.02
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+ASSEMBLY FEATURE ÅäºÏ type=MateGroup
+ASSEMBLY FEATURE Base_Origin_0 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_1 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_2 type=MateCoincident
+ASSEMBLY FEATURE Fixed_02_Column type=MateLock
+ASSEMBLY FEATURE Fixed_03_Rail_Left type=MateLock
+ASSEMBLY FEATURE Fixed_04_Rail_Right type=MateLock
+ASSEMBLY FEATURE Fixed_05_Screw type=MateLock
+ASSEMBLY FEATURE Rigid_07_Block_Lower_Left type=MateLock
+ASSEMBLY FEATURE Rigid_08_Block_Upper_Left type=MateLock
+ASSEMBLY FEATURE Rigid_09_Block_Lower_Right type=MateLock
+ASSEMBLY FEATURE Rigid_10_Block_Upper_Right type=MateLock
+ASSEMBLY FEATURE Rigid_11_Nut type=MateLock
+ASSEMBLY FEATURE Rigid_12_Torso_Interface type=MateLock
+ASSEMBLY FEATURE Guide_Centre_X type=MateCoincident
+ASSEMBLY FEATURE Guide_Offset_Y type=MateDistanceDim
+ASSEMBLY DIM D1@Guide_Offset_Y@Fixed_Column.Assembly system=0.2
+ASSEMBLY FEATURE Inspection_Lowest type=MateCoincident
+ASSEMBLY FEATURE Inspection_Middle type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Middle@Fixed_Column.Assembly system=0.3
+ASSEMBLY FEATURE Inspection_Highest type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Highest@Fixed_Column.Assembly system=0.6
+ASSEMBLY FEATURE Travel_Limit_0_to_600_mm type=MateLimitDistanceDim
+ASSEMBLY DIM D1@Travel_Limit_0_to_600_mm@Fixed_Column.Assembly system=0.3
+PackAndGo GetDocumentNames result=True array=True
+PackAndGo SetDocumentSaveToNames result=True
+ERROR stage=pack and go number=70 description=¾Ü¾øµÄÈ¨ÏÞ
+SOLIDWORKS API 32.0.1
+V1_Lowest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V1_Lowest interference_count=0
+V1_Lowest all 12 inherited component positions verified
+V1_Middle resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V1_Middle interference_count=0
+V1_Middle all 12 inherited component positions verified
+V1_Highest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V1_Highest interference_count=0
+V1_Highest all 12 inherited component positions verified
+V1_Travel resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V1_Travel interference_count=0
+V1_Travel all 12 inherited component positions verified
+V1 Travel limit True min=0 max=0.6
+V1_COMPONENT 02_Column-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\02_Column.SLDPRT
+rebuild force=True edit=True needs=False
+02_Column.SLDPRT bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=113750000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@02_Column.Part system=1.3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+V1_COMPONENT 07_Block_Lower_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\07_Block_Lower_Left.SLDPRT
+rebuild force=True edit=True needs=False
+07_Block_Lower_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@07_Block_Lower_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+V1_COMPONENT 03_Rail_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\03_Rail_Left.SLDPRT
+rebuild force=True edit=True needs=False
+03_Rail_Left.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@03_Rail_Left.Part system=1.16
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+V1_COMPONENT 10_Block_Upper_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\10_Block_Upper_Right.SLDPRT
+rebuild force=True edit=True needs=False
+10_Block_Upper_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@10_Block_Upper_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+V1_COMPONENT 11_Nut-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\11_Nut.SLDPRT
+rebuild force=True edit=True needs=False
+11_Nut.SLDPRT bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 volume_mm3=143104.250
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@11_Nut.Part system=0.06
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+V1_COMPONENT 12_Torso_Interface-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\12_Torso_Interface.SLDPRT
+rebuild force=True edit=True needs=False
+12_Torso_Interface.SLDPRT bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 volume_mm3=1440000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@12_Torso_Interface.Part system=0.2
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+V1_COMPONENT 06_Carrier-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\06_Carrier.SLDPRT
+rebuild force=True edit=True needs=False
+06_Carrier.SLDPRT bbox_mm= -169.000 -12.000 170.000 169.000 12.000 590.000 volume_mm3=3407040.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@06_Carrier.Part system=0.42
+  DIM D19@Envelope@06_Carrier.Part system=0.17
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+V1_COMPONENT 04_Rail_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\04_Rail_Right.SLDPRT
+rebuild force=True edit=True needs=False
+04_Rail_Right.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@04_Rail_Right.Part system=1.16
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+V1_COMPONENT 08_Block_Upper_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\08_Block_Upper_Left.SLDPRT
+rebuild force=True edit=True needs=False
+08_Block_Upper_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@08_Block_Upper_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+V1_COMPONENT 09_Block_Lower_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\09_Block_Lower_Right.SLDPRT
+rebuild force=True edit=True needs=False
+09_Block_Lower_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@09_Block_Lower_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+V1_COMPONENT 05_Screw-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\05_Screw.SLDPRT
+rebuild force=True edit=True needs=False
+05_Screw.SLDPRT bbox_mm= -12.000 -12.000 0.000 12.000 12.000 1170.000 volume_mm3=529295.530
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@05_Screw.Part system=1.17
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+V1_COMPONENT 01_Base-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\01_Base.SLDPRT
+rebuild force=True edit=True needs=False
+01_Base.SLDPRT bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3784000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@01_Base.Part system=0.02
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+ASSEMBLY FEATURE ÅäºÏ type=MateGroup
+ASSEMBLY FEATURE Base_Origin_0 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_1 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_2 type=MateCoincident
+ASSEMBLY FEATURE Fixed_02_Column type=MateLock
+ASSEMBLY FEATURE Fixed_03_Rail_Left type=MateLock
+ASSEMBLY FEATURE Fixed_04_Rail_Right type=MateLock
+ASSEMBLY FEATURE Fixed_05_Screw type=MateLock
+ASSEMBLY FEATURE Rigid_07_Block_Lower_Left type=MateLock
+ASSEMBLY FEATURE Rigid_08_Block_Upper_Left type=MateLock
+ASSEMBLY FEATURE Rigid_09_Block_Lower_Right type=MateLock
+ASSEMBLY FEATURE Rigid_10_Block_Upper_Right type=MateLock
+ASSEMBLY FEATURE Rigid_11_Nut type=MateLock
+ASSEMBLY FEATURE Rigid_12_Torso_Interface type=MateLock
+ASSEMBLY FEATURE Guide_Centre_X type=MateCoincident
+ASSEMBLY FEATURE Guide_Offset_Y type=MateDistanceDim
+ASSEMBLY DIM D1@Guide_Offset_Y@Fixed_Column.Assembly system=0.2
+ASSEMBLY FEATURE Inspection_Lowest type=MateCoincident
+ASSEMBLY FEATURE Inspection_Middle type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Middle@Fixed_Column.Assembly system=0.3
+ASSEMBLY FEATURE Inspection_Highest type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Highest@Fixed_Column.Assembly system=0.6
+ASSEMBLY FEATURE Travel_Limit_0_to_600_mm type=MateLimitDistanceDim
+ASSEMBLY DIM D1@Travel_Limit_0_to_600_mm@Fixed_Column.Assembly system=0.3
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_02_Column.SLDPRT status=True
+ERROR stage=pack and go number=4101 description=reference rewrite failed
+SOLIDWORKS API 32.0.1
+V1_Lowest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V1_Lowest interference_count=0
+V1_Lowest all 12 inherited component positions verified
+V1_Middle resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V1_Middle interference_count=0
+V1_Middle all 12 inherited component positions verified
+V1_Highest resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V1_Highest interference_count=0
+V1_Highest all 12 inherited component positions verified
+V1_Travel resolved_components=12
+rebuild force=True edit=True needs=False
+V1_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V1_Travel interference_count=0
+V1_Travel all 12 inherited component positions verified
+V1 Travel limit True min=0 max=0.6
+V1_COMPONENT 02_Column-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\02_Column.SLDPRT
+rebuild force=True edit=True needs=False
+02_Column.SLDPRT bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=113750000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@02_Column.Part system=1.3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@02_Column.Part system=0.35
+  DIM Depth@²ÝÍ¼1@02_Column.Part system=0.25
+V1_COMPONENT 07_Block_Lower_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\07_Block_Lower_Left.SLDPRT
+rebuild force=True edit=True needs=False
+07_Block_Lower_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@07_Block_Lower_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@07_Block_Lower_Left.Part system=0.043
+V1_COMPONENT 03_Rail_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\03_Rail_Left.SLDPRT
+rebuild force=True edit=True needs=False
+03_Rail_Left.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@03_Rail_Left.Part system=1.16
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@03_Rail_Left.Part system=0.036
+  DIM Depth@²ÝÍ¼1@03_Rail_Left.Part system=0.02
+V1_COMPONENT 10_Block_Upper_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\10_Block_Upper_Right.SLDPRT
+rebuild force=True edit=True needs=False
+10_Block_Upper_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@10_Block_Upper_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@10_Block_Upper_Right.Part system=0.043
+V1_COMPONENT 11_Nut-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\11_Nut.SLDPRT
+rebuild force=True edit=True needs=False
+11_Nut.SLDPRT bbox_mm= -27.000 -27.000 0.000 27.000 27.000 60.000 volume_mm3=143104.250
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@11_Nut.Part system=0.06
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM Depth@²ÝÍ¼1@11_Nut.Part system=0.054
+  DIM BoreDiameter@²ÝÍ¼1@11_Nut.Part system=0.026
+V1_COMPONENT 12_Torso_Interface-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\12_Torso_Interface.SLDPRT
+rebuild force=True edit=True needs=False
+12_Torso_Interface.SLDPRT bbox_mm= -150.000 -12.000 0.000 150.000 12.000 200.000 volume_mm3=1440000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@12_Torso_Interface.Part system=0.2
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@12_Torso_Interface.Part system=0.3
+  DIM Depth@²ÝÍ¼1@12_Torso_Interface.Part system=0.024
+V1_COMPONENT 06_Carrier-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\06_Carrier.SLDPRT
+rebuild force=True edit=True needs=False
+06_Carrier.SLDPRT bbox_mm= -169.000 -12.000 170.000 169.000 12.000 590.000 volume_mm3=3407040.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@06_Carrier.Part system=0.42
+  DIM D19@Envelope@06_Carrier.Part system=0.17
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@06_Carrier.Part system=0.338
+  DIM Depth@²ÝÍ¼1@06_Carrier.Part system=0.024
+V1_COMPONENT 04_Rail_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\04_Rail_Right.SLDPRT
+rebuild force=True edit=True needs=False
+04_Rail_Right.SLDPRT bbox_mm= -18.000 -10.000 0.000 18.000 10.000 1160.000 volume_mm3=835200.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@04_Rail_Right.Part system=1.16
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@04_Rail_Right.Part system=0.036
+  DIM Depth@²ÝÍ¼1@04_Rail_Right.Part system=0.02
+V1_COMPONENT 08_Block_Upper_Left-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\08_Block_Upper_Left.SLDPRT
+rebuild force=True edit=True needs=False
+08_Block_Upper_Left.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@08_Block_Upper_Left.Part system=0.08
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.064
+  DIM Depth@²ÝÍ¼1@08_Block_Upper_Left.Part system=0.043
+V1_COMPONENT 09_Block_Lower_Right-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\09_Block_Lower_Right.SLDPRT
+rebuild force=True edit=True needs=False
+09_Block_Lower_Right.SLDPRT bbox_mm= -32.000 -21.500 0.000 32.000 21.500 80.000 volume_mm3=220160.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@09_Block_Lower_Right.Part system=0.08
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.064
+  DIM Depth@²ÝÍ¼1@09_Block_Lower_Right.Part system=0.043
+V1_COMPONENT 05_Screw-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\05_Screw.SLDPRT
+rebuild force=True edit=True needs=False
+05_Screw.SLDPRT bbox_mm= -12.000 -12.000 0.000 12.000 12.000 1170.000 volume_mm3=529295.530
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@05_Screw.Part system=1.17
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Diameter@²ÝÍ¼1@05_Screw.Part system=0.024
+V1_COMPONENT 01_Base-1 E:\research\robot_body\output\solidworks_fixed_column_2\Parts\01_Base.SLDPRT
+rebuild force=True edit=True needs=False
+01_Base.SLDPRT bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3784000.000
+  FEATURE ²ÄÖÊ <Î´Ö¸¶¨> type=MaterialFolder
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  FEATURE Envelope type=Extrusion
+  DIM D1@Envelope@01_Base.Part system=0.02
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+  SKETCH ²ÝÍ¼1 status=3
+  DIM Width@²ÝÍ¼1@01_Base.Part system=0.44
+  DIM Depth@²ÝÍ¼1@01_Base.Part system=0.43
+ASSEMBLY FEATURE ÅäºÏ type=MateGroup
+ASSEMBLY FEATURE Base_Origin_0 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_1 type=MateCoincident
+ASSEMBLY FEATURE Base_Origin_2 type=MateCoincident
+ASSEMBLY FEATURE Fixed_02_Column type=MateLock
+ASSEMBLY FEATURE Fixed_03_Rail_Left type=MateLock
+ASSEMBLY FEATURE Fixed_04_Rail_Right type=MateLock
+ASSEMBLY FEATURE Fixed_05_Screw type=MateLock
+ASSEMBLY FEATURE Rigid_07_Block_Lower_Left type=MateLock
+ASSEMBLY FEATURE Rigid_08_Block_Upper_Left type=MateLock
+ASSEMBLY FEATURE Rigid_09_Block_Lower_Right type=MateLock
+ASSEMBLY FEATURE Rigid_10_Block_Upper_Right type=MateLock
+ASSEMBLY FEATURE Rigid_11_Nut type=MateLock
+ASSEMBLY FEATURE Rigid_12_Torso_Interface type=MateLock
+ASSEMBLY FEATURE Guide_Centre_X type=MateCoincident
+ASSEMBLY FEATURE Guide_Offset_Y type=MateDistanceDim
+ASSEMBLY DIM D1@Guide_Offset_Y@Fixed_Column.Assembly system=0.2
+ASSEMBLY FEATURE Inspection_Lowest type=MateCoincident
+ASSEMBLY FEATURE Inspection_Middle type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Middle@Fixed_Column.Assembly system=0.3
+ASSEMBLY FEATURE Inspection_Highest type=MateDistanceDim
+ASSEMBLY DIM D1@Inspection_Highest@Fixed_Column.Assembly system=0.6
+ASSEMBLY FEATURE Travel_Limit_0_to_600_mm type=MateLimitDistanceDim
+ASSEMBLY DIM D1@Travel_Limit_0_to_600_mm@Fixed_Column.Assembly system=0.3
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_07_Block_Lower_Left.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_03_Rail_Left.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_10_Block_Upper_Right.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_11_Nut.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_12_Torso_Interface.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_06_Carrier.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_04_Rail_Right.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_08_Block_Upper_Left.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_09_Block_Lower_Right.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_05_Screw.SLDPRT status=True
+replace E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_01_Base.SLDPRT status=True
+rebuild force=True edit=True needs=False
+V2_02_Column.SLDPRT bbox_mm= -175.000 -125.000 0.000 175.000 125.000 1300.000 volume_mm3=21361600.000
+save native E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_02_Column.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+V2_01_Base.SLDPRT bbox_mm= -220.000 -215.000 0.000 220.000 215.000 20.000 volume_mm3=3763642.480
+save native E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_01_Base.SLDPRT status=True error=0 warning=0
+rebuild force=True edit=True needs=False
+Áã¼þ1 bbox_mm= -209.000 -200.000 0.000 209.000 200.000 16.000 volume_mm3=1258913.984
+new part E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_13_Column_Flange.SLDPRT error=0 warning=0
+rebuild force=True edit=True needs=False
+Áã¼þ2 bbox_mm= -37.000 -36.000 0.000 37.000 36.000 24.000 volume_mm3=113093.948
+new part E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_14_Bearing_Envelope.SLDPRT error=0 warning=0
+rebuild force=True edit=True needs=False
+Áã¼þ3 bbox_mm= 0.000 0.000 0.000 70.000 164.000 10.000 volume_mm3=57400.000
+new part E:\research\robot_body\output\solidworks_fixed_column_V2\Parts\V2_15_Rear_Gusset.SLDPRT error=0 warning=0
+All assembly references point to V2 Parts
+Inherited_Lowest resolved_components=12
+rebuild force=True edit=True needs=False
+Inherited_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+Inherited_Lowest interference_count=0
+Inherited_Lowest all 12 inherited component positions verified
+Inherited_Middle resolved_components=12
+rebuild force=True edit=True needs=False
+Inherited_Middle carrier_xyz_mm=0.000,-200.000,300.000
+Inherited_Middle interference_count=0
+Inherited_Middle all 12 inherited component positions verified
+Inherited_Highest resolved_components=12
+rebuild force=True edit=True needs=False
+Inherited_Highest carrier_xyz_mm=0.000,-200.000,600.000
+Inherited_Highest interference_count=0
+Inherited_Highest all 12 inherited component positions verified
+Inherited_Travel resolved_components=12
+rebuild force=True edit=True needs=False
+Inherited_Travel carrier_xyz_mm=0.000,-200.000,300.000
+Inherited_Travel interference_count=0
+Inherited_Travel all 12 inherited component positions verified
+Inherited Travel limit True min=0 max=0.6
+added V2_13_Column_Flange
+Mate Fixed_ColumnFlange
+Flange resolved_components=13
+rebuild force=True edit=True needs=False
+Flange carrier_xyz_mm=0.000,-200.000,300.000
+Flange interference_count=0
+added V2_14_Bearing_Envelope
+Mate Fixed_Bearing_Lower
+LowerBearing resolved_components=14
+rebuild force=True edit=True needs=False
+LowerBearing carrier_xyz_mm=0.000,-200.000,300.000
+LowerBearing interference_count=0
+added V2_14_Bearing_Envelope
+Mate Fixed_Bearing_Upper
+UpperBearing resolved_components=15
+rebuild force=True edit=True needs=False
+UpperBearing carrier_xyz_mm=0.000,-200.000,300.000
+UpperBearing interference_count=0
+added V2_15_Rear_Gusset
+Mate Fixed_Rear_Gusset_Left
+LeftGusset resolved_components=16
+rebuild force=True edit=True needs=False
+LeftGusset carrier_xyz_mm=0.000,-200.000,300.000
+LeftGusset interference_count=0
+added V2_15_Rear_Gusset
+Mate Fixed_Rear_Gusset_Right
+RightGusset resolved_components=17
+rebuild force=True edit=True needs=False
+RightGusset carrier_xyz_mm=0.000,-200.000,300.000
+RightGusset interference_count=0
+V2_Lowest resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V2_Lowest interference_count=0
+V2_Lowest all 12 inherited component positions verified
+V2_Middle resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V2_Middle interference_count=0
+V2_Middle all 12 inherited component positions verified
+V2_Highest resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V2_Highest interference_count=0
+V2_Highest all 12 inherited component positions verified
+V2_Travel resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V2_Travel interference_count=0
+V2_Travel all 12 inherited component positions verified
+V2 Travel limit True min=0 max=0.6
+save native E:\research\robot_body\output\solidworks_fixed_column_V2\Fixed_Column_V2.SLDASM status=True error=0 warning=0
+All assembly references point to V2 Parts
+V2_Reopened_Lowest resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Reopened_Lowest carrier_xyz_mm=0.000,-200.000,0.000
+V2_Reopened_Lowest interference_count=0
+V2_Reopened_Lowest all 12 inherited component positions verified
+V2_Reopened_Middle resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Reopened_Middle carrier_xyz_mm=0.000,-200.000,300.000
+V2_Reopened_Middle interference_count=0
+V2_Reopened_Middle all 12 inherited component positions verified
+V2_Reopened_Highest resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Reopened_Highest carrier_xyz_mm=0.000,-200.000,600.000
+V2_Reopened_Highest interference_count=0
+V2_Reopened_Highest all 12 inherited component positions verified
+V2_Reopened_Travel resolved_components=17
+rebuild force=True edit=True needs=False
+V2_Reopened_Travel carrier_xyz_mm=0.000,-200.000,300.000
+V2_Reopened_Travel interference_count=0
+V2_Reopened_Travel all 12 inherited component positions verified
+V2_Reopened Travel limit True min=0 max=0.6
+V2 COMPLETE
+Native UI Travel test: from Z=300 apply +300 to Z=600; repeated +300 rejected. Apply -600 to Z=0; repeated -600 rejected. Returned to Z=300 in session.
+V1 preservation: SHA-256 verified against pre-session manifest; 28 CAD files checked, 0 changed.

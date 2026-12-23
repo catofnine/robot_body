@@ -1,0 +1,1600 @@
+{
+  "solver": "SolidWorks Simulation / CosmosWorks 2024",
+  "studies": [
+    {
+      "name": "FEA_LC1_Side_Reach",
+      "configuration": "V8_FEA_Idealized",
+      "status": "solver_completed",
+      "max_von_mises_mpa": 12.24534,
+      "max_ures_mm": 0.003696684,
+      "min_fos_steel": 117.04609730689825,
+      "min_fos_aluminum": 257.58231738134083,
+      "material_fos_recovery": {
+        "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+        "source_folder": "Results/FEA_LC1_Side_Reach",
+        "maximum_node": 504,
+        "maximum_von_mises_mpa": 12.245344212392043,
+        "minimum_fos_steel": 117.04609730689825,
+        "minimum_fos_aluminum": 257.58231738134083,
+        "mesh_bodies": [
+          {
+            "mesh_body": 1,
+            "peak_node": 375100,
+            "peak_von_mises_mpa": 1.4745713796770696,
+            "yield_mpa": 503,
+            "minimum_fos": 341.11607408937823
+          },
+          {
+            "mesh_body": 2,
+            "peak_node": 128034,
+            "peak_von_mises_mpa": 1.593752136571126,
+            "yield_mpa": 355,
+            "minimum_fos": 222.74479942895252
+          },
+          {
+            "mesh_body": 3,
+            "peak_node": 439145,
+            "peak_von_mises_mpa": 2.0101776630928168,
+            "yield_mpa": 355,
+            "minimum_fos": 176.60130570439458
+          },
+          {
+            "mesh_body": 4,
+            "peak_node": 22800,
+            "peak_von_mises_mpa": 2.2253148181496702,
+            "yield_mpa": 355,
+            "minimum_fos": 159.52798997455082
+          },
+          {
+            "mesh_body": 5,
+            "peak_node": 496779,
+            "peak_von_mises_mpa": 0.31520874908928653,
+            "yield_mpa": 355,
+            "minimum_fos": 1126.237774254934
+          },
+          {
+            "mesh_body": 6,
+            "peak_node": 578521,
+            "peak_von_mises_mpa": 2.3735480516776137,
+            "yield_mpa": 355,
+            "minimum_fos": 149.56512034761104
+          },
+          {
+            "mesh_body": 7,
+            "peak_node": 552544,
+            "peak_von_mises_mpa": 0.14557135952252115,
+            "yield_mpa": 240,
+            "minimum_fos": 1648.6759537535947
+          },
+          {
+            "mesh_body": 8,
+            "peak_node": 465463,
+            "peak_von_mises_mpa": 0.24189909591676295,
+            "yield_mpa": 355,
+            "minimum_fos": 1467.5540586648362
+          },
+          {
+            "mesh_body": 9,
+            "peak_node": 537428,
+            "peak_von_mises_mpa": 0.03225454923541775,
+            "yield_mpa": 355,
+            "minimum_fos": 11006.199386292623
+          },
+          {
+            "mesh_body": 10,
+            "peak_node": 476736,
+            "peak_von_mises_mpa": 0.20434742383814847,
+            "yield_mpa": 355,
+            "minimum_fos": 1737.2374622210777
+          },
+          {
+            "mesh_body": 11,
+            "peak_node": 559792,
+            "peak_von_mises_mpa": 0.17724090142291304,
+            "yield_mpa": 240,
+            "minimum_fos": 1354.0892540787636
+          },
+          {
+            "mesh_body": 12,
+            "peak_node": 574831,
+            "peak_von_mises_mpa": 3.0329930528924836,
+            "yield_mpa": 355,
+            "minimum_fos": 117.04609730689825
+          },
+          {
+            "mesh_body": 13,
+            "peak_node": 462911,
+            "peak_von_mises_mpa": 0.180253199520478,
+            "yield_mpa": 355,
+            "minimum_fos": 1969.451865178513
+          },
+          {
+            "mesh_body": 14,
+            "peak_node": 459982,
+            "peak_von_mises_mpa": 0.8358573043460638,
+            "yield_mpa": 355,
+            "minimum_fos": 424.71364209437115
+          },
+          {
+            "mesh_body": 15,
+            "peak_node": 462410,
+            "peak_von_mises_mpa": 1.563828331252099,
+            "yield_mpa": 355,
+            "minimum_fos": 227.0070140728073
+          },
+          {
+            "mesh_body": 16,
+            "peak_node": 459248,
+            "peak_von_mises_mpa": 0.7480828209694147,
+            "yield_mpa": 355,
+            "minimum_fos": 474.5463871767136
+          },
+          {
+            "mesh_body": 17,
+            "peak_node": 460931,
+            "peak_von_mises_mpa": 1.4176478561720134,
+            "yield_mpa": 355,
+            "minimum_fos": 250.41479691478847
+          },
+          {
+            "mesh_body": 18,
+            "peak_node": 461641,
+            "peak_von_mises_mpa": 1.444959296814634,
+            "yield_mpa": 355,
+            "minimum_fos": 245.68166091777533
+          },
+          {
+            "mesh_body": 19,
+            "peak_node": 570132,
+            "peak_von_mises_mpa": 0.810102439495057,
+            "yield_mpa": 355,
+            "minimum_fos": 438.21618438931523
+          },
+          {
+            "mesh_body": 20,
+            "peak_node": 571831,
+            "peak_von_mises_mpa": 0.8055418976644156,
+            "yield_mpa": 355,
+            "minimum_fos": 440.697127026273
+          },
+          {
+            "mesh_body": 21,
+            "peak_node": 411674,
+            "peak_von_mises_mpa": 1.8851787028029428,
+            "yield_mpa": 503,
+            "minimum_fos": 266.81820628045705
+          },
+          {
+            "mesh_body": 22,
+            "peak_node": 564329,
+            "peak_von_mises_mpa": 0.40276165358990573,
+            "yield_mpa": 503,
+            "minimum_fos": 1248.877581856781
+          },
+          {
+            "mesh_body": 23,
+            "peak_node": 286328,
+            "peak_von_mises_mpa": 1.5485238212845922,
+            "yield_mpa": 355,
+            "minimum_fos": 229.25059022050206
+          },
+          {
+            "mesh_body": 24,
+            "peak_node": 391400,
+            "peak_von_mises_mpa": 1.4797081249112616,
+            "yield_mpa": 503,
+            "minimum_fos": 339.93190382067075
+          },
+          {
+            "mesh_body": 25,
+            "peak_node": 424050,
+            "peak_von_mises_mpa": 1.9527737971831647,
+            "yield_mpa": 503,
+            "minimum_fos": 257.58231738134083
+          }
+        ]
+      },
+      "conservative_fos_lower_bounds": {
+        "steel": 28.990620105280865,
+        "aluminum": 19.599292465541993
+      },
+      "optical_platform": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          530339,
+          530338,
+          530337,
+          530336,
+          531154
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            2.4215621861158482e-05,
+            0.00157937750963444,
+            -0.0011016999934073384
+          ],
+          [
+            2.424395312742963e-05,
+            0.0015762000025887901,
+            -0.0011081105700798835
+          ],
+          [
+            2.5898087796061184e-05,
+            0.0015794202259949628,
+            -0.00129703744623852
+          ],
+          [
+            2.5931822488593295e-05,
+            0.0015762346150050047,
+            -0.001303447079179312
+          ],
+          [
+            2.5072051666175237e-05,
+            0.001577807547121613,
+            -0.0012026103415696738
+          ]
+        ],
+        "translation_mm": [
+          2.5072307387883566e-05,
+          0.0015778079800689618,
+          -0.0012025810860949455
+        ],
+        "roll_pitch_yaw_mrad": [
+          -0.0010852054498072497,
+          1.8853249431378452e-05,
+          -9.358515153373489e-06
+        ],
+        "tipping_angle_mrad": 0.0010853692059872885,
+        "max_displacement_um": 2.045522502730937,
+        "max_normal_deformation_about_fit_um": 2.925547472776053e-05
+      },
+      "optical_source": "SolidWorks Simulation 2024 native GEN coordinates + LCD translations; verified against OUT extrema",
+      "modes": [],
+      "mass_participation_raw": null,
+      "support_reaction_raw": null,
+      "support_reaction_xyz_n": [
+        0.04309,
+        -0.4291,
+        3199.0
+      ],
+      "reaction_source": "CosmosWorks .OUT",
+      "expected_support_reaction_xyz_n": [
+        0.0,
+        0.0,
+        3199.30587
+      ],
+      "force_balance_verified": true,
+      "solver_reported_mass_kg": 326.127,
+      "mesh": {
+        "nodes": 581507,
+        "elements": 330805
+      },
+      "raw_cosmosworks_arrays": {
+        "stress_Pa_minmax": [
+          563903.0,
+          2.170479,
+          504.0,
+          12245340.0
+        ],
+        "displacement_mm_minmax": [
+          18.0,
+          1e-30,
+          563168.0,
+          0.003696684
+        ],
+        "optical_node_0": [
+          530339,
+          -170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_1": [
+          530338,
+          170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_2": [
+          530337,
+          -170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_3": [
+          530336,
+          170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_4": [
+          531154,
+          3.6387559632089506e-11,
+          0.0,
+          1340.0
+        ],
+        "optical_mm_component_0": [
+          2.4215621861158482e-05,
+          2.424395312742963e-05,
+          2.5898087796061184e-05,
+          2.5931822488593295e-05,
+          2.5072051666175237e-05
+        ],
+        "optical_mm_component_1": [
+          0.00157937750963444,
+          0.0015762000025887901,
+          0.0015794202259949628,
+          0.0015762346150050047,
+          0.001577807547121613
+        ],
+        "optical_mm_component_2": [
+          -0.0011016999934073384,
+          -0.0011081105700798835,
+          -0.00129703744623852,
+          -0.001303447079179312,
+          -0.0012026103415696738
+        ]
+      }
+    },
+    {
+      "name": "FEA_LC2_Front_Reach",
+      "configuration": "V8_FEA_Idealized",
+      "status": "solver_completed",
+      "max_von_mises_mpa": 28.472,
+      "max_ures_mm": 0.0439081,
+      "min_fos_steel": 57.72167316320576,
+      "min_fos_aluminum": 330.6560311016116,
+      "material_fos_recovery": {
+        "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+        "source_folder": "Results/FEA_LC2_Front_Reach/recovery_input",
+        "maximum_node": 774,
+        "maximum_von_mises_mpa": 28.4718304560588,
+        "minimum_fos_steel": 57.72167316320576,
+        "minimum_fos_aluminum": 330.6560311016116,
+        "mesh_bodies": [
+          {
+            "mesh_body": 1,
+            "peak_node": 370299,
+            "peak_von_mises_mpa": 1.466262948824388,
+            "yield_mpa": 503,
+            "minimum_fos": 343.0489738578558
+          },
+          {
+            "mesh_body": 2,
+            "peak_node": 114583,
+            "peak_von_mises_mpa": 3.7424962569313034,
+            "yield_mpa": 355,
+            "minimum_fos": 94.85647429640603
+          },
+          {
+            "mesh_body": 3,
+            "peak_node": 442468,
+            "peak_von_mises_mpa": 5.693099412828818,
+            "yield_mpa": 355,
+            "minimum_fos": 62.3561919892078
+          },
+          {
+            "mesh_body": 4,
+            "peak_node": 22554,
+            "peak_von_mises_mpa": 4.17597436963271,
+            "yield_mpa": 355,
+            "minimum_fos": 85.01010029695736
+          },
+          {
+            "mesh_body": 5,
+            "peak_node": 496779,
+            "peak_von_mises_mpa": 0.8433705507261274,
+            "yield_mpa": 355,
+            "minimum_fos": 420.9300404126646
+          },
+          {
+            "mesh_body": 6,
+            "peak_node": 578521,
+            "peak_von_mises_mpa": 2.4071042421965942,
+            "yield_mpa": 355,
+            "minimum_fos": 147.48011065613264
+          },
+          {
+            "mesh_body": 7,
+            "peak_node": 549154,
+            "peak_von_mises_mpa": 0.15612588237397104,
+            "yield_mpa": 240,
+            "minimum_fos": 1537.2210958918638
+          },
+          {
+            "mesh_body": 8,
+            "peak_node": 465479,
+            "peak_von_mises_mpa": 1.5988453185556877,
+            "yield_mpa": 355,
+            "minimum_fos": 222.03523748043884
+          },
+          {
+            "mesh_body": 9,
+            "peak_node": 537159,
+            "peak_von_mises_mpa": 0.03627224514889649,
+            "yield_mpa": 355,
+            "minimum_fos": 9787.097505068561
+          },
+          {
+            "mesh_body": 10,
+            "peak_node": 478839,
+            "peak_von_mises_mpa": 0.753456908141665,
+            "yield_mpa": 355,
+            "minimum_fos": 471.1616499417016
+          },
+          {
+            "mesh_body": 11,
+            "peak_node": 557857,
+            "peak_von_mises_mpa": 0.21178253654007076,
+            "yield_mpa": 240,
+            "minimum_fos": 1133.237914329118
+          },
+          {
+            "mesh_body": 12,
+            "peak_node": 574831,
+            "peak_von_mises_mpa": 3.452171199453344,
+            "yield_mpa": 355,
+            "minimum_fos": 102.83383398141284
+          },
+          {
+            "mesh_body": 13,
+            "peak_node": 462911,
+            "peak_von_mises_mpa": 0.7220174329665949,
+            "yield_mpa": 355,
+            "minimum_fos": 491.67787894177417
+          },
+          {
+            "mesh_body": 14,
+            "peak_node": 459982,
+            "peak_von_mises_mpa": 4.188902468050426,
+            "yield_mpa": 355,
+            "minimum_fos": 84.74773588252629
+          },
+          {
+            "mesh_body": 15,
+            "peak_node": 462410,
+            "peak_von_mises_mpa": 6.150202870874021,
+            "yield_mpa": 355,
+            "minimum_fos": 57.72167316320576
+          },
+          {
+            "mesh_body": 16,
+            "peak_node": 459248,
+            "peak_von_mises_mpa": 3.7433870809389176,
+            "yield_mpa": 355,
+            "minimum_fos": 94.83390104315869
+          },
+          {
+            "mesh_body": 17,
+            "peak_node": 460724,
+            "peak_von_mises_mpa": 2.3378137031715793,
+            "yield_mpa": 355,
+            "minimum_fos": 151.85127861916098
+          },
+          {
+            "mesh_body": 18,
+            "peak_node": 461469,
+            "peak_von_mises_mpa": 2.333109920194498,
+            "yield_mpa": 355,
+            "minimum_fos": 152.15742598634432
+          },
+          {
+            "mesh_body": 19,
+            "peak_node": 570132,
+            "peak_von_mises_mpa": 2.02400528415713,
+            "yield_mpa": 355,
+            "minimum_fos": 175.39479900509994
+          },
+          {
+            "mesh_body": 20,
+            "peak_node": 572300,
+            "peak_von_mises_mpa": 2.995887283196872,
+            "yield_mpa": 355,
+            "minimum_fos": 118.49577986164559
+          },
+          {
+            "mesh_body": 21,
+            "peak_node": 411702,
+            "peak_von_mises_mpa": 1.015736865499897,
+            "yield_mpa": 503,
+            "minimum_fos": 495.206994138632
+          },
+          {
+            "mesh_body": 22,
+            "peak_node": 564329,
+            "peak_von_mises_mpa": 0.515249297727317,
+            "yield_mpa": 503,
+            "minimum_fos": 976.2264640022864
+          },
+          {
+            "mesh_body": 23,
+            "peak_node": 269708,
+            "peak_von_mises_mpa": 3.992163537462835,
+            "yield_mpa": 355,
+            "minimum_fos": 88.92421281559407
+          },
+          {
+            "mesh_body": 24,
+            "peak_node": 388207,
+            "peak_von_mises_mpa": 1.521218283314562,
+            "yield_mpa": 503,
+            "minimum_fos": 330.6560311016116
+          },
+          {
+            "mesh_body": 25,
+            "peak_node": 426258,
+            "peak_von_mises_mpa": 0.986668556983476,
+            "yield_mpa": 503,
+            "minimum_fos": 509.796320598087
+          }
+        ]
+      },
+      "conservative_fos_lower_bounds": {
+        "steel": 12.468389997190222,
+        "aluminum": 8.429334082607474
+      },
+      "optical_platform": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          530339,
+          530338,
+          530337,
+          530336,
+          531154
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            0.0001870153839154444,
+            -0.04364181287340326,
+            -0.004776449425002247
+          ],
+          [
+            0.0001870698132191573,
+            -0.04364191396175247,
+            -0.004823452039747265
+          ],
+          [
+            0.00018711149341512105,
+            -0.04364179750730259,
+            0.0025955381883694395
+          ],
+          [
+            0.000187082329568554,
+            -0.04364190330716509,
+            0.0025485335314982724
+          ],
+          [
+            0.00018706969391782866,
+            -0.0436418295318878,
+            -0.0011139667002224869
+          ]
+        ],
+        "translation_mm": [
+          0.00018706974280722108,
+          -0.04364185143630224,
+          -0.0011139592890208575
+        ],
+        "roll_pitch_yaw_mrad": [
+          0.040955481068381185,
+          0.00013824598767085987,
+          -3.036981243685867e-07
+        ],
+        "tipping_angle_mrad": 0.04095571439366718,
+        "max_displacement_um": 43.90805551308056,
+        "max_normal_deformation_about_fit_um": 7.411201625364756e-06
+      },
+      "optical_source": "SolidWorks Simulation 2024 native GEN coordinates + LCD translations; verified against OUT extrema",
+      "modes": [],
+      "mass_participation_raw": null,
+      "support_reaction_raw": null,
+      "support_reaction_xyz_n": [
+        -1.091,
+        932.0,
+        3109.0
+      ],
+      "reaction_source": "CosmosWorks .OUT",
+      "expected_support_reaction_xyz_n": [
+        0.0,
+        931.29498,
+        3107.48427
+      ],
+      "force_balance_verified": true,
+      "solver_reported_mass_kg": 316.767,
+      "mesh": {
+        "nodes": 581507,
+        "elements": 330805
+      },
+      "raw_cosmosworks_arrays": {
+        "optical_node_0": [
+          530339,
+          -170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_1": [
+          530338,
+          170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_2": [
+          530337,
+          -170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_3": [
+          530336,
+          170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_4": [
+          531154,
+          3.6387559632089506e-11,
+          0.0,
+          1340.0
+        ],
+        "optical_mm_component_0": [
+          0.0001870153839154444,
+          0.0001870698132191573,
+          0.00018711149341512105,
+          0.000187082329568554,
+          0.00018706969391782866
+        ],
+        "optical_mm_component_1": [
+          -0.04364181287340326,
+          -0.04364191396175247,
+          -0.04364179750730259,
+          -0.04364190330716509,
+          -0.0436418295318878
+        ],
+        "optical_mm_component_2": [
+          -0.004776449425002247,
+          -0.004823452039747265,
+          0.0025955381883694395,
+          0.0025485335314982724,
+          -0.0011139667002224869
+        ]
+      }
+    },
+    {
+      "name": "FEA_LC3_Asym_Twist",
+      "configuration": "V8_FEA_Idealized",
+      "status": "solver_completed",
+      "max_von_mises_mpa": 11.54228,
+      "max_ures_mm": 0.003146716,
+      "min_fos_steel": 122.68030457884808,
+      "min_fos_aluminum": 375.4838811995202,
+      "material_fos_recovery": {
+        "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+        "source_folder": "Results/FEA_LC3_Asym_Twist",
+        "maximum_node": 504,
+        "maximum_von_mises_mpa": 11.542278710728327,
+        "minimum_fos_steel": 122.68030457884808,
+        "minimum_fos_aluminum": 375.4838811995202,
+        "mesh_bodies": [
+          {
+            "mesh_body": 1,
+            "peak_node": 370299,
+            "peak_von_mises_mpa": 1.3396047744928943,
+            "yield_mpa": 503,
+            "minimum_fos": 375.4838811995202
+          },
+          {
+            "mesh_body": 2,
+            "peak_node": 81776,
+            "peak_von_mises_mpa": 2.349606881988249,
+            "yield_mpa": 355,
+            "minimum_fos": 151.08910461634213
+          },
+          {
+            "mesh_body": 3,
+            "peak_node": 442416,
+            "peak_von_mises_mpa": 1.8664946304911412,
+            "yield_mpa": 355,
+            "minimum_fos": 190.19610032662504
+          },
+          {
+            "mesh_body": 4,
+            "peak_node": 22800,
+            "peak_von_mises_mpa": 2.099331103388305,
+            "yield_mpa": 355,
+            "minimum_fos": 169.10148162290008
+          },
+          {
+            "mesh_body": 5,
+            "peak_node": 496779,
+            "peak_von_mises_mpa": 0.3313214988092144,
+            "yield_mpa": 355,
+            "minimum_fos": 1071.4668419522648
+          },
+          {
+            "mesh_body": 6,
+            "peak_node": 578521,
+            "peak_von_mises_mpa": 2.1673867433101925,
+            "yield_mpa": 355,
+            "minimum_fos": 163.79171880410132
+          },
+          {
+            "mesh_body": 7,
+            "peak_node": 552674,
+            "peak_von_mises_mpa": 0.1567504445133297,
+            "yield_mpa": 240,
+            "minimum_fos": 1531.0961365700684
+          },
+          {
+            "mesh_body": 8,
+            "peak_node": 465463,
+            "peak_von_mises_mpa": 0.3172477365250346,
+            "yield_mpa": 355,
+            "minimum_fos": 1118.9993154513377
+          },
+          {
+            "mesh_body": 9,
+            "peak_node": 537322,
+            "peak_von_mises_mpa": 0.03993582323631144,
+            "yield_mpa": 355,
+            "minimum_fos": 8889.262101831873
+          },
+          {
+            "mesh_body": 10,
+            "peak_node": 478803,
+            "peak_von_mises_mpa": 0.3695127534009448,
+            "yield_mpa": 355,
+            "minimum_fos": 960.7246210925837
+          },
+          {
+            "mesh_body": 11,
+            "peak_node": 559792,
+            "peak_von_mises_mpa": 0.10733974986470125,
+            "yield_mpa": 240,
+            "minimum_fos": 2235.8911801314357
+          },
+          {
+            "mesh_body": 12,
+            "peak_node": 574831,
+            "peak_von_mises_mpa": 2.8937000215208735,
+            "yield_mpa": 355,
+            "minimum_fos": 122.68030457884808
+          },
+          {
+            "mesh_body": 13,
+            "peak_node": 462921,
+            "peak_von_mises_mpa": 0.20354844149405146,
+            "yield_mpa": 355,
+            "minimum_fos": 1744.0565862076355
+          },
+          {
+            "mesh_body": 14,
+            "peak_node": 459982,
+            "peak_von_mises_mpa": 0.9240812596638656,
+            "yield_mpa": 355,
+            "minimum_fos": 384.1653494078337
+          },
+          {
+            "mesh_body": 15,
+            "peak_node": 462410,
+            "peak_von_mises_mpa": 1.5866559265426443,
+            "yield_mpa": 355,
+            "minimum_fos": 223.7410102980249
+          },
+          {
+            "mesh_body": 16,
+            "peak_node": 459395,
+            "peak_von_mises_mpa": 0.8179661739979522,
+            "yield_mpa": 355,
+            "minimum_fos": 434.0032770119033
+          },
+          {
+            "mesh_body": 17,
+            "peak_node": 460931,
+            "peak_von_mises_mpa": 1.2840540216096856,
+            "yield_mpa": 355,
+            "minimum_fos": 276.4681189619836
+          },
+          {
+            "mesh_body": 18,
+            "peak_node": 461641,
+            "peak_von_mises_mpa": 1.3625628820109674,
+            "yield_mpa": 355,
+            "minimum_fos": 260.5384343627985
+          },
+          {
+            "mesh_body": 19,
+            "peak_node": 570132,
+            "peak_von_mises_mpa": 0.8441965004812617,
+            "yield_mpa": 355,
+            "minimum_fos": 420.51820849484767
+          },
+          {
+            "mesh_body": 20,
+            "peak_node": 572300,
+            "peak_von_mises_mpa": 0.8482368441339483,
+            "yield_mpa": 355,
+            "minimum_fos": 418.5151852988133
+          },
+          {
+            "mesh_body": 21,
+            "peak_node": 411702,
+            "peak_von_mises_mpa": 0.9768956524739931,
+            "yield_mpa": 503,
+            "minimum_fos": 514.8963440733409
+          },
+          {
+            "mesh_body": 22,
+            "peak_node": 564329,
+            "peak_von_mises_mpa": 0.4036614914339034,
+            "yield_mpa": 503,
+            "minimum_fos": 1246.09359741803
+          },
+          {
+            "mesh_body": 23,
+            "peak_node": 239123,
+            "peak_von_mises_mpa": 2.061474292819934,
+            "yield_mpa": 355,
+            "minimum_fos": 172.20685275409767
+          },
+          {
+            "mesh_body": 24,
+            "peak_node": 396182,
+            "peak_von_mises_mpa": 1.1445801540561873,
+            "yield_mpa": 503,
+            "minimum_fos": 439.462451115772
+          },
+          {
+            "mesh_body": 25,
+            "peak_node": 426259,
+            "peak_von_mises_mpa": 0.8358382038080346,
+            "yield_mpa": 503,
+            "minimum_fos": 601.7911094615664
+          }
+        ]
+      },
+      "conservative_fos_lower_bounds": {
+        "steel": 30.75648831946548,
+        "aluminum": 20.793118863863985
+      },
+      "optical_platform": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          530339,
+          530338,
+          530337,
+          530336,
+          531154
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            0.0004995613283882004,
+            -0.0005126030328500622,
+            -0.0011649390257746789
+          ],
+          [
+            0.0004995841142075514,
+            0.0010824009025859045,
+            -0.0011686992865284913
+          ],
+          [
+            -0.00034480732100821137,
+            -0.0005125850858733474,
+            -0.0011357351352272508
+          ],
+          [
+            -0.0003447940280932811,
+            0.0010824234241858385,
+            -0.001139376546074072
+          ],
+          [
+            7.738414211216999e-05,
+            0.0002849128559535409,
+            -0.001152207227106151
+          ]
+        ],
+        "translation_mm": [
+          7.738564712128583e-05,
+          0.0002849098128003749,
+          -0.0011521914441421288
+        ],
+        "roll_pitch_yaw_mrad": [
+          0.00016257397500513146,
+          1.0884811177402489e-05,
+          0.004691144101263027
+        ],
+        "tipping_angle_mrad": 0.00016293795280209218,
+        "max_displacement_um": 1.6694412308971913,
+        "max_normal_deformation_about_fit_um": 3.365821775337963e-05
+      },
+      "optical_source": "SolidWorks Simulation 2024 native GEN coordinates + LCD translations; verified against OUT extrema",
+      "modes": [],
+      "mass_participation_raw": null,
+      "support_reaction_raw": null,
+      "support_reaction_xyz_n": [
+        -0.0009756,
+        -0.3067,
+        3107.0
+      ],
+      "reaction_source": "CosmosWorks .OUT",
+      "expected_support_reaction_xyz_n": [
+        0.0,
+        0.0,
+        3107.48427
+      ],
+      "force_balance_verified": true,
+      "solver_reported_mass_kg": 316.767,
+      "mesh": {
+        "nodes": 581507,
+        "elements": 330805
+      },
+      "raw_cosmosworks_arrays": {
+        "stress_Pa_minmax": [
+          566342.0,
+          3.602723,
+          504.0,
+          11542280.0
+        ],
+        "displacement_mm_minmax": [
+          18.0,
+          1e-30,
+          563169.0,
+          0.003146716
+        ],
+        "optical_node_0": [
+          530339,
+          -170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_1": [
+          530338,
+          170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_2": [
+          530337,
+          -170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_3": [
+          530336,
+          170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_4": [
+          531154,
+          3.6387559632089506e-11,
+          0.0,
+          1340.0
+        ],
+        "optical_mm_component_0": [
+          0.0004995613283882004,
+          0.0004995841142075514,
+          -0.00034480732100821137,
+          -0.0003447940280932811,
+          7.738414211216999e-05
+        ],
+        "optical_mm_component_1": [
+          -0.0005126030328500622,
+          0.0010824009025859045,
+          -0.0005125850858733474,
+          0.0010824234241858385,
+          0.0002849128559535409
+        ],
+        "optical_mm_component_2": [
+          -0.0011649390257746789,
+          -0.0011686992865284913,
+          -0.0011357351352272508,
+          -0.001139376546074072,
+          -0.001152207227106151
+        ]
+      }
+    },
+    {
+      "name": "FEA_LC4_Brake_Shock",
+      "configuration": "V8_FEA_BrakeOnly",
+      "status": "solver_completed",
+      "max_von_mises_mpa": 15.69402,
+      "max_ures_mm": 0.003991435,
+      "min_fos_steel": 93.29020145955434,
+      "min_fos_aluminum": 1259.870631879428,
+      "material_fos_recovery": {
+        "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+        "source_folder": "Results/FEA_LC4_Brake_Shock/Recovery",
+        "maximum_node": 504,
+        "maximum_von_mises_mpa": 15.694019048981435,
+        "minimum_fos_steel": 93.29020145955434,
+        "minimum_fos_aluminum": 1259.870631879428,
+        "mesh_bodies": [
+          {
+            "mesh_body": 1,
+            "peak_node": 386422,
+            "peak_von_mises_mpa": 0.9983513686374347,
+            "yield_mpa": 355,
+            "minimum_fos": 355.58623061188314
+          },
+          {
+            "mesh_body": 2,
+            "peak_node": 387901,
+            "peak_von_mises_mpa": 1.8522863178364977,
+            "yield_mpa": 355,
+            "minimum_fos": 191.6550354993963
+          },
+          {
+            "mesh_body": 3,
+            "peak_node": 388611,
+            "peak_von_mises_mpa": 1.8912364433248663,
+            "yield_mpa": 355,
+            "minimum_fos": 187.70788880098797
+          },
+          {
+            "mesh_body": 4,
+            "peak_node": 386952,
+            "peak_von_mises_mpa": 1.0816470676438181,
+            "yield_mpa": 355,
+            "minimum_fos": 328.2031733080055
+          },
+          {
+            "mesh_body": 5,
+            "peak_node": 389881,
+            "peak_von_mises_mpa": 0.21758113965003137,
+            "yield_mpa": 355,
+            "minimum_fos": 1631.5752393383
+          },
+          {
+            "mesh_body": 6,
+            "peak_node": 497102,
+            "peak_von_mises_mpa": 0.9672625743223492,
+            "yield_mpa": 355,
+            "minimum_fos": 367.015130559257
+          },
+          {
+            "mesh_body": 7,
+            "peak_node": 389380,
+            "peak_von_mises_mpa": 1.6463061076463736,
+            "yield_mpa": 355,
+            "minimum_fos": 215.63426045203857
+          },
+          {
+            "mesh_body": 8,
+            "peak_node": 126410,
+            "peak_von_mises_mpa": 2.018977824809321,
+            "yield_mpa": 355,
+            "minimum_fos": 175.831549825728
+          },
+          {
+            "mesh_body": 9,
+            "peak_node": 21176,
+            "peak_von_mises_mpa": 2.8653656057335373,
+            "yield_mpa": 355,
+            "minimum_fos": 123.89343938855563
+          },
+          {
+            "mesh_body": 10,
+            "peak_node": 498801,
+            "peak_von_mises_mpa": 0.9004639265905903,
+            "yield_mpa": 355,
+            "minimum_fos": 394.24122334820214
+          },
+          {
+            "mesh_body": 11,
+            "peak_node": 464699,
+            "peak_von_mises_mpa": 0.031209451714446067,
+            "yield_mpa": 355,
+            "minimum_fos": 11374.759263575253
+          },
+          {
+            "mesh_body": 12,
+            "peak_node": 392433,
+            "peak_von_mises_mpa": 0.2905277652596914,
+            "yield_mpa": 355,
+            "minimum_fos": 1221.9141935803602
+          },
+          {
+            "mesh_body": 13,
+            "peak_node": 366115,
+            "peak_von_mises_mpa": 2.551410087630596,
+            "yield_mpa": 355,
+            "minimum_fos": 139.13874595113634
+          },
+          {
+            "mesh_body": 14,
+            "peak_node": 405816,
+            "peak_von_mises_mpa": 0.1893790497892022,
+            "yield_mpa": 355,
+            "minimum_fos": 1874.5473715025526
+          },
+          {
+            "mesh_body": 15,
+            "peak_node": 423749,
+            "peak_von_mises_mpa": 0.3609456788985685,
+            "yield_mpa": 355,
+            "minimum_fos": 983.5274966673328
+          },
+          {
+            "mesh_body": 16,
+            "peak_node": 479644,
+            "peak_von_mises_mpa": 0.10930413333417446,
+            "yield_mpa": 240,
+            "minimum_fos": 2195.7083659979294
+          },
+          {
+            "mesh_body": 17,
+            "peak_node": 486762,
+            "peak_von_mises_mpa": 0.1316942202159845,
+            "yield_mpa": 240,
+            "minimum_fos": 1822.403440381735
+          },
+          {
+            "mesh_body": 18,
+            "peak_node": 501801,
+            "peak_von_mises_mpa": 3.805329975130444,
+            "yield_mpa": 355,
+            "minimum_fos": 93.29020145955434
+          },
+          {
+            "mesh_body": 19,
+            "peak_node": 505491,
+            "peak_von_mises_mpa": 2.9744050911827236,
+            "yield_mpa": 355,
+            "minimum_fos": 119.35159775390247
+          },
+          {
+            "mesh_body": 20,
+            "peak_node": 284704,
+            "peak_von_mises_mpa": 1.9617882838788994,
+            "yield_mpa": 355,
+            "minimum_fos": 180.95734535537375
+          },
+          {
+            "mesh_body": 22,
+            "peak_node": 491299,
+            "peak_von_mises_mpa": 0.3992473411731515,
+            "yield_mpa": 503,
+            "minimum_fos": 1259.870631879428
+          }
+        ]
+      },
+      "conservative_fos_lower_bounds": {
+        "steel": 22.62008076961798,
+        "aluminum": 15.292448971009339
+      },
+      "optical_platform": {
+        "target_points_mm": [
+          [
+            -170,
+            -90,
+            1340
+          ],
+          [
+            170,
+            -90,
+            1340
+          ],
+          [
+            -170,
+            90,
+            1340
+          ],
+          [
+            170,
+            90,
+            1340
+          ],
+          [
+            0,
+            0,
+            1340
+          ]
+        ],
+        "mesh_nodes": [
+          457309,
+          457308,
+          457307,
+          457306,
+          458124
+        ],
+        "points_mm": [
+          [
+            -170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            -90.0,
+            1340.0
+          ],
+          [
+            -170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            170.0,
+            90.0,
+            1340.0
+          ],
+          [
+            3.6387559632089506e-11,
+            0.0,
+            1340.0
+          ]
+        ],
+        "point_displacements_mm": [
+          [
+            2.685775601224746e-05,
+            0.0017181251269826237,
+            -0.0013798046528723331
+          ],
+          [
+            2.6879341980722594e-05,
+            0.0017161527642493464,
+            -0.0013868054553699536
+          ],
+          [
+            2.7903067999122077e-05,
+            0.0017181599757885074,
+            -0.0015969322319934348
+          ],
+          [
+            2.7926793951612045e-05,
+            0.0017161811656858535,
+            -0.00160393275044118
+          ],
+          [
+            2.739156807332712e-05,
+            0.001717154755853609,
+            -0.0014918966786863586
+          ]
+        ],
+        "translation_mm": [
+          2.739170560340626e-05,
+          0.0017171547577119878,
+          -0.001491874353872652
+        ],
+        "roll_pitch_yaw_mrad": [
+          -0.0012062635394231333,
+          2.059017786083222e-05,
+          -5.811136069641947e-06
+        ],
+        "tipping_angle_mrad": 0.0012064392574704977,
+        "max_displacement_um": 2.349182403989328,
+        "max_normal_deformation_about_fit_um": 2.2324813706060612e-05
+      },
+      "optical_source": "SolidWorks Simulation 2024 native GEN coordinates + LCD translations; verified against OUT extrema",
+      "modes": [],
+      "mass_participation_raw": null,
+      "support_reaction_raw": null,
+      "support_reaction_xyz_n": [
+        0.06433,
+        -0.00389,
+        4126.0
+      ],
+      "reaction_source": "CosmosWorks .OUT",
+      "expected_support_reaction_xyz_n": [
+        0.0,
+        0.0,
+        4125.50721
+      ],
+      "force_balance_verified": true,
+      "solver_reported_mass_kg": 268.541,
+      "mesh": {
+        "nodes": 508477,
+        "elements": 287660
+      },
+      "raw_cosmosworks_arrays": {
+        "stress_Pa_minmax": [
+          493234.0,
+          4.285841,
+          504.0,
+          15694020.0
+        ],
+        "displacement_mm_minmax": [
+          18.0,
+          1e-30,
+          490138.0,
+          0.003991435
+        ],
+        "optical_node_0": [
+          457309,
+          -170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_1": [
+          457308,
+          170.0,
+          -90.0,
+          1340.0
+        ],
+        "optical_node_2": [
+          457307,
+          -170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_3": [
+          457306,
+          170.0,
+          90.0,
+          1340.0
+        ],
+        "optical_node_4": [
+          458124,
+          3.6387559632089506e-11,
+          0.0,
+          1340.0
+        ],
+        "optical_mm_component_0": [
+          2.685775601224746e-05,
+          2.6879341980722594e-05,
+          2.7903067999122077e-05,
+          2.7926793951612045e-05,
+          2.739156807332712e-05
+        ],
+        "optical_mm_component_1": [
+          0.0017181251269826237,
+          0.0017161527642493464,
+          0.0017181599757885074,
+          0.0017161811656858535,
+          0.001717154755853609
+        ],
+        "optical_mm_component_2": [
+          -0.0013798046528723331,
+          -0.0013868054553699536,
+          -0.0015969322319934348,
+          -0.00160393275044118,
+          -0.0014918966786863586
+        ]
+      }
+    },
+    {
+      "name": "FEA_Modal_Highest",
+      "configuration": "V8_FEA_Idealized",
+      "status": "solver_error",
+      "max_von_mises_mpa": null,
+      "max_ures_mm": null,
+      "min_fos_steel": null,
+      "min_fos_aluminum": null,
+      "material_fos_recovery": null,
+      "conservative_fos_lower_bounds": null,
+      "optical_platform": null,
+      "optical_source": null,
+      "modes": [],
+      "mass_participation_raw": null,
+      "support_reaction_raw": null,
+      "support_reaction_xyz_n": null,
+      "reaction_source": null,
+      "expected_support_reaction_xyz_n": null,
+      "force_balance_verified": null,
+      "solver_reported_mass_kg": null,
+      "mesh": {
+        "nodes": 581507,
+        "elements": 330805
+      },
+      "raw_cosmosworks_arrays": {}
+    }
+  ],
+  "acceptance_gates": {
+    "FoS ≥ 2.5": "通过",
+    "LC1–LC3 光学平台倾角 < 0.2 mrad": "通过",
+    "一阶固有频率 > 25 Hz": "未判定"
+  },
+  "plots_delivered": [
+    "FEA_LC1_Stress.png",
+    "FEA_LC2_Stress.png",
+    "FEA_LC2_Displacement.png",
+    "FEA_LC3_Twist_Displacement.png"
+  ],
+  "plots_pending": [
+    "FEA_Modal_Mode1.png",
+    "FEA_Modal_Mode2.png"
+  ],
+  "modal_cosmosworks_authorization_failed": true,
+  "historical_audit": [
+    "Historical files compared: 795; differences: 0",
+    "Historical files compared: 795; differences: 0",
+    "Historical files compared: 795; differences: 0"
+  ],
+  "api_errors": [
+    "2026-12-09 23:05:15 ERROR case=1 stage=support zones number=4201 fixed geometry error=11",
+    "2026-12-09 23:19:37 ERROR case=1 stage=support zones number=4201 save checkpoint error=0",
+    "2026-12-09 23:21:22 ERROR case=1 stage=permanent remote masses number=4201 remote mass readback",
+    "2026-12-09 23:23:18 ERROR case=4 stage=case loads number=4201 face selection V8_02_Column_L-1 axis=0 at=-0.192 lane=-1",
+    "2026-12-09 23:36:45 ERROR case=2 stage=solver number=4201 solver error 23",
+    "2026-12-09 23:36:47 ERROR case=3 stage=solver number=4201 solver error 23",
+    "2026-12-09 23:36:51 ERROR case=4 stage=study FEA_LC4_Brake_Shock number=4201 setup incomplete; solve skipped",
+    "2026-12-09 23:36:59 ERROR case=5 stage=solver number=4201 solver error 22"
+  ],
+  "study_checkpoints": [
+    "2026-12-09 23:20:52 CHECKPOINT FEA_LC2_Front_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:20:55 CHECKPOINT FEA_LC3_Asym_Twist materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:21:01 CHECKPOINT FEA_LC4_Brake_Shock materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:21:07 CHECKPOINT FEA_Modal_Highest materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:21:22 CHECKPOINT FEA_LC1_Side_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:22:27 CHECKPOINT FEA_LC1_Side_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:22:44 CHECKPOINT FEA_LC2_Front_Reach materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:23:01 CHECKPOINT FEA_LC3_Asym_Twist materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:23:17 CHECKPOINT FEA_LC4_Brake_Shock materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:24:08 CHECKPOINT FEA_Modal_Highest materials, global interaction and fixtures; save return=True errors=0 warnings=0",
+    "2026-12-09 23:37:50 CHECKPOINT FEA_LC4_Brake_Shock materials, global interaction and fixtures; save return=True errors=0 warnings=0"
+  ],
+  "modal_retry_log": [
+    "2026-12-10 13:29:17 Add-in load 0",
+    "2026-12-10 13:29:21 Configuration=V8_FEA_Idealized active components=47",
+    "2026-12-10 13:29:21 Global contact=0, option=1 (frequency bonded=0)",
+    "2026-12-10 13:29:21 Modes=6 soft springs=False solver=0",
+    "2026-12-10 13:29:21 Load/fixture 0 type=2 entities=12 state=0",
+    "2026-12-10 13:29:21 Load/fixture 1 type=11 entities=1 state=0",
+    "2026-12-10 13:29:21 Load/fixture 2 type=11 entities=1 state=0",
+    "2026-12-10 13:29:21 Load/fixture 3 type=11 entities=1 state=0",
+    "2026-12-10 13:29:21 Load/fixture 4 type=11 entities=1 state=0",
+    "2026-12-10 13:29:21 Load/fixture 5 type=11 entities=1 state=0",
+    "2026-12-10 13:29:21 Load/fixture 6 type=11 entities=1 state=0",
+    "2026-12-10 13:29:21 Fixture faces=12 remote items=6",
+    "2026-12-10 13:30:01 Independent mesh code=0 nodes=433001 elements=239876",
+    "2026-12-10 13:30:01 Calling RunAnalysis",
+    "2026-12-10 13:30:01 SOLVER FEA_Modal_Highest code=22"
+  ]
+}

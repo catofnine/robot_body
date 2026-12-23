@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="14" y="14" width="1472" height="972" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="40" y="52" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="28" fill="#111">单柱前 3 阶振型 —— 150×150×5 铝方管 L=1130，顶端 40 kg</text>
+<text x="40" y="86" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="17" fill="#666">自编 3D 梁单元有限元（20 单元）　振型按顶端位移归一化显示，非真实幅值　｜　2026-10-28</text>
+<rect x="40.0" y="120.0" width="390.0" height="620.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="58.0" y="154.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">A · 第 1 阶  一阶弯曲  29.83 Hz</text>
+<line x1="210.0" y1="700.0" x2="210.0" y2="180.2" stroke="#c9ced6" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polygon points="286.0,700.0 196.0,674.0 196.0,648.0 196.0,622.0 196.1,596.0 196.1,570.0 196.1,544.1 196.2,518.1 196.2,492.1 196.3,466.1 196.3,440.1 196.4,414.1 196.4,388.1 196.5,362.1 196.6,336.1 196.6,310.1 196.7,284.2 196.8,258.2 196.8,232.2 196.9,206.2 286.0,180.2 314.0,180.2 224.9,206.2 224.8,232.2 224.8,258.2 224.7,284.2 224.6,310.1 224.6,336.1 224.5,362.1 224.4,388.1 224.4,414.1 224.3,440.1 224.3,466.1 224.2,492.1 224.2,518.1 224.1,544.1 224.1,570.0 224.1,596.0 224.0,622.0 224.0,648.0 224.0,674.0 314.0,700.0" fill="#cfe0ea" stroke="#3d6b86" stroke-width="1.8" fill-opacity="0.85"/>
+<text x="58.0" y="666.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">虚线＝原轴线　实线＝变形后（放大显示）</text>
+<rect x="270.0" y="124.2" width="60.0" height="50.0" rx="0" fill="#f0d9b8" stroke="#b8874a" stroke-width="1.6"/>
+<text x="300.0" y="154.2" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#8a4510">40 kg</text>
+<line x1="140.0" y1="700.0" x2="280.0" y2="700.0" stroke="#c8641a" stroke-width="3"/>
+<text x="210.0" y="730.0" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c8641a">底部全固定</text>
+<text x="58.0" y="690.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">顶端侧移被放大显示（归一化=1）</text>
+<text x="58.0" y="714.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">振型：悬臂一阶弯曲，顶端质量块主导</text>
+<rect x="450.0" y="120.0" width="300.0" height="620.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="468.0" y="154.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">B · 第 1、2 阶简并</text>
+<rect x="530.0" y="350.0" width="140.0" height="140.0" rx="0" fill="#eef1f5" stroke="#7a8494" stroke-width="1.8"/>
+<text x="600.0" y="426.0" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#445">截面</text>
+<circle cx="600.0" cy="420.0" r="150" fill="none" stroke="#3d6b86" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="600.0" y1="420.0" x2="750.0" y2="420.0" stroke="#3d6b86" stroke-width="4"/>
+<polygon points="750.0,420.0 738.0,414.9 738.0,425.1" fill="#3d6b86"/>
+<text x="762.0" y="420.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#3d6b86">第1阶 XZ</text>
+<line x1="600.0" y1="420.0" x2="600.0" y2="270.0" stroke="#2e7d32" stroke-width="4"/>
+<polygon points="600.0,270.0 594.9,282.0 605.1,282.0" fill="#2e7d32"/>
+<text x="600.0" y="258.0" text-anchor="middle" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#2e7d32">第2阶 YZ</text>
+<text x="468.0" y="600.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">方形截面 → 两向弯曲刚度相同</text>
+<text x="468.0" y="624.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">→ 第 1、2 阶同频 29.83 Hz</text>
+<text x="468.0" y="648.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">两阶振型方向相互垂直</text>
+<text x="468.0" y="672.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c8641a">报告时需说明"简并"</text>
+<rect x="790.0" y="120.0" width="240.0" height="620.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="808.0" y="154.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">C · 第 3 阶  轴向</text>
+<line x1="910.0" y1="700.0" x2="910.0" y2="180.2" stroke="#c9ced6" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="896.0" y="180.2" width="28.0" height="519.8" rx="0" fill="#cfe0ea" stroke="#3d6b86" stroke-width="1.6"/>
+<rect x="880.0" y="130.2" width="60.0" height="50.0" rx="0" fill="#f0d9b8" stroke="#b8874a" stroke-width="1.6"/>
+<line x1="950.0" y1="155.2" x2="950.0" y2="300.2" stroke="#2e7d32" stroke-width="2.4"/>
+<polygon points="950.0,292.2 944.0,306.2 956.0,306.2" fill="#2e7d32"/>
+<line x1="870.0" y1="300.2" x2="870.0" y2="150.2" stroke="#c8641a" stroke-width="2.4"/>
+<polygon points="870.0,142.2 864.0,156.2 876.0,156.2" fill="#c8641a"/>
+<text x="808.0" y="600.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">整体上下伸缩</text>
+<text x="808.0" y="624.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">顶端 40 kg 与柱身</text>
+<text x="808.0" y="648.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">一起轴向振动</text>
+<text x="808.0" y="672.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#666">因质量块很重，</text>
+<text x="808.0" y="696.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c8641a">该阶被压到 325 Hz</text>
+<rect x="1050.0" y="120.0" width="410.0" height="620.0" rx="4" fill="#fbfcfd" stroke="#333" stroke-width="1.8"/>
+<text x="1068.0" y="154.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="18" fill="#111" font-weight="bold">D · 前 6 阶频率</text>
+<text x="1068.0" y="196.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">阶</text>
+<text x="1114.0" y="196.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">频率 Hz</text>
+<text x="1218.0" y="196.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">振型</text>
+<text x="1368.0" y="196.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#111" font-weight="bold">简并</text>
+<line x1="1068.0" y1="204.0" x2="1438.0" y2="204.0" stroke="#333" stroke-width="1.4"/>
+<text x="1068.0" y="232.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">1</text>
+<text x="1114.0" y="232.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">29.83</text>
+<text x="1218.0" y="232.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">弯曲 YZ</text>
+<text x="1368.0" y="232.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">★</text>
+<text x="1068.0" y="272.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">2</text>
+<text x="1114.0" y="272.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">29.83</text>
+<text x="1218.0" y="272.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">弯曲 XZ</text>
+<text x="1368.0" y="272.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#c8641a">★</text>
+<text x="1068.0" y="312.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">3</text>
+<text x="1114.0" y="312.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">325.33</text>
+<text x="1218.0" y="312.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">轴向</text>
+<text x="1368.0" y="312.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222"></text>
+<text x="1068.0" y="352.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">4</text>
+<text x="1114.0" y="352.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">568.72</text>
+<text x="1218.0" y="352.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">弯曲 XZ</text>
+<text x="1368.0" y="352.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">★</text>
+<text x="1068.0" y="392.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">5</text>
+<text x="1114.0" y="392.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">568.72</text>
+<text x="1218.0" y="392.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">弯曲 YZ</text>
+<text x="1368.0" y="392.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">★</text>
+<text x="1068.0" y="432.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">6</text>
+<text x="1114.0" y="432.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">597.65</text>
+<text x="1218.0" y="432.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222">扭转</text>
+<text x="1368.0" y="432.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="15" fill="#222"></text>
+<text x="1068.0" y="500.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#c8641a">★ = 成对简并（同频不同向）</text>
+<text x="1068.0" y="540.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">独立频率只有 4 个：</text>
+<text x="1068.0" y="566.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">29.83 / 325.33 / 568.72 /</text>
+<text x="1068.0" y="592.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">597.65 Hz</text>
+<text x="1068.0" y="640.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">一阶 29.8 Hz 由 40 kg</text>
+<text x="1068.0" y="666.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">顶端质量主导；立柱</text>
+<text x="1068.0" y="692.0" text-anchor="start" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="14" fill="#222">自重仅 8.85 kg</text>
+</svg>

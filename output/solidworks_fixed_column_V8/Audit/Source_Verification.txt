@@ -1,0 +1,4 @@
+V7 full manifest verified: 147 matches, 0 differences
+Historical comparison baseline: 616 files; writable in preflight: 500
+Historical files compared: 616; differences: 0
+Historical files compared: 616; differences: 0

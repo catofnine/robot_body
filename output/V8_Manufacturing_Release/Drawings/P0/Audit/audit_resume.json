@@ -1,0 +1,28 @@
+{
+  "history": 795,
+  "history_diff": [],
+  "signed": 63,
+  "digest_errors": [
+    "V8_01_Unified_Base.SLDPRT",
+    "V8_02_Column_L.SLDPRT",
+    "V8_02_Column_R.SLDPRT",
+    "V8_13_Unified_Flange_RevA.SLDPRT",
+    "V8_15_Outer_Gusset_FrontL.SLDPRT",
+    "V8_15_Outer_Gusset_FrontR.SLDPRT",
+    "V8_15_Outer_Gusset_RearL.SLDPRT",
+    "V8_15_Outer_Gusset_RearR.SLDPRT",
+    "V8_27_Top_Bridge_Plate.SLDPRT"
+  ],
+  "changed": [
+    "Parts_4G/V8_01_Unified_Base.SLDPRT",
+    "Parts_4G/V8_02_Column_L.SLDPRT",
+    "Parts_4G/V8_02_Column_R.SLDPRT",
+    "Parts_4G/V8_13_Unified_Flange_RevA.SLDPRT",
+    "Parts_4G/V8_15_Outer_Gusset_FrontL.SLDPRT",
+    "Parts_4G/V8_15_Outer_Gusset_FrontR.SLDPRT",
+    "Parts_4G/V8_15_Outer_Gusset_RearL.SLDPRT",
+    "Parts_4G/V8_15_Outer_Gusset_RearR.SLDPRT",
+    "Parts_4G/V8_27_Top_Bridge_Plate.SLDPRT"
+  ],
+  "readonly": 0
+}

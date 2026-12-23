@@ -1,0 +1,6 @@
+{"instances":83,"name":"V8_Arms_Lowest_Panel_Mid","l":0,"r":0,"z":900,"pin":true,"interference":[]}
+{"instances":83,"name":"V8_Arms_Middle_Panel_Mid","l":300,"r":300,"z":900,"pin":true,"interference":[]}
+{"instances":83,"name":"V8_Arms_Highest_Panel_Top","l":600,"r":600,"z":1150,"pin":true,"interference":[]}
+{"instances":82,"name":"V8_Interactive_Travel","l":300,"r":300,"z":900,"pin":false,"interference":[]}
+{"instances":82,"name":"asymmetric_low_high_panel_min","l":0,"r":600,"z":650,"pin":false,"interference":[]}
+{"instances":82,"name":"asymmetric_high_low_panel_max","l":600,"r":0,"z":1150,"pin":false,"interference":[]}

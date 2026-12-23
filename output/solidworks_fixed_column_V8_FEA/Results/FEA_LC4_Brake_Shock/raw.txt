@@ -1,0 +1,2 @@
+stress_Pa_minmax,api_error=0,493234,4.285841,504,1.569402E+07
+displacement_mm_minmax,api_error=0,18,1E-30,490138,3.991435E-03
