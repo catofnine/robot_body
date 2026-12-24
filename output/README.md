@@ -4,7 +4,19 @@
 
 main 保存 output 的工程成果，codex/gemini 仅含审查资料。请先核对 GitHub 最新提交，再阅读下列文件。
 
-## 当前版本 RB-P0-R2-20261224
+## 当前版本 RB-P0-R3-20261224
+
+**DRAFT / 询价评审版，严禁下料与投产**
+
+三维 Rev 1 保持不变。本次只修订 P0 矢量图 Rev 3、BOM Rev 2 和仿真说明。旧图孔 17 顶径误标已纠正。
+
+1. [审查任务与待决项](告诉Gemini/20261224_P0_Rev3/给Gemini的提示词.md) · [资料清单](告诉Gemini/20261224_P0_Rev3/资料清单.csv) · [审图 ZIP](告诉Gemini/20261224_P0_Rev3/RB-P0-R3-20261224.zip)
+2. [12 份图纸](V8_Manufacturing_Release/Drawings/P0/Rev3/To_Gemini_P0_Drawings/) · [BOM](告诉Gemini/20261224_P0_Rev3/V8_Manufacturing_BOM_Rev2.xlsx)
+3. [外协说明](告诉Gemini/20261224_P0_Rev3/V8_外协发图说明_Rev2.md) · [仿真边界](告诉Gemini/20261224_P0_Rev3/V8_FEA_4Gusset_Rev1_Report_Rev3.md) · [图面核查](告诉Gemini/20261224_P0_Rev3/P0_Rev3_Delivery.csv)
+
+## 旧版本记录
+
+### RB-P0-R2-20261224
 
 三维 Rev 1、P0 图纸 Rev 2。DRAFT / 询价评审版，严禁下料与投产。
 
@@ -21,7 +33,7 @@ main 保存 output 的工程成果，codex/gemini 仅含审查资料。请先核
 4. [四筋有限元复核](solidworks_fixed_column_V8_FEA/FourGusset_Check/V8_FEA_4Gusset_Report.md)
 5. [外协说明](V8_Manufacturing_Release/V8_外协发图说明_2_2.md)
 
-Rev 1 是待签审图稿，三维方案尚待确认，禁止下料。原生图、三维模型和矢量修订稿需分别核对。Parts_4G 有九项已知历史差异，详见 [P0 审图记录](V8_Manufacturing_Release/Drawings/P0/P0_审图说明.md)。如有更新版本，优先阅读最新签核记录。
+早期 P0 图纸 Rev 1 仅记录当时的待签方案。原生图、三维模型和矢量修订稿需分别核对。Parts_4G 有九项已知历史差异，详见 [P0 审图记录](V8_Manufacturing_Release/Drawings/P0/P0_审图说明.md)。如有更新版本，优先阅读最新签核记录。
 
 ## Gemini 审查提示
 
