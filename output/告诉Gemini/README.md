@@ -1,4 +1,18 @@
-# 最新交接 · 三维 Rev 1 / P0 图纸 Rev 2
+# Gemini 审图交接
+
+## 当前版本 RB-P0-R3-20261224
+
+**DRAFT / 询价评审版，严禁下料与投产**
+
+三维 Rev 1 保持不变。本次只修订 P0 矢量图 Rev 3、BOM Rev 2 和仿真说明。旧图孔 17 顶径误标已纠正。
+
+1. [审查任务与待决项](20261224_P0_Rev3/给Gemini的提示词.md) · [资料清单](20261224_P0_Rev3/资料清单.csv) · [审图 ZIP](20261224_P0_Rev3/RB-P0-R3-20261224.zip)
+2. [12 份图纸](../V8_Manufacturing_Release/Drawings/P0/Rev3/To_Gemini_P0_Drawings/) · [BOM](20261224_P0_Rev3/V8_Manufacturing_BOM_Rev2.xlsx)
+3. [外协说明](20261224_P0_Rev3/V8_外协发图说明_Rev2.md) · [仿真边界](20261224_P0_Rev3/V8_FEA_4Gusset_Rev1_Report_Rev3.md) · [图面核查](20261224_P0_Rev3/P0_Rev3_Delivery.csv)
+
+## 旧版本记录
+
+### 历史交接 · 三维 Rev 1 / P0 图纸 Rev 2
 
 **RB-P0-R2-20261224 · DRAFT / 询价评审版，严禁下料与投产**
 
