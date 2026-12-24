@@ -1,0 +1,367 @@
+{
+  "status": "DRAFT / 询价评审版，严禁下料与投产",
+  "LC2": {
+    "method": "Native STE averaged nodal stress tensor, checked against solver OUT peak; GEN body IDs checked by element connectivity",
+    "source_folder": "FG_M2/Recovery",
+    "location": "FEA_Annular_Footprint",
+    "maximum_node": 763,
+    "maximum_von_mises_mpa": 24.507668967864905,
+    "minimum_fos_steel": 62.02359626257553,
+    "minimum_fos_aluminum": 327.50322233402704,
+    "mesh_bodies": [
+      {
+        "part": "V8_15_Outer_Gusset_FrontL",
+        "mesh_body": 1,
+        "peak_node": 457882,
+        "peak_von_mises_mpa": 3.9513727114973607,
+        "yield_mpa": 355,
+        "minimum_fos": 89.84219559118073
+      },
+      {
+        "part": "V8_15_Outer_Gusset_FrontR",
+        "mesh_body": 2,
+        "peak_node": 458632,
+        "peak_von_mises_mpa": 3.8819681176477814,
+        "yield_mpa": 355,
+        "minimum_fos": 91.44845842142227
+      },
+      {
+        "part": "V8_15_Outer_Gusset_RearR",
+        "mesh_body": 3,
+        "peak_node": 460134,
+        "peak_von_mises_mpa": 2.2278727288315903,
+        "yield_mpa": 355,
+        "minimum_fos": 159.34482944462454
+      },
+      {
+        "part": "V8_15_Outer_Gusset_RearL",
+        "mesh_body": 4,
+        "peak_node": 459386,
+        "peak_von_mises_mpa": 2.312321531494154,
+        "yield_mpa": 355,
+        "minimum_fos": 153.5253619208439
+      },
+      {
+        "part": "V8_31_Root_Bearing_Pedestal_L",
+        "mesh_body": 5,
+        "peak_node": 567854,
+        "peak_von_mises_mpa": 3.066521933334658,
+        "yield_mpa": 355,
+        "minimum_fos": 115.7663332327641
+      },
+      {
+        "part": "V8_31_Root_Bearing_Pedestal_R",
+        "mesh_body": 6,
+        "peak_node": 570022,
+        "peak_von_mises_mpa": 2.953088775786317,
+        "yield_mpa": 355,
+        "minimum_fos": 120.21311479383967
+      },
+      {
+        "part": "V8_25_Front_Tie_Plate_380",
+        "mesh_body": 7,
+        "peak_node": 463201,
+        "peak_von_mises_mpa": 1.6071982109451695,
+        "yield_mpa": 355,
+        "minimum_fos": 220.88128121498454
+      },
+      {
+        "part": "V8_13_Unified_Flange_RevA",
+        "mesh_body": 8,
+        "peak_node": 440918,
+        "peak_von_mises_mpa": 5.723628125288242,
+        "yield_mpa": 355,
+        "minimum_fos": 62.02359626257553
+      },
+      {
+        "part": "V8_25_Front_Tie_Plate_820",
+        "mesh_body": 9,
+        "peak_node": 476561,
+        "peak_von_mises_mpa": 0.754751951713228,
+        "yield_mpa": 355,
+        "minimum_fos": 470.3532057044407
+      },
+      {
+        "part": "V8_26_Rear_Tie_Base",
+        "mesh_body": 10,
+        "peak_node": 494501,
+        "peak_von_mises_mpa": 0.8382946179321478,
+        "yield_mpa": 355,
+        "minimum_fos": 423.4788013737838
+      },
+      {
+        "part": "V8_28_Rear_Slide_Track_L",
+        "mesh_body": 11,
+        "peak_node": 546876,
+        "peak_von_mises_mpa": 0.15795614974705877,
+        "yield_mpa": 240,
+        "minimum_fos": 1519.40902829248
+      },
+      {
+        "part": "V8_01_Unified_Base",
+        "mesh_body": 12,
+        "peak_node": 20817,
+        "peak_von_mises_mpa": 5.273934051064278,
+        "yield_mpa": 355,
+        "minimum_fos": 67.3121803501432
+      },
+      {
+        "part": "V8_27_Top_Bridge_Plate",
+        "mesh_body": 13,
+        "peak_node": 534881,
+        "peak_von_mises_mpa": 0.03618979421411231,
+        "yield_mpa": 355,
+        "minimum_fos": 9809.39537538367
+      },
+      {
+        "part": "V8_32_Root_Motor_Mount_L",
+        "mesh_body": 14,
+        "peak_node": 572553,
+        "peak_von_mises_mpa": 3.1173703356116,
+        "yield_mpa": 355,
+        "minimum_fos": 113.87803237383157
+      },
+      {
+        "part": "V8_28_Rear_Slide_Track_R",
+        "mesh_body": 15,
+        "peak_node": 555579,
+        "peak_von_mises_mpa": 0.21231491514109063,
+        "yield_mpa": 240,
+        "minimum_fos": 1130.3963258563897
+      },
+      {
+        "part": "V8_32_Root_Motor_Mount_R",
+        "mesh_body": 16,
+        "peak_node": 576243,
+        "peak_von_mises_mpa": 2.450398360983242,
+        "yield_mpa": 355,
+        "minimum_fos": 144.87440313890573
+      },
+      {
+        "part": "V8_02_Column_L",
+        "mesh_body": 17,
+        "peak_node": 113294,
+        "peak_von_mises_mpa": 3.752933492389328,
+        "yield_mpa": 355,
+        "minimum_fos": 94.59267016586193
+      },
+      {
+        "part": "V8_06_Carrier",
+        "mesh_body": 18,
+        "peak_node": 369010,
+        "peak_von_mises_mpa": 1.4785786654782127,
+        "yield_mpa": 503,
+        "minimum_fos": 340.19157163837207
+      },
+      {
+        "part": "V8_12_Torso_Interface",
+        "mesh_body": 19,
+        "peak_node": 410413,
+        "peak_von_mises_mpa": 1.0151722191516004,
+        "yield_mpa": 503,
+        "minimum_fos": 495.48243195658677
+      },
+      {
+        "part": "V8_02_Column_R",
+        "mesh_body": 20,
+        "peak_node": 268419,
+        "peak_von_mises_mpa": 3.9609967418540144,
+        "yield_mpa": 355,
+        "minimum_fos": 89.62390608628372
+      },
+      {
+        "part": "V8_06_Carrier",
+        "mesh_body": 21,
+        "peak_node": 386918,
+        "peak_von_mises_mpa": 1.5358627509532725,
+        "yield_mpa": 503,
+        "minimum_fos": 327.50322233402704
+      },
+      {
+        "part": "V8_12_Torso_Interface",
+        "mesh_body": 22,
+        "peak_node": 424969,
+        "peak_von_mises_mpa": 0.9874272436779369,
+        "yield_mpa": 503,
+        "minimum_fos": 509.404620158587
+      },
+      {
+        "part": "V8_29_Panel_Carriage",
+        "mesh_body": 23,
+        "peak_node": 562051,
+        "peak_von_mises_mpa": 0.5143842294026775,
+        "yield_mpa": 240,
+        "minimum_fos": 466.5772904404498
+      }
+    ]
+  },
+  "material_FoS": {
+    "355": 62.02359626257553,
+    "503": 327.50322233402704,
+    "240": 466.5772904404498
+  },
+  "optical": {
+    "records": {
+      "optical_node_0": [
+        528061,
+        -170.0,
+        -90.0,
+        1340.0
+      ],
+      "optical_node_1": [
+        528060,
+        170.0,
+        -90.0,
+        1340.0
+      ],
+      "optical_node_2": [
+        528059,
+        -170.0,
+        90.0,
+        1340.0
+      ],
+      "optical_node_3": [
+        528058,
+        170.0,
+        90.0,
+        1340.0
+      ],
+      "optical_node_4": [
+        528876,
+        3.6387559632089506e-11,
+        0.0,
+        1340.0
+      ],
+      "optical_mm_component_0": [
+        3.564700061858064e-05,
+        3.5701875162831665e-05,
+        3.457311875914616e-05,
+        3.4543170166847076e-05,
+        3.511639398365074e-05
+      ],
+      "optical_mm_component_1": [
+        -0.043263515467121566,
+        -0.04326140469121265,
+        -0.04326350039495133,
+        -0.04326139299915752,
+        -0.043262426098852495
+      ],
+      "optical_mm_component_2": [
+        -0.004754813761680139,
+        -0.0047634226402684275,
+        0.0025639717488072557,
+        0.002555363123373721,
+        -0.001099734693215125
+      ]
+    },
+    "angles_xyz_mrad": [
+      0.0406599202059154,
+      2.5319858855621915e-05,
+      6.202851394935236e-06
+    ],
+    "tilt_mrad": 0.04065992808954118,
+    "max_um": 43.524031237820594
+  },
+  "balance": {
+    "M2": {
+      "mass_kg": 320.335,
+      "request_reaction_N": [
+        0.0,
+        941.7848999999999,
+        3142.48635
+      ],
+      "solver_reaction_N": [
+        0.2613,
+        943.1,
+        3141.0
+      ],
+      "sign": 1,
+      "error": 0.0006101823905884529
+    }
+  },
+  "modes": [
+    {
+      "mode": 1,
+      "hz": 59.15509924,
+      "period_s": 0.016904713420272846,
+      "xyz_percent": [
+        0.0003578757494093244,
+        61.28561527657858,
+        0.05360646483268406
+      ],
+      "mass_kg": 319.87058532876216,
+      "modal_mass_kg": 1000.0086847217883
+    },
+    {
+      "mode": 2,
+      "hz": 74.76119543,
+      "period_s": 0.013375923087483461,
+      "xyz_percent": [
+        61.718208576614444,
+        0.0003145376805808734,
+        2.3897356329915e-06
+      ],
+      "mass_kg": 319.87058532876216,
+      "modal_mass_kg": 1000.0071113810823
+    },
+    {
+      "mode": 3,
+      "hz": 126.8024711,
+      "period_s": 0.00788628164203024,
+      "xyz_percent": [
+        0.6210813783485498,
+        1.622504356699632e-11,
+        4.112670153846518e-07
+      ],
+      "mass_kg": 319.87058532876216,
+      "modal_mass_kg": 1000.0387952604659
+    },
+    {
+      "mode": 4,
+      "hz": 204.716554,
+      "period_s": 0.0048848028186328305,
+      "xyz_percent": [
+        1.3742577092037847e-07,
+        0.004208430699852961,
+        0.16063980338276593
+      ],
+      "mass_kg": 319.87058532876216,
+      "modal_mass_kg": 1000.0185241352824
+    },
+    {
+      "mode": 5,
+      "hz": 355.4487844,
+      "period_s": 0.002813344830220778,
+      "xyz_percent": [
+        0.00015652530160532245,
+        6.553599631183715,
+        21.830172130908487
+      ],
+      "mass_kg": 319.87058532876216,
+      "modal_mass_kg": 1000.0313265914762
+    },
+    {
+      "mode": 6,
+      "hz": 368.2316228,
+      "period_s": 0.0027156820275132543,
+      "xyz_percent": [
+        9.088953726111276,
+        0.00012641526233554045,
+        0.0005062680796264533
+      ],
+      "mass_kg": 319.87058532876216,
+      "modal_mass_kg": 1000.0221471662519
+    }
+  ],
+  "assumption": "12 assumed bonded annular supports, no validated anchors",
+  "sha256": {
+    "Idealized_4G.step": "a4bec0a72b97ab75423d82efa39d8f246d14de7261b870cba220832772c1ac47",
+    "material\\v8.inp": "f00992997b5a834118f82bf57043b2a5260bd613b4049893a709457b25fd0d1c",
+    "material\\v8.frd": "15a909d163c6b25e4afe2af2b337b06fc9dca8a2cdfc2713a153257b97ee36de",
+    "FG_M2\\Recovery\\FG_Review-FG_M2.GEN": "9a8b275312dc694e59e1900a9bdbc811eb28db999d4e1aa8c3ab3cb6b24ef1a7",
+    "FG_M2\\Recovery\\FG_Review-FG_M2.LCD": "f2cf4a5a933b2a716f0fef147667d949ee6c4dda6a961d8377ef33692a128d15",
+    "FG_M2\\Recovery\\FG_Review-FG_M2.NOD": "2b1f0fea7b5481b927c50c2ec22d5d48b7306399d4146cd8320f1a027a32cf04",
+    "FG_M2\\Recovery\\FG_Review-FG_M2.OUT": "4ec939970dc5979e121c005b0803494931447b070a5c6094571b45e12ddc3eff",
+    "FG_M2\\Recovery\\FG_Review-FG_M2.STE": "44e0f57a184afe6271c5444fbb4ee6c77342799bcd545ee23fe730b6a4c802d7"
+  }
+}

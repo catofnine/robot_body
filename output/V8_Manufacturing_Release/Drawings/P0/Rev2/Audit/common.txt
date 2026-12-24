@@ -1,0 +1,22 @@
+Option Explicit
+Private Const root As String = "E:\research\robot_body\output\V8_Manufacturing_Release\"
+Private Const stage As String = "E:\research\robot_body\output\V8_Manufacturing_Release\_staging\"
+Private Const partsDir As String = "E:\research\robot_body\output\V8_Manufacturing_Release\_staging\Parts_4G_Rev1\"
+Private Const audit As String = "E:\research\robot_body\output\V8_Manufacturing_Release\Drawings\P0\Rev2\Audit\"
+Private Const asmFile As String = "Dual_Column_BackToBack_V8_4Gusset_Rev1.SLDASM"
+Private sw As SldWorks.SldWorks
+Private fs As Object
+Private Sub note(ByVal msg As String)
+ Dim h As Integer
+ h=FreeFile
+ Open audit & "native.log" For Append As #h
+ Print #h,Now & " " & msg
+ Close #h
+End Sub
+Private Sub require(ByVal ok As Boolean, ByVal reason As String)
+ If ok=False Then Err.Raise 4401, , reason
+End Sub
+Private Sub done(ByVal op As String)
+ fs.CreateTextFile(audit & op & ".ok",False).Close
+ note op & " OK"
+End Sub

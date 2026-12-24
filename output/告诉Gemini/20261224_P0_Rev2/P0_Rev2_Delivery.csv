@@ -1,0 +1,13 @@
+﻿图号,SLDDRW,DWG,PDF,PNG_DPI,文本框交叠大于5%,文本越界,页宽mm
+P0_ASM_01_FourGusset_Weldment_DRAFT,—,—,OK,210,0,0,594
+P0_ASM_02_Datum_CMM_Inspection_DRAFT,—,—,OK,210,0,0,594
+P0_ASM_03_Match_Reaming_DRAFT,—,—,OK,210,0,0,594
+V8_01_Unified_Base,OK,OK,OK,210,0,0,594
+V8_02_Column_L,OK,OK,OK,210,0,0,841
+V8_02_Column_R,OK,OK,OK,210,0,0,841
+V8_13_Unified_Flange_RevA,OK,OK,OK,210,0,0,594
+V8_15_Outer_Gusset_FrontL,OK,OK,OK,210,0,0,420
+V8_15_Outer_Gusset_FrontR,OK,OK,OK,210,0,0,420
+V8_15_Outer_Gusset_RearL,OK,OK,OK,210,0,0,420
+V8_15_Outer_Gusset_RearR,OK,OK,OK,210,0,0,420
+V8_27_Top_Bridge_Plate,OK,OK,OK,210,0,0,420
