@@ -1,7 +1,10 @@
-# 最新交接 · V8 P0 Rev 1
+# 最新交接 · 三维 Rev 1 / P0 图纸 Rev 2
 
-本轮标识 RB-P0-R1-20261223。先读 [审查任务](20261223_P0_Rev1/给Gemini的提示词.md)，再读 [修订决策](20261223_P0_Rev1/P0_Rev1_修订决策.md)、[逐孔净距](20261223_P0_Rev1/Weld_Clearance.csv) 和 [实测孔系](20261223_P0_Rev1/P0_Feature_Check.csv)。
+**RB-P0-R2-20261224 · DRAFT / 询价评审版，严禁下料与投产**
 
-[12 张图纸原件](../V8_Manufacturing_Release/Drawings/P0/Rev1/To_Gemini_P0_Drawings/)包括 9 张零件图和 3 张工艺草稿。若当前客户端无法读取 PDF，请参考 [图纸文字](20261223_P0_Rev1/图纸文字.md)，并说明未完成图形审查。文件路径和摘要见 [清单](20261223_P0_Rev1/资料清单.csv)。
+1. [审查任务](20261224_P0_Rev2/给Gemini的提示词.md) 与 [外协说明](20261224_P0_Rev2/V8_外协发图说明_Rev1.md)
+2. [12 份 PDF 和 210 dpi 预览](../V8_Manufacturing_Release/Drawings/P0/Rev2/To_Gemini_P0_Drawings/) 与 [孔表](20261224_P0_Rev2/P0_Feature_Check_Rev2.csv)
+3. [焊脚净距](20261224_P0_Rev2/Weld_Clearance_Rev1.csv)、[原生检查](20261224_P0_Rev2/Interference_V8_4Gusset_Rev1.txt)、[增量仿真](20261224_P0_Rev2/V8_FEA_4Gusset_Rev1_Report.md)
+4. [BOM](20261224_P0_Rev2/V8_Manufacturing_BOM_Rev1.xlsx)、[资料清单](20261224_P0_Rev2/资料清单.csv)、[完整审图 ZIP](20261224_P0_Rev2/RB-P0-R2-20261224.zip)
 
-当前为待签草案。三项方案均未改入三维模型。旧四筋仿真不能代替改版后的复核。
+总装、STEP_3 及原生图在 main 分支的 output/V8_Manufacturing_Release 下。P0 Rev 1 的候选方案已由本轮取代，旧交接保留在 [20261223_P0_Rev1](20261223_P0_Rev1/)。无法读取 PDF 时可先读 [图纸文字](20261224_P0_Rev2/图纸文字.md)，须说明未做图形检查。
