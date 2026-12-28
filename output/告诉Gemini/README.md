@@ -1,6 +1,18 @@
 # Gemini 审图交接
 
-## 当前版本 RB-P0-R3-20261224
+## 当前版本 RB-P0-R4-20261224
+
+**DRAFT / 询价评审版，严禁下料与投产**
+
+本次仅修订二维审图件和 BOM。V8_12 有四处孔口相交待核实。三维 Rev 1 与仿真结果沿用原档。
+
+1. [任务与待批项](20261224_P0_Rev4/给Gemini的提示词.md) · [双路径清单](20261224_P0_Rev4/资料清单.csv) · [ZIP](20261224_P0_Rev4/RB-P0-R4-20261224.zip)
+2. [P0 Rev 4](../V8_Manufacturing_Release/Drawings/P0/Rev4/To_Gemini_P0_Drawings/) · [P1-A 草图](../V8_Manufacturing_Release/Drawings/P1/Rev1/PDF/) · [孔表](20261224_P0_Rev4/P1_Feature_Check.csv)
+3. [线压字检查](20261224_P0_Rev4/Line_Text_Check.csv) · [BOM Rev 3](20261224_P0_Rev4/V8_Manufacturing_BOM_Rev3.xlsx) · [外协说明](20261224_P0_Rev4/V8_外协发图说明_Rev3.md)
+
+## 历史版本
+
+### RB-P0-R3-20261224
 
 **DRAFT / 询价评审版，严禁下料与投产**
 
