@@ -1,6 +1,18 @@
 # Gemini 审图交接
 
-## 当前版本 RB-P0-R4-20261224
+## 当前版本 RB-V8-R5-20261224
+
+**DRAFT / 询价评审版，严禁下料与投产**
+
+2026-12-29 续审。三维 Rev 2，P0 Rev 5 三张替换图，P1 全部 22 张，BOM Rev 4。四态 0 干涉仅适用于现有电机占位件。SS1 原生实体未通过，压板暂不钻孔，最终 FEA 暂缓。
+
+1. [审查要求](20261224_Rev2_Full/给Gemini的提示词.md) · [资料清单](20261224_Rev2_Full/资料清单.csv) · [阶段审图 ZIP](20261224_Rev2_Full/RB-V8-R5-20261224.zip)
+2. [发图说明](../V8_Manufacturing_Release/V8_外协发图说明_Rev4.md) · [BOM](../V8_Manufacturing_Release/V8_Manufacturing_BOM_Rev4.xlsx) · [电机核查](../V8_Manufacturing_Release/Audit/Delta_SS1_核查.md) · [四态摘录](20261224_Rev2_Full/四态核查摘录.txt)
+3. [P0](../V8_Manufacturing_Release/Drawings/P0/Rev5/PDF/) · [P1-A](../V8_Manufacturing_Release/Drawings/P1/Rev2/PDF/) · [P1-B](../V8_Manufacturing_Release/Drawings/P1-B/Rev1/PDF/) · [P1-C](../V8_Manufacturing_Release/Drawings/P1-C/Rev1/PDF/)
+
+## 历史版本
+
+### RB-P0-R4-20261224
 
 **DRAFT / 询价评审版，严禁下料与投产**
 

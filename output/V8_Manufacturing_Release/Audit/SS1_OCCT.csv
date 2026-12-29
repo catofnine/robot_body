@@ -1,0 +1,15 @@
+side,part,common_mm3,scope
+L,V8_32_Root_Motor_Mount_L,0,DRAFT - OCCT static nominal only
+L,V8_33_Timing_Pulley_Motor_L,0,DRAFT - OCCT static nominal only
+L,V8_34_Timing_Belt_L,0,DRAFT - OCCT static nominal only
+L,V8_35_Timing_Guard_L,0,DRAFT - OCCT static nominal only
+L,V8_35_Tensioner_Block_L,0,DRAFT - OCCT static nominal only
+L,V8_01_Unified_Base,0,DRAFT - OCCT static nominal only
+L,V8_15_Outer_Gusset_RearL,0,DRAFT - OCCT static nominal only
+R,V8_32_Root_Motor_Mount_R,0,DRAFT - OCCT static nominal only
+R,V8_33_Timing_Pulley_Motor_R,0,DRAFT - OCCT static nominal only
+R,V8_34_Timing_Belt_R,0,DRAFT - OCCT static nominal only
+R,V8_35_Timing_Guard_R,0,DRAFT - OCCT static nominal only
+R,V8_35_Tensioner_Block_R,0,DRAFT - OCCT static nominal only
+R,V8_01_Unified_Base,0,DRAFT - OCCT static nominal only
+R,V8_15_Outer_Gusset_RearR,0,DRAFT - OCCT static nominal only

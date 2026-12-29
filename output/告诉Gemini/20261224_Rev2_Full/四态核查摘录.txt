@@ -1,0 +1,26 @@
+DRAFT / 询价评审版，严禁下料与投产
+仅旧电机占位件，SS1 未合入。引用路径已核对 62/62。复开警告 0。日志 revision=1 表示第一遍核查。
+RESOLVED V8_19_Servo_Motor_L.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_19_Servo_Motor_R.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_35_Timing_Guard_L.SLDPRT vol 7504.22915363358 cfg 默认
+RESOLVED V8_35_Timing_Guard_R.SLDPRT vol 7504.22915363358 cfg 默认
+V8_Arms_Lowest_Panel_Mid revision=1 active=81 hits=0
+feature errors=0 warnings=0
+RESOLVED V8_19_Servo_Motor_L.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_19_Servo_Motor_R.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_35_Timing_Guard_L.SLDPRT vol 7504.22915363358 cfg 默认
+RESOLVED V8_35_Timing_Guard_R.SLDPRT vol 7504.22915363358 cfg 默认
+V8_Arms_Middle_Panel_Mid revision=1 active=81 hits=0
+feature errors=0 warnings=0
+RESOLVED V8_19_Servo_Motor_L.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_35_Timing_Guard_L.SLDPRT vol 7504.22915363358 cfg 默认
+RESOLVED V8_19_Servo_Motor_R.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_35_Timing_Guard_R.SLDPRT vol 7504.22915363358 cfg 默认
+V8_Arms_Highest_Panel_Top revision=1 active=81 hits=0
+feature errors=0 warnings=0
+RESOLVED V8_19_Servo_Motor_L.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_35_Timing_Guard_L.SLDPRT vol 7504.22915363358 cfg 默认
+RESOLVED V8_19_Servo_Motor_R.SLDPRT vol 959043.505794527 cfg 默认
+RESOLVED V8_35_Timing_Guard_R.SLDPRT vol 7504.22915363358 cfg 默认
+V8_Interactive_Travel revision=1 active=80 hits=0
+feature errors=0 warnings=0
